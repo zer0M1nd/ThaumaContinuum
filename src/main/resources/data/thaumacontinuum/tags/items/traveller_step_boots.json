@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "thaumacontinuum:traveller_boots",
+    {"id": "thaumacont_emt:electric_traveller_boots", "required": false},
+    {"id": "thaumacont_emt:nano_traveller_boots", "required": false},
+    {"id": "thaumacont_emt:quantum_traveller_boots", "required": false},
+    {"id": "thaumacont_tainted:voidwalker_boots", "required": false},
+    {"id": "thaumacont_concilium:dump_jackboots", "required": false},
+    {"id": "thaumacont_dyes:boots_thaumium_traveller", "required": false},
+    {"id": "thaumacont_dyes:boots_void_traveller", "required": false},
+    {"id": "thaumacont_dyes:item_runic_boots_traveller", "required": false},
+    {"id": "thaumacont_dyes:item_runic_boots_primal", "required": false},
+    {"id": "thaumacont_exploration:boots_meteor", "required": false},
+    {"id": "thaumacont_exploration:boots_comet", "required": false},
+    {"id": "thaumacont_gadgets:primordial_boots", "required": false}
+  ]
+}

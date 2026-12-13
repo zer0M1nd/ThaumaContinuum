@@ -1,0 +1,17 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "ignis": 3,
+    "lux": 3,
+    "potentia": 3
+  },
+  "catalyst": {
+    "tag": "forge:dusts/glowstone"
+  },
+  "legacy_order": 7,
+  "research": "NITOR",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:nitor"
+  }
+}

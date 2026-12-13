@@ -1,0 +1,6 @@
+{
+  "parent": "functionalstorage:block/greatwood_1",
+  "textures": {
+    "lock_icon": "functionalstorage:block/lock"
+  }
+}

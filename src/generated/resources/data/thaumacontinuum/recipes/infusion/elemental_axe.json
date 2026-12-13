@@ -1,0 +1,40 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "aqua": 16,
+    "arbor": 8
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:thaumium_axe"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:water_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:water_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:diamond"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:greatwood_log"
+      }
+    }
+  ],
+  "instability": 1,
+  "legacy_order": 21,
+  "research": "ELEMENTALAXE",
+  "result": {
+    "item": "thaumacontinuum:elemental_axe"
+  }
+}

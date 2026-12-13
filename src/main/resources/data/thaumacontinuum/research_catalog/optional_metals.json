@@ -1,0 +1,750 @@
+{
+  "format": 1,
+  "categories": [
+    {
+      "background": "thaumacontinuum:textures/gui/gui_researchback.png",
+      "icon": "thaumacontinuum:textures/misc/r_crucible.png",
+      "key": "ALCHEMY",
+      "research": [
+        {
+          "key": "PURETIN",
+          "category": "ALCHEMY",
+          "displayColumn": -4,
+          "displayRow": 7,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:tin_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "vitreus": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSTIN",
+          "category": "ALCHEMY",
+          "displayColumn": 2,
+          "displayRow": 7,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:tin_cluster"
+          },
+          "parents": [
+            "TRANSIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "permutatio": 2,
+            "vitreus": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PURESILVER",
+          "category": "ALCHEMY",
+          "displayColumn": -3,
+          "displayRow": 8,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:silver_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "lucrum": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSSILVER",
+          "category": "ALCHEMY",
+          "displayColumn": 1,
+          "displayRow": 8,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:silver_cluster"
+          },
+          "parents": [
+            "TRANSIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "permutatio": 2,
+            "lucrum": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PURELEAD",
+          "category": "ALCHEMY",
+          "displayColumn": -2,
+          "displayRow": 9,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:lead_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSLEAD",
+          "category": "ALCHEMY",
+          "displayColumn": 0,
+          "displayRow": 9,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:lead_cluster"
+          },
+          "parents": [
+            "TRANSIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "permutatio": 2,
+            "ordo": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PUREZINC",
+          "category": "ALCHEMY",
+          "displayColumn": -8,
+          "displayRow": 12,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:zinc_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "sano": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSZINC",
+          "category": "ALCHEMY",
+          "displayColumn": 6,
+          "displayRow": 12,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:zinc_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSTIN"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 3,
+            "sano": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PUREANTIMONY",
+          "category": "ALCHEMY",
+          "displayColumn": -7,
+          "displayRow": 12,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:antimony_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "aqua": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSANTIMONY",
+          "category": "ALCHEMY",
+          "displayColumn": 7,
+          "displayRow": 12,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:antimony_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSZINC",
+            "TRANSLEAD"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 3,
+            "aqua": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PURENICKEL",
+          "category": "ALCHEMY",
+          "displayColumn": -6,
+          "displayRow": 12,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:nickel_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "ignis": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSNICKEL",
+          "category": "ALCHEMY",
+          "displayColumn": 8,
+          "displayRow": 12,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:nickel_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSLEAD"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 3,
+            "ignis": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PURECOBALT",
+          "category": "ALCHEMY",
+          "displayColumn": -5,
+          "displayRow": 12,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:cobalt_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "instrumentum": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSCOBALT",
+          "category": "ALCHEMY",
+          "displayColumn": 9,
+          "displayRow": 12,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:cobalt_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSNICKEL"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 3,
+            "instrumentum": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PUREBISMUTH",
+          "category": "ALCHEMY",
+          "displayColumn": -8,
+          "displayRow": 14,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:bismuth_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "instrumentum": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSBISMUTH",
+          "category": "ALCHEMY",
+          "displayColumn": 6,
+          "displayRow": 14,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:bismuth_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSCOBALT"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 3,
+            "instrumentum": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PURESTEEL",
+          "category": "ALCHEMY",
+          "displayColumn": -7,
+          "displayRow": 14,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:steel_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSSTEEL",
+          "category": "ALCHEMY",
+          "displayColumn": 7,
+          "displayRow": 14,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:steel_cluster"
+          },
+          "parents": [
+            "TRANSIRON"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 3,
+            "ordo": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PUREBRONZE",
+          "category": "ALCHEMY",
+          "displayColumn": -6,
+          "displayRow": 14,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:bronze_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "instrumentum": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSBRONZE",
+          "category": "ALCHEMY",
+          "displayColumn": 8,
+          "displayRow": 14,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:bronze_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSTIN",
+            "TRANSCOPPER"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 3,
+            "instrumentum": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PUREELECTRUM",
+          "category": "ALCHEMY",
+          "displayColumn": -5,
+          "displayRow": 14,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:electrum_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "lucrum": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSELECTRUM",
+          "category": "ALCHEMY",
+          "displayColumn": 9,
+          "displayRow": 14,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:electrum_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSBRONZE",
+            "TRANSGOLD",
+            "TRANSSILVER"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 3,
+            "lucrum": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PUREBRASS",
+          "category": "ALCHEMY",
+          "displayColumn": -8,
+          "displayRow": 16,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:brass_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "instrumentum": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSBRASS",
+          "category": "ALCHEMY",
+          "displayColumn": 6,
+          "displayRow": 16,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:brass_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSBRONZE",
+            "TRANSZINC"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 3,
+            "instrumentum": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PUREINVAR",
+          "category": "ALCHEMY",
+          "displayColumn": -7,
+          "displayRow": 16,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:invar_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "gelum": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSINVAR",
+          "category": "ALCHEMY",
+          "displayColumn": 7,
+          "displayRow": 16,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:invar_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSBRONZE",
+            "TRANSNICKEL"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 3,
+            "gelum": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PURECUPRONICKEL",
+          "category": "ALCHEMY",
+          "displayColumn": -6,
+          "displayRow": 16,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:cupronickel_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "permutatio": 1,
+            "ignis": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSCUPRONICKEL",
+          "category": "ALCHEMY",
+          "displayColumn": 8,
+          "displayRow": 16,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:cupronickel_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSBRONZE",
+            "TRANSNICKEL"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 6,
+            "ignis": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PUREBATTERYALLOY",
+          "category": "ALCHEMY",
+          "displayColumn": -5,
+          "displayRow": 16,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:battery_alloy_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 3,
+            "aqua": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSBATTERYALLOY",
+          "category": "ALCHEMY",
+          "displayColumn": 9,
+          "displayRow": 16,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:battery_alloy_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSBRONZE",
+            "TRANSANTIMONY"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 6,
+            "ignis": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PURESOLDERINGALLOY",
+          "category": "ALCHEMY",
+          "displayColumn": -8,
+          "displayRow": 18,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:soldering_alloy_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 2,
+            "aqua": 1,
+            "vitreus": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSSOLDERINGALLOY",
+          "category": "ALCHEMY",
+          "displayColumn": 6,
+          "displayRow": 18,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:soldering_alloy_cluster"
+          },
+          "parents": [
+            "TRANSIRON",
+            "TRANSBRONZE",
+            "TRANSANTIMONY"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 6,
+            "ignis": 3
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "PUREALUMINUM",
+          "category": "ALCHEMY",
+          "displayColumn": -7,
+          "displayRow": 18,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:aluminum_cluster"
+          },
+          "parents": [
+            "PUREIRON"
+          ],
+          "aspects": {
+            "metallum": 3,
+            "ordo": 3,
+            "volatus": 1,
+            "ignis": 1
+          },
+          "pageCount": 2
+        },
+        {
+          "key": "TRANSALUMINUM",
+          "category": "ALCHEMY",
+          "displayColumn": 7,
+          "displayRow": 18,
+          "complexity": 1,
+          "isConcealed": true,
+          "isSecondary": true,
+          "icon_item": {
+            "item": "thaumacontinuum:aluminum_cluster"
+          },
+          "parents": [
+            "TRANSIRON"
+          ],
+          "aspects": {
+            "metallum": 5,
+            "permutatio": 3,
+            "volatus": 3,
+            "ordo": 3,
+            "ignis": 3
+          },
+          "pageCount": 2
+        }
+      ]
+    }
+  ]
+}

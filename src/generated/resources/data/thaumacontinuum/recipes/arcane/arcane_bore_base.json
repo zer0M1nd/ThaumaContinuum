@@ -1,0 +1,28 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "D": {
+      "item": "minecraft:dispenser"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "W": {
+      "item": "thaumacontinuum:greatwood_planks"
+    }
+  },
+  "pattern": [
+    "WIW",
+    "IDI",
+    "WIW"
+  ],
+  "research": "ARCANEBORE",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:arcane_bore_base"
+  },
+  "vis": {
+    "aer": 10,
+    "ordo": 10
+  }
+}

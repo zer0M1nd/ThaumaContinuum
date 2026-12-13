@@ -1,0 +1,62 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "cognitio": 10,
+    "ordo": 25,
+    "terra": 25,
+    "tutamen": 25
+  },
+  "center": {
+    "ingredient": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:quicksilver"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:quartz"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:order_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:quicksilver"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:quartz"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:order_shard"
+      }
+    }
+  ],
+  "instability": 4,
+  "legacy_order": 65,
+  "research": "FOCUSWARDING",
+  "result": {
+    "item": "thaumacontinuum:focus_warding"
+  }
+}

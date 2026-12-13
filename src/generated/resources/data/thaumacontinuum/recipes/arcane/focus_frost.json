@@ -1,0 +1,29 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "#": {
+      "item": "minecraft:diamond"
+    },
+    "C": {
+      "item": "thaumacontinuum:water_shard"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    }
+  },
+  "pattern": [
+    "CQC",
+    "Q#Q",
+    "CQC"
+  ],
+  "research": "FOCUSFROST",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:focus_frost"
+  },
+  "vis": {
+    "aqua": 10,
+    "ordo": 10,
+    "perditio": 10
+  }
+}

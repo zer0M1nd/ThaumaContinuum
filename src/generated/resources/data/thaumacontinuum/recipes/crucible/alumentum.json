@@ -1,0 +1,17 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "ignis": 3,
+    "perditio": 3,
+    "potentia": 3
+  },
+  "catalyst": {
+    "tag": "minecraft:coals"
+  },
+  "legacy_order": 6,
+  "research": "ALUMENTUM",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:alumentum"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "metallum": 1,
+    "ordo": 1
+  },
+  "catalyst": {
+    "tag": "forge:raw_materials/iron"
+  },
+  "legacy_order": 23,
+  "research": "PUREIRON",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:iron_cluster"
+  }
+}

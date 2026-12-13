@@ -1,0 +1,18 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "alienis": 16,
+    "cognitio": 16,
+    "ordo": 16,
+    "sano": 16
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:tallow_block"
+  },
+  "legacy_order": 33,
+  "research": "SANESOAP",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:sanity_soap"
+  }
+}

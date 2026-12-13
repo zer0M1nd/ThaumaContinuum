@@ -1,0 +1,41 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "item": "thaumacontinuum:primal_charm"
+    },
+    "Q": {
+      "item": "thaumacontinuum:arcane_stone_slab"
+    },
+    "S": {
+      "item": "thaumacontinuum:arcane_stone"
+    },
+    "T": {
+      "item": "thaumacontinuum:table"
+    }
+  },
+  "pattern": [
+    "IQI",
+    "SPS",
+    "GTG"
+  ],
+  "research": "FOCALMANIPULATION",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:focal_manipulator"
+  },
+  "vis": {
+    "aer": 32,
+    "aqua": 32,
+    "ignis": 32,
+    "ordo": 32,
+    "perditio": 32,
+    "terra": 32
+  }
+}

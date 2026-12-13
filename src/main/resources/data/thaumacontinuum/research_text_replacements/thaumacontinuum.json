@@ -1,0 +1,2289 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "id": "thaumacontinuum:primal_charm_zh_typo",
+      "research": "BASICARTIFACE",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.BASICARTIFACE.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 26,
+              "end": 43,
+              "sha256": "c7593bd4042fd5be7164130af497aec5409670c539af3f8b80ee93afc9b1d4d6"
+            }
+          ],
+          "replace": {
+            "text": "除了能够汇聚和引导元始要素和源质外，"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:advanced_duplicates",
+      "research": "ADVANCEDGOLEM",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.ADVANCEDGOLEM.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 49,
+              "end": 63,
+              "sha256": "e653976f25c56d12841e3acb675373beaa8359d016dfa8cf899145e30b06117c"
+            }
+          ],
+          "replace": {
+            "text": "同类型升级最多安装两次"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:bore_wand_text",
+      "research": "ARCANEBORE",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.ARCANEBORE.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 79,
+              "end": 88,
+              "sha256": "97adb88b15c676bcce21054eb8e10c0301bf54c3db7ce608dc399e9e102c2de5"
+            }
+          ],
+          "replace": {
+            "text": "使用法杖调整朝向"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:aspect_display_text",
+      "research": "ASPECTS",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "revival_features.tooltips.aspect_icons",
+      "client_conditions": [
+        {
+          "type": "thaumacontinuum:feature",
+          "modid": "thaumacontinuum",
+          "key": "tooltips.aspect_icons",
+          "scope": "client",
+          "value": true
+        }
+      ],
+      "keys": [
+        "tc.research_page.ASPECTS.3"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 16,
+              "end": 38,
+              "sha256": "429f61f49c47d3622f8297d8dad86d48bebb5167714c66144b2fdc156d91e334"
+            }
+          ],
+          "replace": {
+            "text": "将鼠标悬停于物品；默认显示要素图标，按Shift切回文字"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 40,
+              "end": 102,
+              "sha256": "832e902f56c989b3ad32020005a356c177fa164b194af8c685cc9b044ed3de8d"
+            }
+          ],
+          "replace": {
+            "text": " hover over the item for aspect icons, or hold Shift for text"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:bellows_redstone_text",
+      "research": "BELLOWS",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.BELLOWS.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 59,
+              "end": 82,
+              "sha256": "97b6705268203c20d8747cfd92e00d96906e11d6ce686893955feb9324292894"
+            }
+          ],
+          "replace": {
+            "text": "红石信号可停用风箱。"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:buffer_suction_text",
+      "research": "CENTRIFUGE",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.CENTRIFUGE.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 184,
+              "end": 186,
+              "sha256": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b"
+            }
+          ],
+          "replace": {
+            "text": "32"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:buffer_use_text",
+      "research": "CENTRIFUGE",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.CENTRIFUGE.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 141,
+              "end": 160,
+              "sha256": "cf372e24d0fef9042bcd14a09284616e246e0aac45fa15c63aa8334dfe6e7187"
+            }
+          ],
+          "replace": {
+            "text": "可能存有多种源质的设备中的源质非常有用"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:golem_liquid_text",
+      "research": "CORELIQUID",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.CORELIQUID.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 100,
+              "end": 156,
+              "sha256": "a8844cb853c1bd4972740ff5296b3f5f0ea971704c842c1f63008e6e4c8a08ba"
+            }
+          ],
+          "replace": {
+            "text": "移液容量为原始搬运量平方根向下取整×1000 mB，再乘服务器搬运倍率；世界中的液体按整桶取用。"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 324,
+              "end": 534,
+              "sha256": "36e990977f87991e17518bb567bb4107f32a4bc6d17d9a92d48253a2bff2846a"
+            }
+          ],
+          "replace": {
+            "text": " Liquid capacity is floor(sqrt(unscaled carrying capacity)) × 1000 mB, multiplied by the server cargo multiplier. World fluids are collected in whole buckets."
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:sorting_direction_text",
+      "research": "CORESORTING",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.CORESORTING.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 24,
+              "end": 68,
+              "sha256": "7d2d72241a0506a6fd6766091a06b1a83928116da3c6f698a6f055fc19296d9e"
+            }
+          ],
+          "replace": {
+            "text": "只有标记容器中已有该物品时，才会将其从绑定容器搬往标记容器"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:use_sneaking_text",
+      "research": "COREUSE",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.COREUSE.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "part": 1,
+              "start": 0,
+              "end": 18,
+              "sha256": "8819a46d33e75a6297a661e582e055cfa4b5451e813da6184359a5617f826482"
+            }
+          ],
+          "replace": {
+            "text": "你可以设定左击或右击，也可以让傀儡模拟潜行点击"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:alembic_phial_text",
+      "research": "DISTILESSENTIA",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.DISTILESSENTIA.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 127,
+              "end": 136,
+              "sha256": "31624977236c809b2ef22fc83b6dba6ec406a9ebe3d8c851691b7ac4b0dafede"
+            }
+          ],
+          "replace": {
+            "text": "取出蒸馏器中的要素"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:sword_sweep_text",
+      "research": "ELEMENTALSWORD",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.ELEMENTALSWORD.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 43,
+              "end": 67,
+              "sha256": "17a781d944a4f200e5ff0a87a3a3bbe43a3432d96932a32481ed3dab75bce6c2"
+            }
+          ],
+          "replace": {
+            "text": "会横扫附近的其他敌人"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:sword_use_text",
+      "research": "ELEMENTALSWORD",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.ELEMENTALSWORD.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 71,
+              "end": 73,
+              "sha256": "7db3993bf2d564b2e98bd7e47b85ef8f6f77e10c4eb85a33b01a462aa0bb1d1a"
+            },
+            {
+              "start": 109,
+              "end": 111,
+              "sha256": "7db3993bf2d564b2e98bd7e47b85ef8f6f77e10c4eb85a33b01a462aa0bb1d1a"
+            }
+          ],
+          "replace": {
+            "text": "持续使用"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 188,
+              "end": 196,
+              "sha256": "5a9cf40c7b2a1649529d903c56e64bdd3b2e82ed590cf9fe57f710d19403bb03"
+            },
+            {
+              "start": 341,
+              "end": 349,
+              "sha256": "5a9cf40c7b2a1649529d903c56e64bdd3b2e82ed590cf9fe57f710d19403bb03"
+            }
+          ],
+          "replace": {
+            "text": " using the sword"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:repair_source_text",
+      "research": "ENCHANT",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.ENCHANT.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 66,
+              "end": 74,
+              "sha256": "52b19548e2582b1c74e882763bee9eddcec3ac4d60b6605aa9a9a5a5761d6bcc"
+            }
+          ],
+          "replace": {
+            "text": "从物品栏中的法杖吸取魔力"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:focal_cost_text",
+      "research": "FOCALMANIPULATION",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.FOCALMANIPULATION.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 0,
+              "end": 16,
+              "sha256": "ea4059236c28eb97d32e5fef6c4db4323942f81333de5c9d4d4987ea0708c6ef"
+            }
+          ],
+          "replace": {
+            "text": "单次选择1–5项升级分别消耗280、612、910、1186、1395点经验；只按本次项数计费。"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 0,
+              "end": 34,
+              "sha256": "f1ba7fbb89dda0f641ae6c94ca84b764d0d99e977f3c842c6d0163042f6ddc07"
+            }
+          ],
+          "replace": {
+            "text": " The cost depends only on the current batch: 280, 612, 910, 1186 or 1395 XP points for 1–5 upgrades."
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:focus_controls_text",
+      "research": "FOCUSFIRE",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.FOCUSFIRE.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 24,
+              "end": 58,
+              "sha256": "ad146ef1d3581d0777b2c2fb86fe7292b3c00a8119bf5d2604b874c7fea91278"
+            }
+          ],
+          "replace": [
+            {
+              "text": "按下"
+            },
+            {
+              "keybind": "key.thaumacontinuum.change_focus"
+            },
+            {
+              "text": "打开选择菜单，再点击核心；潜行时按该键可卸下核心。"
+            }
+          ]
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 54,
+              "end": 61,
+              "sha256": "7e5a8b84f1bf1f4fef74e919cbf7f5cd203d26c25bf6dda65dc4853e8fc34398"
+            }
+          ],
+          "replace": [
+            {
+              "text": " "
+            },
+            [
+              {
+                "text": "press "
+              },
+              {
+                "keybind": "key.thaumacontinuum.change_focus"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:frost_ability_text",
+      "research": "FOCUSFROST",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.FOCUSFROST.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 42,
+              "end": 89,
+              "sha256": "3ede6d36d87537bd03960edf2e798a9c23c478a1ff21ff21986149c349e4a728"
+            }
+          ],
+          "replace": {
+            "text": "冰片会在实心表面反弹，可绕过拐角或击中多个敌人；不会将水结冰"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:pouch_return_text",
+      "research": "FOCUSPOUCH",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.FOCUSPOUCH.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 74,
+              "end": 90,
+              "sha256": "26c7e1dd416d6f57e950a4d072c69f1973c6c602b8cba16955392db2e9813951"
+            }
+          ],
+          "replace": {
+            "text": "且换下的核心优先返回原槽，失败时再尝试手袋与背包"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 208,
+              "end": 268,
+              "sha256": "de7aec45dbe72a029dc90f283ae66baefbba2a10efc95fc53e020529e7430405"
+            }
+          ],
+          "replace": {
+            "text": " and replaced foci return to their original slot first, then available pouch or inventory space"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:bell_key_text",
+      "research": "GOLEMBELL",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.GOLEMBELL.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 26,
+              "end": 28,
+              "sha256": "53b7eea70c504038cb3e7124b72eb27c4f8266ac94d8cc8a60c7c6b50bf2c91d"
+            }
+          ],
+          "replace": {
+            "keybind": "key.thaumacontinuum.change_focus"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 70,
+              "end": 80,
+              "sha256": "f496b10c44421d09ad313a57f672dc4b5d370f95e7129b72c1022ab30be9a73e"
+            }
+          ],
+          "replace": [
+            {
+              "text": " "
+            },
+            [
+              {
+                "text": "pressing "
+              },
+              {
+                "keybind": "key.thaumacontinuum.change_focus"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:bell_pickup_text",
+      "research": "GOLEMBELL",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.GOLEMBELL.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "part": 1,
+              "start": 6,
+              "end": 22,
+              "sha256": "8284e4f5a690a53f4ec0d728bdab76ab16484fee898336f930da774fba5230a2"
+            }
+          ],
+          "replace": {
+            "text": "完整拾起傀儡，保留升级与设置"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:golem_pickup_text",
+      "research": "GOLEMSTRAW",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.GOLEMSTRAW.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 93,
+              "end": 105,
+              "sha256": "cb338be19b9891c262c972704056f1bd0176c120ff651c54a56d30ae2e995cb2"
+            }
+          ],
+          "replace": {
+            "text": "使用傀儡使铃铛左击可以将其回收"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:golem_place_text",
+      "research": "GOLEMSTRAW",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.GOLEMSTRAW.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 72,
+              "end": 79,
+              "sha256": "cf14544edfc04dbee1570e93885ee5cc756b6a973b991927a3eab4815bfcfa86"
+            }
+          ],
+          "replace": {
+            "text": "右击（或潜行右击）"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:tallow_strength_text",
+      "research": "GOLEMTALLOW",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.GOLEMTALLOW.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 40,
+              "end": 45,
+              "sha256": "99fe84a357b996c2249fd20505af3b59a6ec6c8f79a8fc6e4614ad1730ebc001"
+            }
+          ],
+          "replace": {
+            "text": "力量: 一般"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:harness_fuel_text",
+      "research": "HOVERHARNESS",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.HOVERHARNESS.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 137,
+              "end": 158,
+              "sha256": "535552e2e81543a4c4212053a56a224af51662f8824b12e9f22b321560c94358"
+            }
+          ],
+          "replace": {
+            "text": "手持缰绳右击打开界面，放入装有Potentia的罐子"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:harness_key_text",
+      "research": "HOVERHARNESS",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.HOVERHARNESS.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 171,
+              "end": 174,
+              "sha256": "66804d12743756eb85fb3115e558e09a95661b3d0f176ac5318ac90dd6fe7811"
+            }
+          ],
+          "replace": {
+            "keybind": "key.thaumacontinuum.hover"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 470,
+              "end": 473,
+              "sha256": "aa93bcdf50ddb9afb4575be76ece7110e40e8d15b5d32a7dcc57eeb02a1382dd"
+            }
+          ],
+          "replace": [
+            {
+              "text": " "
+            },
+            {
+              "keybind": "key.thaumacontinuum.hover"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:enhanced_no_xp_text",
+      "research": "INFUSIONENCHANTMENT",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "revival_features.infusion.enhanced_enchanting",
+      "conditions": [
+        {
+          "type": "thaumacontinuum:feature",
+          "modid": "thaumacontinuum",
+          "key": "infusion.enhanced_enchanting",
+          "scope": "server",
+          "value": true
+        }
+      ],
+      "keys": [
+        "tc.research_page.INFUSIONENCHANTMENT.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 0,
+              "end": 65,
+              "sha256": "2cecd92da554c3686e0916650e566a0560b8cf6fbc1138ab69d2d76d015e4bc6"
+            }
+          ],
+          "replace": {
+            "text": "增强模式无需经验；以下源质费用仍须支付。"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 0,
+              "end": 215,
+              "sha256": "217369458e830862260f7f3852a27d0dedfccfda1fb50555f6021187e2849b6c"
+            }
+          ],
+          "replace": {
+            "text": " Enhanced mode requires no XP; the essentia costs below still apply."
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:enhanced_cost_words",
+      "research": "INFUSIONENCHANTMENT",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "revival_features.infusion.enhanced_enchanting",
+      "conditions": [
+        {
+          "type": "thaumacontinuum:feature",
+          "modid": "thaumacontinuum",
+          "key": "infusion.enhanced_enchanting",
+          "scope": "server",
+          "value": true
+        }
+      ],
+      "keys": [
+        "tc.research_page.INFUSIONENCHANTMENT.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 66,
+              "end": 79,
+              "sha256": "0e03aa88954c7c430e411d1e3f303ab48d6c7371c38018a32f07c614aa997276"
+            }
+          ],
+          "replace": {
+            "text": "每提升一级所需的源质"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 216,
+              "end": 317,
+              "sha256": "0ea6138439dac4b49cd79e7d34de6797c28f52700e7b70423023850dfd55c986"
+            }
+          ],
+          "replace": {
+            "text": " The following recipes list the essentia cost for each level gained."
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:enhanced_scaling_text",
+      "research": "INFUSIONENCHANTMENT",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "revival_features.infusion.enhanced_enchanting",
+      "conditions": [
+        {
+          "type": "thaumacontinuum:feature",
+          "modid": "thaumacontinuum",
+          "key": "infusion.enhanced_enchanting",
+          "scope": "server",
+          "value": true
+        }
+      ],
+      "keys": [
+        "tc.research_page.INFUSIONENCHANTMENT.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 144,
+              "end": 192,
+              "sha256": "9dee49f25f4a1c5b850aa61c2852844074bdddf7d1f35cb3d998ec4587098b63"
+            }
+          ],
+          "replace": {
+            "text": "消耗只乘本次增加的等级数；每个独立世界盐基座增加一级。"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 488,
+              "end": 635,
+              "sha256": "7d8d95d5b4397d0e75c3b904d6de00adc647e247c81e26d0f98706229840eead"
+            }
+          ],
+          "replace": {
+            "text": " Essentia cost is multiplied only by the levels gained in this operation; each separate salis mundus pedestal adds one level."
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:enhanced_other_cost_text",
+      "research": "INFUSIONENCHANTMENT",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "revival_features.infusion.enhanced_enchanting",
+      "conditions": [
+        {
+          "type": "thaumacontinuum:feature",
+          "modid": "thaumacontinuum",
+          "key": "infusion.enhanced_enchanting",
+          "scope": "server",
+          "value": true
+        }
+      ],
+      "keys": [
+        "tc.research_page.INFUSIONENCHANTMENT.3"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 0,
+              "end": 98,
+              "sha256": "6e1b8510cc6451a860dad5ab73ef8fdd9bab709c8dbf52010d36a09237c446c0"
+            }
+          ],
+          "replace": {
+            "text": "已有附魔不会额外增加源质或经验消耗。"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 0,
+              "end": 277,
+              "sha256": "85c3fff3b9a8de6796c3348e10bba167dc83cbf12a0489427caf011ed7c69c90"
+            }
+          ],
+          "replace": {
+            "text": " Existing enchantments do not add essentia or XP costs."
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:classic_other_cost_text",
+      "research": "INFUSIONENCHANTMENT",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "conditions": [
+        {
+          "type": "thaumacontinuum:feature",
+          "modid": "thaumacontinuum",
+          "key": "infusion.enhanced_enchanting",
+          "scope": "server",
+          "value": false
+        }
+      ],
+      "keys": [
+        "tc.research_page.INFUSIONENCHANTMENT.3"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 92,
+              "end": 97,
+              "sha256": "b58461ed23113a43fc7449f503b9bb94940042d987136fa66f9eeddbabebc02f"
+            }
+          ],
+          "replace": {
+            "text": "源质（经验只按本次目标附魔等级计算）"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 258,
+              "end": 276,
+              "sha256": "6ade4ec287db4c64725bc6050e284c32913eb16c90e712a6f25e8c52b0a6282e"
+            }
+          ],
+          "replace": {
+            "text": " will cost 30% more essentia, without extra XP for the other enchantments"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:void_jar_suction_text",
+      "research": "JARVOID",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.JARVOID.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 171,
+              "end": 190,
+              "sha256": "90aa9244ded02bd184e27ca222ea192d377fe3e43e94012fc9ea23582c814b5f"
+            }
+          ],
+          "replace": {
+            "text": "未满时：标签罐子>标签虚空罐子>普通罐子=无标签虚空罐子；虚空罐满后吸力下降"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:fertility_feed_text",
+      "research": "LAMPFERTILITY",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.LAMPFERTILITY.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 98,
+              "end": 132,
+              "sha256": "b90311e601bc2d9f5fc7d8ed87a8525efe7de72d5848074faeab8c662848166b"
+            }
+          ],
+          "replace": {
+            "text": "将育种灯接入源质管道系统即可供给"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:mirror_vis_text",
+      "research": "MIRROR",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.MIRROR.3"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 96,
+              "end": 98,
+              "sha256": "b44a0941a8b85cd6053c68d761cb3d7d9c9d732e62954e715cbadda0eeaccfb8"
+            }
+          ],
+          "replace": {
+            "text": "魔力"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:essentia_mirror_loss_text",
+      "research": "MIRRORESSENTIA",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.MIRRORESSENTIA.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 23,
+              "end": 58,
+              "sha256": "a2c7c4e46fa3712372623e2ec7181d9e0c79b7477a8e9592233f839b22ef8023"
+            }
+          ],
+          "replace": {
+            "text": "传输不会随机损失源质；对端区块必须保持加载。"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:nitor_heat_text",
+      "research": "NITOR",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.NITOR.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 25,
+              "end": 38,
+              "sha256": "3df391335036d352ec82f654ae5db054ebe1d4e961f937a477dca1bbe93d3acb"
+            }
+          ],
+          "replace": {
+            "text": "能为上方坩埚提供热量，但不能作为普通熔炉燃料"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:paving_material_text",
+      "research": "PAVETRAVEL",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.PAVETRAVEL.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 7,
+              "end": 11,
+              "sha256": "d443b2ab51cd99cea0eb27bc90bc635f82dfd5d1be2b1a830fd809fd1c78cd19"
+            }
+          ],
+          "replace": {
+            "text": "奥术石材"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:phial_reuse_text",
+      "research": "PHIAL",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.PHIAL.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 40,
+              "end": 89,
+              "sha256": "0be6accedd49d0e5b0829dabc3de2755359bb198615b1196ecaddb4b51bda643"
+            }
+          ],
+          "replace": {
+            "text": "倒出源质后会返还空安瓿，可再次装填。"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:arrow_recovery_text",
+      "research": "PRIMALARROW",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.PRIMALARROW.3"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "part": 1,
+              "start": 4,
+              "end": 41,
+              "sha256": "a303a4b5c731cabe148961d8855e9212d652bf7f19041025422c6ce66f2b5081"
+            }
+          ],
+          "replace": {
+            "text": "可在落地后拾取；无限附魔可完全免除射箭消耗"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "part": 1,
+              "start": 14,
+              "end": 152,
+              "sha256": "f60a16ba8f47bd383789815a0171469838e51e0b6717d8c64ec98f0788b7ac5c"
+            }
+          ],
+          "replace": {
+            "text": " can be recovered from the ground, and Infinity fully prevents ammunition consumption"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:research_scan_text",
+      "research": "RESEARCH",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.RESEARCH.3"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 82,
+              "end": 101,
+              "sha256": "83ac5e195cc3e2339b21f7427f0f8e3d4c7e752ce0c7b449a7c4a94848ec31b6"
+            }
+          ],
+          "replace": {
+            "text": "或已知其组成要素，扫描时便能发现它"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:primary_research_text",
+      "research": "RESEARCH",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.RESEARCH.8"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "part": 1,
+              "start": 80,
+              "end": 85,
+              "sha256": "443e4b32eee1187b9660372ba3ba89c60215c581a16ab0be177b4644c705e0be"
+            }
+          ],
+          "replace": {
+            "text": "需要笔记的主要研究"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:research_title_text",
+      "research": "RESEARCH",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.RESEARCH.9"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 0,
+              "end": 20,
+              "sha256": "d0e2ef7466d5a270546009f9dd4c1a7ac1dc54aad5ccbfcb96e2b71e02ec34e5"
+            }
+          ],
+          "replace": {
+            "text": "若该研究已满足前置并可研究"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 0,
+              "end": 61,
+              "sha256": "3c6f8c5a4161bddbff766038f0799baeb4a0644f6b8ca7b4e7d6eeb0529ad036"
+            }
+          ],
+          "replace": {
+            "text": " If the research prerequisites are met and it is available to research"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:blaze_environment_text",
+      "research": "ROD_blaze",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.ROD_blaze.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 48,
+              "end": 54,
+              "sha256": "2e391c09316d3fe694af1eda07350bb928cd46373bbc75c6b33eb14bcbfb9127"
+            }
+          ],
+          "replace": {
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:ice_environment_text",
+      "research": "ROD_ice",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.ROD_ice.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 46,
+              "end": 53,
+              "sha256": "ca44b03cf78d055ab0e6477487ad0a19fd61522c19c315b418542ffaf17e6782"
+            }
+          ],
+          "replace": {
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:staff_ratio_text",
+      "research": "ROD_greatwood_staff",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.ROD_greatwood_staff.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 22,
+              "end": 24,
+              "sha256": "7c6a5a792f7c1d745139d52775020a9fcd558693b44172de2dfc554968d95c71"
+            }
+          ],
+          "replace": {
+            "text": "2.5倍"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:empty_shield_text",
+      "research": "RUNICARMOR",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.RUNICARMOR.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 165,
+              "end": 196,
+              "sha256": "149465a1a1436009b1b25b09680f03c7c695c65b3a7a4b7d8cb905fe95699f4f"
+            }
+          ],
+          "replace": {
+            "text": "耗尽时护盾自身不再减免伤害"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:charged_delay_text",
+      "research": "RUNICCHARGED",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.RUNICCHARGED.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 28,
+              "end": 41,
+              "sha256": "5213d2cdc83282a2d6101d9699355542595b06af05d85700f2e1ae462b888f62"
+            }
+          ],
+          "replace": {
+            "text": "每次充能间隔缩短0.5秒（默认间隔的1/4）"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 118,
+              "end": 171,
+              "sha256": "863153028089138487eb6c6430c9783aad5175c0a7229c7bd8a4b46bab6a411c"
+            }
+          ],
+          "replace": {
+            "text": " reduces the recharge interval by 0.5 seconds (25% of the default interval)"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:charged_pair_text",
+      "research": "RUNICCHARGED",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.RUNICCHARGED.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 56,
+              "end": 67,
+              "sha256": "c688a17accc1c099dccf5c6e99a3dfb0021b9479e57d7a58c8158931598d58c6"
+            }
+          ],
+          "replace": {
+            "text": "两只合计缩短1秒（默认间隔的一半）"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 216,
+              "end": 260,
+              "sha256": "9a24805834196623b48cc168d97d98b4ecc5775dfd3ccb29aab9142c7c6f5949"
+            }
+          ],
+          "replace": {
+            "text": " reducing the interval by a total of one second for two rings (half the default interval)"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:sceptre_discount_text",
+      "research": "SCEPTRE",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.SCEPTRE.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 71,
+              "end": 73,
+              "sha256": "d1ce334b6a7f364b1e97ebb9e661f6d4cf6e20aa741aba4b8f198417aea18326"
+            }
+          ],
+          "replace": {
+            "text": "10%"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:golem_tags_text",
+      "research": "UPGRADEENTROPY",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.UPGRADEENTROPY.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 71,
+              "end": 75,
+              "sha256": "3f1a8f2f64553a32335c082f9e6f841b5e5e9f8922f83729c22c33c8ce01f820"
+            }
+          ],
+          "replace": {
+            "text": "物品标签"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 266,
+              "end": 280,
+              "sha256": "d199a1638a088a5a587cbb5e4ee3d4b03fb47186cad7bf18ed67266014868550"
+            }
+          ],
+          "replace": {
+            "text": " item tags"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:fire_slots_text",
+      "research": "UPGRADEFIRE",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.UPGRADEFIRE.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 10,
+              "end": 20,
+              "sha256": "2ef84143ae048d47a3000eed13de4a717de26964b05639b10bcf3c2752dbdb1f"
+            }
+          ],
+          "replace": {
+            "text": "过滤槽（增加数量取决于基础槽位数）"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:charger_direction_text",
+      "research": "VISCHARGERELAY",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.VISCHARGERELAY.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 103,
+              "end": 122,
+              "sha256": "fa4032b0fac7235eeb37b829bd9528ea53349f32fae20486a9d30d8b06a3279b"
+            }
+          ],
+          "replace": {
+            "text": "从中继网络抽取魔力，为台内法杖充能"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:stabilizer_text",
+      "research": "VISPOWER",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.VISPOWER.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 113,
+              "end": 124,
+              "sha256": "3775f00d645d4188b7160d609c1520d32e7ebe5838b1b7749cc693c72f9f6643"
+            }
+          ],
+          "replace": {
+            "text": "先将节点稳定器放在节点下方，再制作"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:relay_text",
+      "research": "VISPOWER",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.VISPOWER.3"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "part": 1,
+              "start": 118,
+              "end": 151,
+              "sha256": "0633faa49b2275330cfbefa63d536bf29d9a78671144e1b90ba881596ad5dd68"
+            }
+          ],
+          "replace": {
+            "text": "充能节点附近8格内可安放任意数量的中继器，中继器之间也能互相传导魔力"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:directional_suction_text",
+      "research": "TUBEFILTER",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.TUBEFILTER.2"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "part": 1,
+              "start": 7,
+              "end": 38,
+              "sha256": "6894bc543a0dab2590328c565af6c67542fedc1d18da1849d0d49366ec439d1c"
+            }
+          ],
+          "replace": {
+            "text": "只接受一个方向传来的吸力，蓝色标记指示接受吸力的一侧"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:temporary_warp_text",
+      "research": "WARP",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "keys": [
+        "tc.research_page.WARP.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 109,
+              "end": 123,
+              "sha256": "9cca2a148993ed605cb15a86e8f5f9dd8b76c10f6caa1496a6a281246344c807"
+            }
+          ],
+          "replace": {
+            "text": "临时扭曲会随时间消退；永久扭曲尚无已知的消除方法"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:carry_text_golemwood",
+      "research": "GOLEMWOOD",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "general.golem_carry_multiplier",
+      "conditions": [
+        {
+          "type": "thaumacontinuum:config",
+          "modid": "thaumacontinuum",
+          "key": "general.golem_carry_multiplier",
+          "value": 1,
+          "operator": "ne",
+          "scope": "server"
+        }
+      ],
+      "keys": [
+        "tc.research_page.GOLEMWOOD.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 59,
+              "end": 65,
+              "sha256": "2b0330d89098ee1a17618b8260d73329b8e147806b84188b7cdc5f231f98330c"
+            }
+          ],
+          "replace": {
+            "text": "运载量：基础4，乘服务器搬运倍率"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 177,
+              "end": 191,
+              "sha256": "ff7aef069e46ec2820b9ebd371db36a4a2b7b5982b4262fb11383b59d1199d64"
+            }
+          ],
+          "replace": {
+            "text": " Carry Limit: base 4 × server cargo multiplier"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:carry_text_golemtallow",
+      "research": "GOLEMTALLOW",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "general.golem_carry_multiplier",
+      "conditions": [
+        {
+          "type": "thaumacontinuum:config",
+          "modid": "thaumacontinuum",
+          "key": "general.golem_carry_multiplier",
+          "value": 1,
+          "operator": "ne",
+          "scope": "server"
+        }
+      ],
+      "keys": [
+        "tc.research_page.GOLEMTALLOW.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 53,
+              "end": 59,
+              "sha256": "b8548431ec0772043f777774ddd881a19327734546638e15b571575542b882f1"
+            }
+          ],
+          "replace": {
+            "text": "运载量：基础8，乘服务器搬运倍率"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 190,
+              "end": 204,
+              "sha256": "befd816d9e9a07747cc5bb5f27a30324333783b54d95dad04b455097514dfae7"
+            }
+          ],
+          "replace": {
+            "text": " Carry Limit: base 8 × server cargo multiplier"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:carry_text_golemclay",
+      "research": "GOLEMCLAY",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "general.golem_carry_multiplier",
+      "conditions": [
+        {
+          "type": "thaumacontinuum:config",
+          "modid": "thaumacontinuum",
+          "key": "general.golem_carry_multiplier",
+          "value": 1,
+          "operator": "ne",
+          "scope": "server"
+        }
+      ],
+      "keys": [
+        "tc.research_page.GOLEMCLAY.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 71,
+              "end": 77,
+              "sha256": "b8548431ec0772043f777774ddd881a19327734546638e15b571575542b882f1"
+            }
+          ],
+          "replace": {
+            "text": "运载量：基础8，乘服务器搬运倍率"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 199,
+              "end": 213,
+              "sha256": "befd816d9e9a07747cc5bb5f27a30324333783b54d95dad04b455097514dfae7"
+            }
+          ],
+          "replace": {
+            "text": " Carry Limit: base 8 × server cargo multiplier"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:carry_text_golemflesh",
+      "research": "GOLEMFLESH",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "general.golem_carry_multiplier",
+      "conditions": [
+        {
+          "type": "thaumacontinuum:config",
+          "modid": "thaumacontinuum",
+          "key": "general.golem_carry_multiplier",
+          "value": 1,
+          "operator": "ne",
+          "scope": "server"
+        }
+      ],
+      "keys": [
+        "tc.research_page.GOLEMFLESH.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 89,
+              "end": 95,
+              "sha256": "2b0330d89098ee1a17618b8260d73329b8e147806b84188b7cdc5f231f98330c"
+            }
+          ],
+          "replace": {
+            "text": "运载量：基础4，乘服务器搬运倍率"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 237,
+              "end": 251,
+              "sha256": "ff7aef069e46ec2820b9ebd371db36a4a2b7b5982b4262fb11383b59d1199d64"
+            }
+          ],
+          "replace": {
+            "text": " Carry Limit: base 4 × server cargo multiplier"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:carry_text_golemstone",
+      "research": "GOLEMSTONE",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "general.golem_carry_multiplier",
+      "conditions": [
+        {
+          "type": "thaumacontinuum:config",
+          "modid": "thaumacontinuum",
+          "key": "general.golem_carry_multiplier",
+          "value": 1,
+          "operator": "ne",
+          "scope": "server"
+        }
+      ],
+      "keys": [
+        "tc.research_page.GOLEMSTONE.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 69,
+              "end": 76,
+              "sha256": "0f9e112c21d67daff1328954654f8d4056be081880811f2864de6a7766207e62"
+            }
+          ],
+          "replace": {
+            "text": "运载量：基础16，乘服务器搬运倍率"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 240,
+              "end": 255,
+              "sha256": "e75f1ef28e9379911cea5416d48a91a7677d2aaaf4c1911a4639669ac4008bf1"
+            }
+          ],
+          "replace": {
+            "text": " Carry Limit: base 16 × server cargo multiplier"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:carry_text_golemiron",
+      "research": "GOLEMIRON",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "general.golem_carry_multiplier",
+      "conditions": [
+        {
+          "type": "thaumacontinuum:config",
+          "modid": "thaumacontinuum",
+          "key": "general.golem_carry_multiplier",
+          "value": 1,
+          "operator": "ne",
+          "scope": "server"
+        }
+      ],
+      "keys": [
+        "tc.research_page.GOLEMIRON.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 69,
+              "end": 76,
+              "sha256": "fe3e41f0730c47040f27ff51594b22ceec0849792fc8e38c63dac59a3b1164fe"
+            }
+          ],
+          "replace": {
+            "text": "运载量：基础32，乘服务器搬运倍率"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 220,
+              "end": 235,
+              "sha256": "9f89962acf2fe946adfec5a76288f1ef4f4afa25553d71fa95c1fa996cbaa0f4"
+            }
+          ],
+          "replace": {
+            "text": " Carry Limit: base 32 × server cargo multiplier"
+          }
+        }
+      }
+    },
+    {
+      "id": "thaumacontinuum:carry_text_golemthaumium",
+      "research": "GOLEMTHAUMIUM",
+      "kind": "continuation",
+      "provider": "thaumacontinuum",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘时代 4",
+          "en_us": "Thaumcraft 4"
+        }
+      },
+      "configuration": "general.golem_carry_multiplier",
+      "conditions": [
+        {
+          "type": "thaumacontinuum:config",
+          "modid": "thaumacontinuum",
+          "key": "general.golem_carry_multiplier",
+          "value": 1,
+          "operator": "ne",
+          "scope": "server"
+        }
+      ],
+      "keys": [
+        "tc.research_page.GOLEMTHAUMIUM.1"
+      ],
+      "translations": {
+        "zh_cn": {
+          "spans": [
+            {
+              "start": 68,
+              "end": 75,
+              "sha256": "fe3e41f0730c47040f27ff51594b22ceec0849792fc8e38c63dac59a3b1164fe"
+            }
+          ],
+          "replace": {
+            "text": "运载量：基础32，乘服务器搬运倍率"
+          }
+        },
+        "en_us": {
+          "spans": [
+            {
+              "start": 268,
+              "end": 283,
+              "sha256": "9f89962acf2fe946adfec5a76288f1ef4f4afa25553d71fa95c1fa996cbaa0f4"
+            }
+          ],
+          "replace": {
+            "text": " Carry Limit: base 32 × server cargo multiplier"
+          }
+        }
+      }
+    }
+  ]
+}

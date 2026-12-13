@@ -1,0 +1,19 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "aqua": 2,
+    "ignis": 2,
+    "ordo": 2,
+    "perditio": 2,
+    "terra": 2
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:air_shard"
+  },
+  "legacy_order": 0,
+  "research": "CRUCIBLE",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:balanced_shard"
+  }
+}

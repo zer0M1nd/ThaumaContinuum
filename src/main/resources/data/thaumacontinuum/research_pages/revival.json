@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "key": "REVIVAL_RESEARCH_ASSISTANCE",
+      "pages": [
+        {
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.REVIVAL_RESEARCH_ASSISTANCE.1"
+          },
+          "id": "thaumacontinuum:REVIVAL_RESEARCH_ASSISTANCE/page/1",
+          "page_break": true,
+          "import_legacy": true
+        }
+      ]
+    },
+    {
+      "key": "REVIVAL_ASPECT_RELATIONS",
+      "pages": [
+        {
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.REVIVAL_ASPECT_RELATIONS.1"
+          },
+          "id": "thaumacontinuum:REVIVAL_ASPECT_RELATIONS/page/1",
+          "page_break": true,
+          "import_legacy": true
+        }
+      ]
+    },
+    {
+      "key": "REVIVAL_RESEARCH_CONNECTIONS",
+      "pages": [
+        {
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.REVIVAL_RESEARCH_CONNECTIONS.1"
+          },
+          "id": "thaumacontinuum:REVIVAL_RESEARCH_CONNECTIONS/page/1",
+          "page_break": true,
+          "import_legacy": true
+        }
+      ]
+    },
+    {
+      "key": "REVIVAL_LISTENING_GUIDANCE",
+      "pages": [
+        {
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.REVIVAL_LISTENING_GUIDANCE.1"
+          },
+          "id": "thaumacontinuum:REVIVAL_LISTENING_GUIDANCE/page/1",
+          "page_break": true,
+          "import_legacy": true
+        }
+      ]
+    }
+  ]
+}

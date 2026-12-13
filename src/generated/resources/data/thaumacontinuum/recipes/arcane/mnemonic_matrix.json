@@ -1,0 +1,29 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "A": {
+      "item": "thaumacontinuum:amber"
+    },
+    "B": {
+      "item": "thaumacontinuum:zombie_brain"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "IAI",
+    "ABA",
+    "IAI"
+  ],
+  "research": "THAUMATORIUM",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:mnemonic_matrix"
+  },
+  "vis": {
+    "aqua": 5,
+    "ignis": 5,
+    "ordo": 5
+  }
+}

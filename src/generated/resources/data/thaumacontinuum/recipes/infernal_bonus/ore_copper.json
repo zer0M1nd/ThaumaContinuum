@@ -1,0 +1,11 @@
+{
+  "type": "thaumacontinuum:infernal_bonus",
+  "base_count": 0,
+  "ingredient": {
+    "tag": "forge:ores/copper"
+  },
+  "legacy_order": 103,
+  "result": {
+    "item": "thaumacontinuum:copper_nugget"
+  }
+}

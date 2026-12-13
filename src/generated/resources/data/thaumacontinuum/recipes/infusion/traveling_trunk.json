@@ -1,0 +1,42 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "iter": 4,
+    "motus": 4,
+    "spiritus": 4,
+    "vacuos": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:hungry_chest"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:greatwood_planks"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:golem_wood"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:greatwood_planks"
+      }
+    }
+  ],
+  "instability": 3,
+  "legacy_order": 6,
+  "research": "TRAVELTRUNK",
+  "result": {
+    "item": "thaumacontinuum:traveling_trunk"
+  }
+}

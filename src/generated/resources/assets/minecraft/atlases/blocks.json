@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:blocks/woodplain"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:blocks/empty"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:blocks/manapod_stem_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:blocks/manapod_stem_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:blocks/manapod_stem_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:blocks/paving_stone_travel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:blocks/paving_stone_warding"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:items/mana_bean"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:models/trunk"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:models/table"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:models/restable"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "thaumacontinuum:models/vis_relay"
+    }
+  ]
+}

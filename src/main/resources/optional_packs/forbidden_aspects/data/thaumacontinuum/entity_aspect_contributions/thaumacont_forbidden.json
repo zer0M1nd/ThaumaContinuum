@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "entity": "minecraft:creeper",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:ira": 2
+      }
+    },
+    {
+      "entity": "minecraft:creeper",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:ira": 2
+      },
+      "variant": "powered"
+    },
+    {
+      "entity": "minecraft:ender_dragon",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:superbia": 10
+      }
+    },
+    {
+      "entity": "minecraft:enderman",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:superbia": 4,
+        "thaumacont_forbidden:invidia": 4
+      }
+    },
+    {
+      "entity": "minecraft:ghast",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:infernus": 3,
+        "thaumacont_forbidden:ira": 3
+      }
+    },
+    {
+      "entity": "minecraft:magma_cube",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:infernus": 1
+      }
+    },
+    {
+      "entity": "minecraft:ocelot",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:desidia": 3
+      }
+    },
+    {
+      "entity": "minecraft:pig",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:gula": 3
+      }
+    },
+    {
+      "entity": "minecraft:wither",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:infernus": 7,
+        "thaumacont_forbidden:ira": 7
+      }
+    },
+    {
+      "entity": "minecraft:wither_skeleton",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:infernus": 3
+      }
+    },
+    {
+      "entity": "minecraft:zombified_piglin",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:ira": 6
+      }
+    },
+    {
+      "entity": "thaumacontinuum:brainy_zombie",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:ira": 3
+      }
+    },
+    {
+      "entity": "thaumacontinuum:fire_bat",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:ira": 1,
+        "thaumacont_forbidden:infernus": 2
+      }
+    },
+    {
+      "entity": "thaumacontinuum:giant_brainy_zombie",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:ira": 4
+      }
+    }
+  ]
+}

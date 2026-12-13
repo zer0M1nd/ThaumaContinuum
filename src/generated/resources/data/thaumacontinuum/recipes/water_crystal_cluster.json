@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:water_shard"
+    },
+    {
+      "item": "thaumacontinuum:water_shard"
+    },
+    {
+      "item": "thaumacontinuum:water_shard"
+    },
+    {
+      "item": "thaumacontinuum:water_shard"
+    },
+    {
+      "item": "thaumacontinuum:water_shard"
+    },
+    {
+      "item": "thaumacontinuum:water_shard"
+    }
+  ],
+  "result": {
+    "item": "thaumacontinuum:water_crystal_cluster"
+  }
+}

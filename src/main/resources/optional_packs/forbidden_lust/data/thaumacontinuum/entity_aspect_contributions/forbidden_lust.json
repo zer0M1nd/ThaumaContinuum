@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "entity": "thaumacontinuum:taintacle",
+      "operation": "add",
+      "aspects": {
+        "thaumacont_forbidden:luxuria": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumacont_heartwork:proud_void_ingot",
+      "required": false
+    }
+  ]
+}

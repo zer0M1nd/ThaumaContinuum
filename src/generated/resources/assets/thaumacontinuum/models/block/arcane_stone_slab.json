@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "thaumacontinuum:block/arcane_stone",
+    "side": "thaumacontinuum:block/arcane_stone",
+    "top": "thaumacontinuum:block/arcane_stone"
+  }
+}

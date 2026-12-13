@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "thaumacontinuum:block/golem_fetter"
+    },
+    "powered=true": {
+      "model": "thaumacontinuum:block/golem_fetter_active"
+    }
+  }
+}

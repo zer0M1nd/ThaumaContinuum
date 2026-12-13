@@ -1,0 +1,25 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "iter": 8,
+    "praecantatio": 4,
+    "volatus": 8
+  },
+  "base_xp": 5,
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:nitor"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    }
+  ],
+  "enchantment": "thaumacontinuum:haste",
+  "instability": 3,
+  "legacy_order": 70,
+  "research": "INFUSIONENCHANTMENT"
+}

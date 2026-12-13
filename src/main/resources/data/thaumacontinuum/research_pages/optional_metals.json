@@ -1,0 +1,872 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "key": "PURETIN",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PURETIN/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PURETIN.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PURETIN/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_tin",
+              "thaumacontinuum:crucible/pure_tin_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSTIN",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSTIN/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSTIN.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSTIN/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_tin"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PURESILVER",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PURESILVER/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PURESILVER.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PURESILVER/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_silver",
+              "thaumacontinuum:crucible/pure_silver_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSSILVER",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSSILVER/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSSILVER.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSSILVER/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_silver"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PURELEAD",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PURELEAD/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PURELEAD.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PURELEAD/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_lead",
+              "thaumacontinuum:crucible/pure_lead_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSLEAD",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSLEAD/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSLEAD.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSLEAD/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_lead"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PUREZINC",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PUREZINC/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PUREZINC.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PUREZINC/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_zinc",
+              "thaumacontinuum:crucible/pure_zinc_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSZINC",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSZINC/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSZINC.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSZINC/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_zinc"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PUREANTIMONY",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PUREANTIMONY/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PUREANTIMONY.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PUREANTIMONY/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_antimony",
+              "thaumacontinuum:crucible/pure_antimony_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSANTIMONY",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSANTIMONY/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSANTIMONY.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSANTIMONY/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_antimony"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PURENICKEL",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PURENICKEL/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PURENICKEL.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PURENICKEL/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_nickel",
+              "thaumacontinuum:crucible/pure_nickel_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSNICKEL",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSNICKEL/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSNICKEL.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSNICKEL/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_nickel"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PURECOBALT",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PURECOBALT/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PURECOBALT.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PURECOBALT/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_cobalt",
+              "thaumacontinuum:crucible/pure_cobalt_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSCOBALT",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSCOBALT/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSCOBALT.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSCOBALT/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_cobalt"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PUREBISMUTH",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PUREBISMUTH/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PUREBISMUTH.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PUREBISMUTH/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_bismuth",
+              "thaumacontinuum:crucible/pure_bismuth_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSBISMUTH",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSBISMUTH/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSBISMUTH.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSBISMUTH/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_bismuth"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PURESTEEL",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PURESTEEL/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PURESTEEL.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PURESTEEL/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_steel",
+              "thaumacontinuum:crucible/pure_steel_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSSTEEL",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSSTEEL/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSSTEEL.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSSTEEL/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_steel"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PUREBRONZE",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PUREBRONZE/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PUREBRONZE.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PUREBRONZE/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_bronze",
+              "thaumacontinuum:crucible/pure_bronze_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSBRONZE",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSBRONZE/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSBRONZE.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSBRONZE/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_bronze"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PUREELECTRUM",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PUREELECTRUM/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PUREELECTRUM.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PUREELECTRUM/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_electrum",
+              "thaumacontinuum:crucible/pure_electrum_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSELECTRUM",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSELECTRUM/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSELECTRUM.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSELECTRUM/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_electrum"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PUREBRASS",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PUREBRASS/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PUREBRASS.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PUREBRASS/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_brass",
+              "thaumacontinuum:crucible/pure_brass_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSBRASS",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSBRASS/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSBRASS.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSBRASS/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_brass"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PUREINVAR",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PUREINVAR/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PUREINVAR.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PUREINVAR/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_invar",
+              "thaumacontinuum:crucible/pure_invar_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSINVAR",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSINVAR/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSINVAR.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSINVAR/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_invar"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PURECUPRONICKEL",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PURECUPRONICKEL/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PURECUPRONICKEL.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PURECUPRONICKEL/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_cupronickel",
+              "thaumacontinuum:crucible/pure_cupronickel_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSCUPRONICKEL",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSCUPRONICKEL/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSCUPRONICKEL.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSCUPRONICKEL/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_cupronickel"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PUREBATTERYALLOY",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PUREBATTERYALLOY/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PUREBATTERYALLOY.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PUREBATTERYALLOY/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_battery_alloy",
+              "thaumacontinuum:crucible/pure_battery_alloy_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSBATTERYALLOY",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSBATTERYALLOY/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSBATTERYALLOY.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSBATTERYALLOY/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_battery_alloy"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PURESOLDERINGALLOY",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PURESOLDERINGALLOY/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PURESOLDERINGALLOY.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PURESOLDERINGALLOY/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_soldering_alloy",
+              "thaumacontinuum:crucible/pure_soldering_alloy_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSSOLDERINGALLOY",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSSOLDERINGALLOY/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSSOLDERINGALLOY.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSSOLDERINGALLOY/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_soldering_alloy"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "PUREALUMINUM",
+      "pages": [
+        {
+          "id": "thaumacontinuum:PUREALUMINUM/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.PUREALUMINUM.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:PUREALUMINUM/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/pure_aluminum",
+              "thaumacontinuum:crucible/pure_aluminum_from_raw"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    },
+    {
+      "key": "TRANSALUMINUM",
+      "pages": [
+        {
+          "id": "thaumacontinuum:TRANSALUMINUM/text",
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.TRANSALUMINUM.1"
+          },
+          "page_break": true
+        },
+        {
+          "id": "thaumacontinuum:TRANSALUMINUM/recipe",
+          "type": "CRUCIBLE_CRAFTING",
+          "recipe": {
+            "kind": "reference",
+            "class": "modern",
+            "keys": [
+              "thaumacontinuum:crucible/transmute_aluminum"
+            ]
+          },
+          "page_break": true
+        }
+      ]
+    }
+  ]
+}

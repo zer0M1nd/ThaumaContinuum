@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:primordial_pearl"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

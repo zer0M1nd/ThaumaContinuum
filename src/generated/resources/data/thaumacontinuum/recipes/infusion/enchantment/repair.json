@@ -1,0 +1,25 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "fabrico": 10,
+    "ordo": 10,
+    "praecantatio": 8
+  },
+  "base_xp": 6,
+  "components": [
+    {
+      "ingredient": {
+        "item": "minecraft:anvil"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    }
+  ],
+  "enchantment": "thaumacontinuum:repair",
+  "instability": 4,
+  "legacy_order": 69,
+  "research": "INFUSIONENCHANTMENT"
+}

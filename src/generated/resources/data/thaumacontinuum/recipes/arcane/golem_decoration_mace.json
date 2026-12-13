@@ -1,0 +1,22 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "III",
+    "III",
+    " I "
+  ],
+  "research": "TINYHAMMER",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_decoration_mace"
+  },
+  "vis": {
+    "ignis": 4,
+    "terra": 4
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "model": "thaumacontinuum:item/sinister_stone_active",
+      "predicate": {
+        "thaumacontinuum:sinister": 1.0
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "thaumacontinuum:item/sinister_stone"
+  }
+}

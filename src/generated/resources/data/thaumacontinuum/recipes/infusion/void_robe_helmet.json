@@ -1,0 +1,55 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "alienis": 16,
+    "metallum": 16,
+    "pannus": 16,
+    "praecantatio": 16,
+    "sensus": 16,
+    "tutamen": 16,
+    "vacuos": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:void_helmet"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:goggles"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:enchanted_fabric"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:enchanted_fabric"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:enchanted_fabric"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:enchanted_fabric"
+      }
+    }
+  ],
+  "instability": 6,
+  "legacy_order": 31,
+  "research": "ARMORVOIDFORTRESS",
+  "result": {
+    "item": "thaumacontinuum:void_robe_helmet"
+  }
+}

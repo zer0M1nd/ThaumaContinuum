@@ -1,0 +1,31 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "ordo": 12,
+    "praecantatio": 6,
+    "vitreus": 6
+  },
+  "center": {
+    "ingredient": {
+      "item": "minecraft:quartz_block"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:balanced_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:order_shard"
+      }
+    }
+  ],
+  "instability": 3,
+  "legacy_order": 58,
+  "research": "ROD_quartz",
+  "result": {
+    "item": "thaumacontinuum:wand_rod_quartz"
+  }
+}

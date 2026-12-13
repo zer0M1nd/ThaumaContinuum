@@ -1,0 +1,34 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "A": {
+      "item": "thaumacontinuum:air_shard"
+    },
+    "B": {
+      "item": "minecraft:iron_ingot"
+    },
+    "E": {
+      "item": "thaumacontinuum:earth_shard"
+    },
+    "N": {
+      "item": "thaumacontinuum:nitor"
+    },
+    "W": {
+      "item": "thaumacontinuum:greatwood_planks"
+    }
+  },
+  "pattern": [
+    "WEW",
+    "BNB",
+    "WAW"
+  ],
+  "research": "LEVITATOR",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:levitator"
+  },
+  "vis": {
+    "aer": 10,
+    "terra": 5
+  }
+}

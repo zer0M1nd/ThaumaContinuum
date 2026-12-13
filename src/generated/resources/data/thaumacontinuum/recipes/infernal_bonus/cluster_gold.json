@@ -1,0 +1,11 @@
+{
+  "type": "thaumacontinuum:infernal_bonus",
+  "base_count": 0,
+  "ingredient": {
+    "item": "thaumacontinuum:gold_cluster"
+  },
+  "legacy_order": 0,
+  "result": {
+    "item": "minecraft:gold_nugget"
+  }
+}

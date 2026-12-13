@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "categories": [
+    {
+      "background": "thaumacontinuum:textures/gui/gui_researchback.png",
+      "icon": "thaumacontinuum:textures/misc/r_thaumaturgy.png",
+      "key": "THAUMATURGY",
+      "research": [
+        {
+          "key": "CAP_silver",
+          "category": "THAUMATURGY",
+          "displayColumn": 5,
+          "displayRow": 1,
+          "complexity": 1,
+          "aspects": [
+            {
+              "aspect": "metallum",
+              "amount": 3
+            },
+            {
+              "aspect": "lucrum",
+              "amount": 3
+            },
+            {
+              "aspect": "instrumentum",
+              "amount": 3
+            },
+            {
+              "aspect": "auram",
+              "amount": 3
+            }
+          ],
+          "parents": [
+            "CAP_gold",
+            "INFUSION"
+          ],
+          "isConcealed": true,
+          "pageCount": 3,
+          "icon_item": {
+            "item": "thaumacontinuum:wand_cap_silver",
+            "metadata": 0,
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "thaumacontinuum:block/arcane_ear_off"
+    },
+    "powered=true": {
+      "model": "thaumacontinuum:block/arcane_ear_on"
+    }
+  }
+}

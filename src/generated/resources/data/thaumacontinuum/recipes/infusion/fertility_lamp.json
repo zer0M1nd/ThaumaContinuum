@@ -1,0 +1,51 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "bestia": 16,
+    "lux": 8,
+    "victus": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:arcane_lamp"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:wheat"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:fire_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:carrot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:fire_shard"
+      }
+    }
+  ],
+  "instability": 4,
+  "legacy_order": 27,
+  "research": "LAMPFERTILITY",
+  "result": {
+    "item": "thaumacontinuum:fertility_lamp"
+  }
+}

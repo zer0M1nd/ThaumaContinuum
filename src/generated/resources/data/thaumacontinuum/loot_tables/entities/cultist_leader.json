@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:rare_loot_bag"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

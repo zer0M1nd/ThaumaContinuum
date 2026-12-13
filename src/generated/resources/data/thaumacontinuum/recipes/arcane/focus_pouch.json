@@ -1,0 +1,28 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "B": {
+      "item": "thaumacontinuum:mundane_belt"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "pattern": [
+    "LGL",
+    "LBL",
+    "LLL"
+  ],
+  "research": "FOCUSPOUCH",
+  "result": {
+    "item": "thaumacontinuum:focus_pouch"
+  },
+  "vis": {
+    "ordo": 10,
+    "perditio": 10,
+    "terra": 10
+  }
+}

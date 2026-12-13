@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "thaumacontinuum:item/focus_hellbat_orn",
+    "layer1": "thaumacontinuum:item/focus_hellbat"
+  }
+}

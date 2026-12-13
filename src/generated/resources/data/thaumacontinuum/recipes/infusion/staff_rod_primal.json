@@ -1,0 +1,65 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "aer": 32,
+    "aqua": 32,
+    "ignis": 32,
+    "ordo": 32,
+    "perditio": 32,
+    "praecantatio": 64,
+    "terra": 32
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:wand_rod_silverwood"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:primal_charm"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:wand_rod_obsidian"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:wand_rod_ice"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:wand_rod_quartz"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:primal_charm"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:wand_rod_reed"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:wand_rod_blaze"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:wand_rod_bone"
+      }
+    }
+  ],
+  "instability": 8,
+  "legacy_order": 62,
+  "research": "ROD_primal_staff",
+  "result": {
+    "item": "thaumacontinuum:staff_rod_primal"
+  }
+}

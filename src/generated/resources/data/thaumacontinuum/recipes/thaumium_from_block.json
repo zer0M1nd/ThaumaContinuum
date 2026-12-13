@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:thaumium_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "thaumacontinuum:thaumium_ingot"
+  }
+}

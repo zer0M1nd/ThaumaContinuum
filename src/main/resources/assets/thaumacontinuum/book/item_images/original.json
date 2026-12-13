@@ -1,0 +1,17 @@
+[
+  {
+    "image": "thaumacontinuum:textures/misc/research3.png",
+    "u": 0, "v": 104, "width": 96, "height": 16,
+    "items": ["thaumacontinuum:air_shard", "thaumacontinuum:fire_shard", "thaumacontinuum:water_shard", "thaumacontinuum:earth_shard", "thaumacontinuum:order_shard", "thaumacontinuum:entropy_shard"]
+  },
+  {
+    "image": "thaumacontinuum:textures/misc/research1.png",
+    "u": 0, "v": 240, "width": 64, "height": 16,
+    "items": [
+      {"id":"thaumacontinuum:mana_bean","nbt":"{Aspects:[{key:\"terra\",amount:1}]}"},
+      {"id":"thaumacontinuum:mana_bean","nbt":"{Aspects:[{key:\"aer\",amount:1}]}"},
+      {"id":"thaumacontinuum:mana_bean","nbt":"{Aspects:[{key:\"aqua\",amount:1}]}"},
+      {"id":"thaumacontinuum:mana_bean","nbt":"{Aspects:[{key:\"ignis\",amount:1}]}"}
+    ]
+  }
+]

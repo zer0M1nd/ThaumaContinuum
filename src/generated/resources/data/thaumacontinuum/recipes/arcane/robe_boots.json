@@ -1,0 +1,20 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "I": {
+      "item": "thaumacontinuum:enchanted_fabric"
+    }
+  },
+  "pattern": [
+    "I I",
+    "I I"
+  ],
+  "research": "ENCHFABRIC",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:robe_boots"
+  },
+  "vis": {
+    "terra": 3
+  }
+}

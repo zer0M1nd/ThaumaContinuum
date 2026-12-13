@@ -1,0 +1,24 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "C": {
+      "item": "thaumacontinuum:water_shard"
+    },
+    "N": {
+      "item": "minecraft:gold_nugget"
+    }
+  },
+  "pattern": [
+    "NNN",
+    "NCN",
+    "NNN"
+  ],
+  "research": "UPGRADEWATER",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_upgrade_water"
+  },
+  "vis": {
+    "aqua": 10
+  }
+}

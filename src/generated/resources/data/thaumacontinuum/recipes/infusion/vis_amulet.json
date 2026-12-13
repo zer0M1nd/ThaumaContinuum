@@ -1,0 +1,52 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "auram": 24,
+    "potentia": 64,
+    "praecantatio": 64,
+    "vacuos": 24
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:mundane_amulet"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:primal_charm"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:mixed_crystal_cluster"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:mixed_crystal_cluster"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:primal_charm"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:mixed_crystal_cluster"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:mixed_crystal_cluster"
+      }
+    }
+  ],
+  "instability": 6,
+  "legacy_order": 45,
+  "research": "VISAMULET",
+  "result": {
+    "item": "thaumacontinuum:vis_amulet"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "thaumacontinuum:block/taint_fibres_down"
+      },
+      "when": {
+        "down": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumacontinuum:block/taint_fibres_up"
+      },
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumacontinuum:block/taint_fibres_north"
+      },
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumacontinuum:block/taint_fibres_south"
+      },
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumacontinuum:block/taint_fibres_west"
+      },
+      "when": {
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumacontinuum:block/taint_fibres_east"
+      },
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumacontinuum:block/taint_growth_1"
+      },
+      "when": {
+        "variant": "1"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumacontinuum:block/taint_growth_2"
+      },
+      "when": {
+        "variant": "2"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumacontinuum:block/taint_growth_3"
+      },
+      "when": {
+        "variant": "3"
+      }
+    },
+    {
+      "apply": {
+        "model": "thaumacontinuum:block/taint_growth_4"
+      },
+      "when": {
+        "variant": "4"
+      }
+    }
+  ]
+}

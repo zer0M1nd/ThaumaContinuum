@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumacont_heartwork:iron_plate",
+      "required": false
+    },
+    {
+      "id": "ic2:iron_plate",
+      "required": false
+    }
+  ]
+}

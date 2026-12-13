@@ -1,0 +1,32 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "A": {
+      "item": "thaumacontinuum:alembic"
+    },
+    "C": {
+      "item": "thaumacontinuum:alchemical_construct"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "T": {
+      "item": "thaumacontinuum:essentia_tube"
+    }
+  },
+  "pattern": [
+    " T ",
+    "ACP",
+    " T "
+  ],
+  "research": "CENTRIFUGE",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:alchemy_centrifuge"
+  },
+  "vis": {
+    "aqua": 5,
+    "ordo": 5,
+    "perditio": 5
+  }
+}

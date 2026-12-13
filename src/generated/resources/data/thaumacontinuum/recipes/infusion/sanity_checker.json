@@ -1,0 +1,36 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "alienis": 8,
+    "cognitio": 24,
+    "sensus": 24
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:thaumometer"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:mirrored_glass"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:zombie_brain"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:diamond"
+      }
+    }
+  ],
+  "instability": 4,
+  "legacy_order": 0,
+  "research": "SANITYCHECK",
+  "result": {
+    "item": "thaumacontinuum:sanity_checker"
+  }
+}

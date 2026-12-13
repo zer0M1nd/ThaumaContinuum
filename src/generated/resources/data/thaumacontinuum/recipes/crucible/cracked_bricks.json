@@ -1,0 +1,15 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "perditio": 2
+  },
+  "catalyst": {
+    "item": "minecraft:stone_bricks"
+  },
+  "legacy_order": 20,
+  "research": "ENTROPICPROCESSING",
+  "result": {
+    "count": 1,
+    "item": "minecraft:cracked_stone_bricks"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "telum": 5,
+    "vinculum": 5
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:golem_core_blank"
+  },
+  "legacy_order": 46,
+  "research": "COREGUARD",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_core_guard"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "humanus": 4,
+    "motus": 4,
+    "spiritus": 4
+  },
+  "catalyst": {
+    "item": "minecraft:bricks"
+  },
+  "legacy_order": 37,
+  "research": "GOLEMCLAY",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_clay"
+  }
+}

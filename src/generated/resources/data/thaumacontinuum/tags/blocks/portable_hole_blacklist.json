@@ -1,0 +1,58 @@
+{
+  "values": [
+    "thaumacontinuum:eldritch_altar",
+    "thaumacontinuum:eldritch_obelisk",
+    "thaumacontinuum:eldritch_obelisk_segment",
+    "thaumacontinuum:eldritch_cap",
+    "thaumacontinuum:eldritch_glowing_stone",
+    "thaumacontinuum:eldritch_glyphed_stone",
+    "thaumacontinuum:eldritch_carved_stone",
+    "thaumacontinuum:eldritch_door_frame",
+    "thaumacontinuum:eldritch_lock",
+    "thaumacontinuum:eldritch_crab_spawner",
+    "thaumacontinuum:eldritch_rune_trap",
+    "thaumacontinuum:infernal_furnace",
+    "#minecraft:beds",
+    "#minecraft:doors",
+    "minecraft:piston",
+    "minecraft:sticky_piston",
+    "minecraft:piston_head",
+    "minecraft:moving_piston",
+    {
+      "id": "thaumacontinuum:eldritch",
+      "required": false
+    },
+    {
+      "id": "thaumacontinuum:eldritch_portal",
+      "required": false
+    },
+    {
+      "id": "thaumacontinuum:flux_goo",
+      "required": false
+    },
+    {
+      "id": "thaumacontinuum:flux_gas",
+      "required": false
+    },
+    {
+      "id": "thaumacontinuum:arcane_furnace",
+      "required": false
+    },
+    {
+      "id": "twilightforest:giant_obsidian",
+      "required": false
+    },
+    {
+      "id": "twilightforest:giant_cobblestone",
+      "required": false
+    },
+    {
+      "id": "twilightforest:giant_log",
+      "required": false
+    },
+    {
+      "id": "twilightforest:giant_leaves",
+      "required": false
+    }
+  ]
+}

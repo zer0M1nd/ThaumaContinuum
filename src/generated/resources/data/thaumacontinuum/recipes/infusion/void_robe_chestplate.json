@@ -1,0 +1,54 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "alienis": 16,
+    "metallum": 24,
+    "pannus": 24,
+    "praecantatio": 16,
+    "tutamen": 24,
+    "vacuos": 24
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:void_chestplate"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:robe_chest"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:void_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:thaumium_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:enchanted_fabric"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      }
+    }
+  ],
+  "instability": 6,
+  "legacy_order": 32,
+  "research": "ARMORVOIDFORTRESS",
+  "result": {
+    "item": "thaumacontinuum:void_robe_chestplate"
+  }
+}

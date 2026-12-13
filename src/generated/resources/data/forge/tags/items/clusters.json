@@ -1,0 +1,76 @@
+{
+  "values": [
+    "#forge:clusters/iron",
+    "#forge:clusters/copper",
+    "#forge:clusters/cinnabar",
+    "#forge:clusters/gold",
+    {
+      "id": "#forge:clusters/tin",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/silver",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/lead",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/zinc",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/antimony",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/nickel",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/cobalt",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/bismuth",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/steel",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/bronze",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/electrum",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/brass",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/invar",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/cupronickel",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/battery_alloy",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/soldering_alloy",
+      "required": false
+    },
+    {
+      "id": "#forge:clusters/aluminum",
+      "required": false
+    }
+  ]
+}

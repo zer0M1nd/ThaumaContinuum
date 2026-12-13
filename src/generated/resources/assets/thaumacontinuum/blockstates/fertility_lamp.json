@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "thaumacontinuum:block/fertility_lamp_off"
+    },
+    "active=true": {
+      "model": "thaumacontinuum:block/fertility_lamp_on"
+    }
+  }
+}

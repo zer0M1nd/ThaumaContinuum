@@ -1,0 +1,60 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "aer": 9,
+    "aqua": 9,
+    "ignis": 9,
+    "ordo": 9,
+    "perditio": 9,
+    "praecantatio": 9,
+    "terra": 9
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:silverwood_log"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:balanced_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:fire_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:water_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:order_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:entropy_shard"
+      }
+    }
+  ],
+  "instability": 5,
+  "legacy_order": 44,
+  "research": "ROD_silverwood",
+  "result": {
+    "item": "thaumacontinuum:wand_rod_silverwood"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "G": {
+      "item": "thaumacontinuum:wand_rod_bone"
+    },
+    "S": {
+      "item": "thaumacontinuum:primal_charm"
+    }
+  },
+  "pattern": [
+    "  S",
+    " G ",
+    "G  "
+  ],
+  "research": "ROD_bone_staff",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:staff_rod_bone"
+  },
+  "vis": {
+    "ordo": 14
+  }
+}

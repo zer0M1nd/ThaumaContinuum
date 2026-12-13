@@ -1,0 +1,25 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "thaumacontinuum:balanced_shard"
+    }
+  },
+  "pattern": [
+    " I ",
+    "ISI",
+    " I "
+  ],
+  "research": "VISPOWER",
+  "result": {
+    "count": 2,
+    "item": "thaumacontinuum:vis_relay"
+  },
+  "vis": {
+    "ignis": 8,
+    "ordo": 8
+  }
+}

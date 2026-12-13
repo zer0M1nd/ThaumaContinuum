@@ -1,0 +1,1033 @@
+{
+  "AdvAlchemyConstruct": [
+    "thaumacontinuum:arcane/advanced_alchemical_construct"
+  ],
+  "AdvancedGolem": [
+    "thaumacontinuum:infusion/golem_clay_advanced",
+    "thaumacontinuum:infusion/golem_flesh_advanced",
+    "thaumacontinuum:infusion/golem_iron_advanced",
+    "thaumacontinuum:infusion/golem_stone_advanced",
+    "thaumacontinuum:infusion/golem_straw_advanced",
+    "thaumacontinuum:infusion/golem_tallow_advanced",
+    "thaumacontinuum:infusion/golem_thaumium_advanced",
+    "thaumacontinuum:infusion/golem_wood_advanced"
+  ],
+  "AlchemicalConstruct": [
+    "thaumacontinuum:arcane/alchemical_construct"
+  ],
+  "AlchemyFurnace": [
+    "thaumacontinuum:arcane/alchemy_furnace"
+  ],
+  "Alembic": [
+    "thaumacontinuum:arcane/alembic"
+  ],
+  "AltBonemeal": [
+    "thaumacontinuum:crucible/bone_meal"
+  ],
+  "AltClay": [
+    "thaumacontinuum:crucible/duplicate_clay_ball"
+  ],
+  "AltCrackedBrick": [
+    "thaumacontinuum:crucible/cracked_bricks"
+  ],
+  "AltGlowstone": [
+    "thaumacontinuum:crucible/duplicate_glowstone_dust"
+  ],
+  "AltGunpowder": [
+    "thaumacontinuum:crucible/duplicate_gunpowder"
+  ],
+  "AltIce": [
+    "thaumacontinuum:crucible/ice"
+  ],
+  "AltInk": [
+    "thaumacontinuum:crucible/duplicate_ink_sac"
+  ],
+  "AltMossyCobble": [
+    "thaumacontinuum:crucible/mossy_cobblestone"
+  ],
+  "AltSlime": [
+    "thaumacontinuum:crucible/duplicate_slime_ball"
+  ],
+  "AltWeb": [
+    "thaumacontinuum:crucible/cobweb"
+  ],
+  "Alumentum": [
+    "thaumacontinuum:crucible/alumentum"
+  ],
+  "ArcaneBore": [
+    "thaumacontinuum:infusion/arcane_bore"
+  ],
+  "ArcaneBoreBase": [
+    "thaumacontinuum:arcane/arcane_bore_base"
+  ],
+  "ArcaneDoor": [
+    "thaumacontinuum:arcane/arcane_door"
+  ],
+  "ArcaneEar": [
+    "thaumacontinuum:arcane/arcane_ear"
+  ],
+  "ArcaneLamp": [
+    "thaumacontinuum:arcane/arcane_lamp"
+  ],
+  "ArcanePedestal": [
+    "thaumacontinuum:arcane/arcane_pedestal"
+  ],
+  "ArcanePressurePlate": [
+    "thaumacontinuum:arcane/arcane_pressure_plate"
+  ],
+  "ArcaneSpa": [
+    "thaumacontinuum:arcane/arcane_spa"
+  ],
+  "ArcaneStone1": [
+    "thaumacontinuum:arcane/arcane_stone"
+  ],
+  "ArcaneStone2": [
+    "thaumacontinuum:arcane_stone_bricks"
+  ],
+  "ArcaneStone3": [
+    "thaumacontinuum:arcane_stone_stairs"
+  ],
+  "ArcaneStone4": [
+    "thaumacontinuum:arcane_stone_slab"
+  ],
+  "BalancedShard_0": [
+    "thaumacontinuum:crucible/balanced_shard_from_air"
+  ],
+  "BalancedShard_1": [
+    "thaumacontinuum:crucible/balanced_shard_from_fire"
+  ],
+  "BalancedShard_2": [
+    "thaumacontinuum:crucible/balanced_shard_from_water"
+  ],
+  "BalancedShard_3": [
+    "thaumacontinuum:crucible/balanced_shard_from_earth"
+  ],
+  "BalancedShard_4": [
+    "thaumacontinuum:crucible/balanced_shard_from_order"
+  ],
+  "BalancedShard_5": [
+    "thaumacontinuum:crucible/balanced_shard_from_entropy"
+  ],
+  "BathSalts": [
+    "thaumacontinuum:crucible/bath_salts"
+  ],
+  "Bellows": [
+    "thaumacontinuum:arcane/bellows"
+  ],
+  "BlockFlesh": [
+    "thaumacontinuum:flesh_block"
+  ],
+  "BlockTallow": [
+    "thaumacontinuum:tallow_block"
+  ],
+  "BlockThaumium": [
+    "thaumacontinuum:thaumium_block"
+  ],
+  "BoneBow": [
+    "thaumacontinuum:arcane/bone_bow"
+  ],
+  "BootsTraveller": [
+    "thaumacontinuum:infusion/traveller_boots"
+  ],
+  "BottleTaint": [
+    "thaumacontinuum:crucible/taint_bottle"
+  ],
+  "Centrifuge": [
+    "thaumacontinuum:arcane/alchemy_centrifuge"
+  ],
+  "Clusters0": [
+    "thaumacontinuum:air_crystal_cluster"
+  ],
+  "Clusters1": [
+    "thaumacontinuum:fire_crystal_cluster"
+  ],
+  "Clusters2": [
+    "thaumacontinuum:water_crystal_cluster"
+  ],
+  "Clusters3": [
+    "thaumacontinuum:earth_crystal_cluster"
+  ],
+  "Clusters4": [
+    "thaumacontinuum:order_crystal_cluster"
+  ],
+  "Clusters5": [
+    "thaumacontinuum:entropy_crystal_cluster"
+  ],
+  "Clusters6": [
+    "thaumacontinuum:mixed_crystal_cluster"
+  ],
+  "CoreAlchemy": [
+    "thaumacontinuum:infusion/golem_core_essentia"
+  ],
+  "CoreBlank": [
+    "thaumacontinuum:arcane/golem_core_blank"
+  ],
+  "CoreButcher": [
+    "thaumacontinuum:crucible/golem_core_butcher"
+  ],
+  "CoreEmpty": [
+    "thaumacontinuum:crucible/golem_core_empty"
+  ],
+  "CoreFill": [
+    "thaumacontinuum:crucible/golem_core_fill"
+  ],
+  "CoreFishing": [
+    "thaumacontinuum:infusion/golem_core_fish"
+  ],
+  "CoreGather": [
+    "thaumacontinuum:crucible/golem_core_gather"
+  ],
+  "CoreGuard": [
+    "thaumacontinuum:crucible/golem_core_guard"
+  ],
+  "CoreHarvest": [
+    "thaumacontinuum:crucible/golem_core_harvest"
+  ],
+  "CoreLiquid": [
+    "thaumacontinuum:crucible/golem_core_liquid"
+  ],
+  "CoreLumber": [
+    "thaumacontinuum:infusion/golem_core_lumber"
+  ],
+  "CoreSorting": [
+    "thaumacontinuum:infusion/golem_core_sorting"
+  ],
+  "CoreUse": [
+    "thaumacontinuum:infusion/golem_core_use"
+  ],
+  "Deconstructor": [
+    "thaumacontinuum:arcane/deconstruction_table"
+  ],
+  "EldritchEye": [
+    "thaumacontinuum:infusion/eldritch_eye"
+  ],
+  "ElementalAxe": [
+    "thaumacontinuum:infusion/elemental_axe"
+  ],
+  "ElementalHoe": [
+    "thaumacontinuum:infusion/elemental_hoe"
+  ],
+  "ElementalPick": [
+    "thaumacontinuum:infusion/elemental_pickaxe"
+  ],
+  "ElementalShovel": [
+    "thaumacontinuum:infusion/elemental_shovel"
+  ],
+  "ElementalSword": [
+    "thaumacontinuum:infusion/elemental_sword"
+  ],
+  "EnchantedFabric": [
+    "thaumacontinuum:arcane/enchanted_fabric"
+  ],
+  "EssentiaCrystalizer": [
+    "thaumacontinuum:arcane/essentia_crystallizer"
+  ],
+  "EssentiaReservoir": [
+    "thaumacontinuum:infusion/essentia_reservoir"
+  ],
+  "EtherealBloom": [
+    "thaumacontinuum:crucible/ethereal_bloom"
+  ],
+  "Filter": [
+    "thaumacontinuum:arcane/vis_filter"
+  ],
+  "FluxScrubber": [
+    "thaumacontinuum:arcane/flux_scrubber"
+  ],
+  "FocalManipulator": [
+    "thaumacontinuum:arcane/focal_manipulator"
+  ],
+  "FocusExcavation": [
+    "thaumacontinuum:arcane/focus_excavation"
+  ],
+  "FocusFire": [
+    "thaumacontinuum:arcane/focus_fire"
+  ],
+  "FocusFrost": [
+    "thaumacontinuum:arcane/focus_frost"
+  ],
+  "FocusHellbat": [
+    "thaumacontinuum:infusion/focus_hellbat"
+  ],
+  "FocusPortableHole": [
+    "thaumacontinuum:infusion/focus_portable_hole"
+  ],
+  "FocusPouch": [
+    "thaumacontinuum:arcane/focus_pouch"
+  ],
+  "FocusPrimal": [
+    "thaumacontinuum:arcane/focus_primal"
+  ],
+  "FocusShock": [
+    "thaumacontinuum:arcane/focus_shock"
+  ],
+  "FocusTrade": [
+    "thaumacontinuum:arcane/focus_trade"
+  ],
+  "FocusWarding": [
+    "thaumacontinuum:infusion/focus_warding"
+  ],
+  "Goggles": [
+    "thaumacontinuum:arcane/goggles"
+  ],
+  "GoldKey": [
+    "thaumacontinuum:arcane/gold_key"
+  ],
+  "GolemBell": [
+    "thaumacontinuum:arcane/golem_bell"
+  ],
+  "GolemClay": [
+    "thaumacontinuum:crucible/golem_clay"
+  ],
+  "GolemFetter": [
+    "thaumacontinuum:arcane/golem_fetter"
+  ],
+  "GolemFlesh": [
+    "thaumacontinuum:crucible/golem_flesh"
+  ],
+  "GolemIron": [
+    "thaumacontinuum:crucible/golem_iron"
+  ],
+  "GolemStone": [
+    "thaumacontinuum:crucible/golem_stone"
+  ],
+  "GolemStraw": [
+    "thaumacontinuum:crucible/golem_straw"
+  ],
+  "GolemTallow": [
+    "thaumacontinuum:crucible/golem_tallow"
+  ],
+  "GolemThaumium": [
+    "thaumacontinuum:crucible/golem_thaumium"
+  ],
+  "GolemWood": [
+    "thaumacontinuum:crucible/golem_wood"
+  ],
+  "Grate": [
+    "thaumacontinuum:metal_grate"
+  ],
+  "HelmGoggles": [
+    "thaumacontinuum:infusion/fortress_goggles"
+  ],
+  "HoverGirdle": [
+    "thaumacontinuum:infusion/hover_girdle"
+  ],
+  "HoverHarness": [
+    "thaumacontinuum:infusion/hover_harness"
+  ],
+  "HungryChest": [
+    "thaumacontinuum:arcane/hungry_chest"
+  ],
+  "InfusionMatrix": [
+    "thaumacontinuum:arcane/infusion_matrix"
+  ],
+  "IronKey": [
+    "thaumacontinuum:arcane/iron_key"
+  ],
+  "JarBrain": [
+    "thaumacontinuum:infusion/brain_jar"
+  ],
+  "JarLabel": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel0": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel1": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel10": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel11": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel12": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel13": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel14": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel15": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel16": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel17": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel18": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel19": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel2": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel20": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel21": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel22": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel23": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel24": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel25": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel26": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel27": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel28": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel29": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel3": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel30": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel31": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel32": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel33": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel34": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel35": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel36": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel37": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel38": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel39": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel4": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel40": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel41": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel42": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel43": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel44": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel45": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel46": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel47": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel5": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel6": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel7": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel8": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabel9": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarLabelNull": [
+    "thaumacontinuum:jar_label"
+  ],
+  "JarVoid": [
+    "thaumacontinuum:arcane/void_jar"
+  ],
+  "KnowFrag": [
+    "thaumacontinuum:unknown_research_notes"
+  ],
+  "LampFertility": [
+    "thaumacontinuum:infusion/fertility_lamp"
+  ],
+  "LampGrowth": [
+    "thaumacontinuum:infusion/growth_lamp"
+  ],
+  "Levitator": [
+    "thaumacontinuum:arcane/levitator"
+  ],
+  "LiquidDeath": [
+    "thaumacontinuum:crucible/liquid_death"
+  ],
+  "MaskAngryGhost": [
+    "thaumacontinuum:infusion/fortress_mask_angry"
+  ],
+  "MaskGrinningDevil": [
+    "thaumacontinuum:infusion/fortress_mask_grinning"
+  ],
+  "MaskSippingFiend": [
+    "thaumacontinuum:infusion/fortress_mask_sipping"
+  ],
+  "Mirror": [
+    "thaumacontinuum:infusion/item_mirror"
+  ],
+  "MirrorEssentia": [
+    "thaumacontinuum:infusion/essentia_mirror"
+  ],
+  "MirrorGlass": [
+    "thaumacontinuum:arcane/mirrored_glass"
+  ],
+  "MirrorHand": [
+    "thaumacontinuum:infusion/hand_mirror"
+  ],
+  "MnemonicMatrix": [
+    "thaumacontinuum:arcane/mnemonic_matrix"
+  ],
+  "MundaneAmulet": [
+    "thaumacontinuum:mundane_amulet"
+  ],
+  "MundaneBelt": [
+    "thaumacontinuum:mundane_belt"
+  ],
+  "MundaneRing": [
+    "thaumacontinuum:mundane_ring"
+  ],
+  "Nitor": [
+    "thaumacontinuum:crucible/nitor"
+  ],
+  "NodeChargeRelay": [
+    "thaumacontinuum:arcane/workbench_charger"
+  ],
+  "NodeRelay": [
+    "thaumacontinuum:arcane/vis_relay"
+  ],
+  "NodeStabilizer": [
+    "thaumacontinuum:arcane/node_stabilizer"
+  ],
+  "NodeStabilizerAdv": [
+    "thaumacontinuum:infusion/advanced_node_stabilizer"
+  ],
+  "NodeTransducer": [
+    "thaumacontinuum:arcane/node_converter"
+  ],
+  "PaveTravel": [
+    "thaumacontinuum:arcane/travel_paving_stone"
+  ],
+  "PaveWard": [
+    "thaumacontinuum:arcane/warding_paving_stone"
+  ],
+  "Phial": [
+    "thaumacontinuum:empty_phial"
+  ],
+  "PlankGreatwood": [
+    "thaumacontinuum:greatwood_planks"
+  ],
+  "PlankSilverwood": [
+    "thaumacontinuum:silverwood_planks"
+  ],
+  "PrimalArrow_0": [
+    "thaumacontinuum:arcane/primal_arrow_air"
+  ],
+  "PrimalArrow_1": [
+    "thaumacontinuum:arcane/primal_arrow_fire"
+  ],
+  "PrimalArrow_2": [
+    "thaumacontinuum:arcane/primal_arrow_water"
+  ],
+  "PrimalArrow_3": [
+    "thaumacontinuum:arcane/primal_arrow_earth"
+  ],
+  "PrimalArrow_4": [
+    "thaumacontinuum:arcane/primal_arrow_order"
+  ],
+  "PrimalArrow_5": [
+    "thaumacontinuum:arcane/primal_arrow_entropy"
+  ],
+  "PrimalCharm": [
+    "thaumacontinuum:arcane/primal_charm"
+  ],
+  "PrimalCrusher": [
+    "thaumacontinuum:infusion/primal_crusher"
+  ],
+  "PureCopper": [
+    "thaumacontinuum:crucible/pure_copper",
+    "thaumacontinuum:crucible/pure_copper_from_raw"
+  ],
+  "PureGold": [
+    "thaumacontinuum:crucible/pure_gold",
+    "thaumacontinuum:crucible/pure_gold_from_raw"
+  ],
+  "PureIron": [
+    "thaumacontinuum:crucible/pure_iron",
+    "thaumacontinuum:crucible/pure_iron_from_raw"
+  ],
+  "Resonator": [
+    "thaumacontinuum:arcane/essentia_resonator"
+  ],
+  "RobeBoots": [
+    "thaumacontinuum:arcane/robe_boots"
+  ],
+  "RobeChest": [
+    "thaumacontinuum:arcane/robe_chest"
+  ],
+  "RobeLegs": [
+    "thaumacontinuum:arcane/robe_legs"
+  ],
+  "RunicAmulet": [
+    "thaumacontinuum:infusion/runic_amulet"
+  ],
+  "RunicAmuletEmergency": [
+    "thaumacontinuum:infusion/runic_amulet_emergency"
+  ],
+  "RunicGirdle": [
+    "thaumacontinuum:infusion/runic_girdle"
+  ],
+  "RunicGirdleKinetic": [
+    "thaumacontinuum:infusion/runic_girdle_kinetic"
+  ],
+  "RunicRing": [
+    "thaumacontinuum:infusion/runic_ring"
+  ],
+  "RunicRingCharged": [
+    "thaumacontinuum:infusion/runic_ring_charged"
+  ],
+  "RunicRingHealing": [
+    "thaumacontinuum:infusion/runic_ring_regen"
+  ],
+  "SaneSoap": [
+    "thaumacontinuum:crucible/sanity_soap"
+  ],
+  "SanityCheck": [
+    "thaumacontinuum:infusion/sanity_checker"
+  ],
+  "Scribe1": [
+    "thaumacontinuum:scribing_tools"
+  ],
+  "Scribe2": [
+    "thaumacontinuum:scribing_tools"
+  ],
+  "Scribe3": [
+    "thaumacontinuum:refill_scribing_tools"
+  ],
+  "SinStone": [
+    "thaumacontinuum:infusion/sinister_stone"
+  ],
+  "Table": [
+    "thaumacontinuum:table"
+  ],
+  "Tallow": [
+    "thaumacontinuum:crucible/tallow"
+  ],
+  "TallowCandle": [
+    "thaumacontinuum:tallow_candle",
+    "thaumacontinuum:tallow_candle_whiten"
+  ],
+  "Thaumium": [
+    "thaumacontinuum:crucible/thaumium"
+  ],
+  "ThaumiumAxe": [
+    "thaumacontinuum:thaumium_axe"
+  ],
+  "ThaumiumBoots": [
+    "thaumacontinuum:thaumium_boots"
+  ],
+  "ThaumiumChest": [
+    "thaumacontinuum:thaumium_chestplate"
+  ],
+  "ThaumiumFortressChest": [
+    "thaumacontinuum:infusion/fortress_chestplate"
+  ],
+  "ThaumiumFortressHelm": [
+    "thaumacontinuum:infusion/fortress_helmet"
+  ],
+  "ThaumiumFortressLegs": [
+    "thaumacontinuum:infusion/fortress_leggings"
+  ],
+  "ThaumiumHelm": [
+    "thaumacontinuum:thaumium_helmet"
+  ],
+  "ThaumiumHoe": [
+    "thaumacontinuum:thaumium_hoe"
+  ],
+  "ThaumiumLegs": [
+    "thaumacontinuum:thaumium_leggings"
+  ],
+  "ThaumiumPick": [
+    "thaumacontinuum:thaumium_pickaxe"
+  ],
+  "ThaumiumShovel": [
+    "thaumacontinuum:thaumium_shovel"
+  ],
+  "ThaumiumSword": [
+    "thaumacontinuum:thaumium_sword"
+  ],
+  "Thaumometer": [
+    "thaumacontinuum:thaumometer"
+  ],
+  "TinyArmor": [
+    "thaumacontinuum:arcane/golem_decoration_armor"
+  ],
+  "TinyBowtie": [
+    "thaumacontinuum:arcane/golem_decoration_bowtie"
+  ],
+  "TinyDart": [
+    "thaumacontinuum:arcane/golem_decoration_dart"
+  ],
+  "TinyFez": [
+    "thaumacontinuum:arcane/golem_decoration_fez"
+  ],
+  "TinyGlasses": [
+    "thaumacontinuum:arcane/golem_decoration_glasses"
+  ],
+  "TinyHammer": [
+    "thaumacontinuum:arcane/golem_decoration_mace"
+  ],
+  "TinyHat": [
+    "thaumacontinuum:arcane/golem_decoration_hat"
+  ],
+  "TinyVisor": [
+    "thaumacontinuum:arcane/golem_decoration_visor"
+  ],
+  "TransCopper": [
+    "thaumacontinuum:crucible/transmute_copper"
+  ],
+  "TransGold": [
+    "thaumacontinuum:crucible/transmute_gold"
+  ],
+  "TransIron": [
+    "thaumacontinuum:crucible/transmute_iron"
+  ],
+  "TravelTrunk": [
+    "thaumacontinuum:infusion/traveling_trunk"
+  ],
+  "Tube": [
+    "thaumacontinuum:arcane/essentia_tube"
+  ],
+  "TubeBuffer": [
+    "thaumacontinuum:arcane/essentia_buffer"
+  ],
+  "TubeFilter": [
+    "thaumacontinuum:arcane/essentia_filter"
+  ],
+  "TubeOneway": [
+    "thaumacontinuum:arcane/essentia_oneway"
+  ],
+  "TubeRestrict": [
+    "thaumacontinuum:arcane/essentia_restrictor"
+  ],
+  "TubeValve": [
+    "thaumacontinuum:arcane/essentia_valve"
+  ],
+  "UpgradeAir": [
+    "thaumacontinuum:arcane/golem_upgrade_air"
+  ],
+  "UpgradeEarth": [
+    "thaumacontinuum:arcane/golem_upgrade_earth"
+  ],
+  "UpgradeEntropy": [
+    "thaumacontinuum:arcane/golem_upgrade_entropy"
+  ],
+  "UpgradeFire": [
+    "thaumacontinuum:arcane/golem_upgrade_fire"
+  ],
+  "UpgradeOrder": [
+    "thaumacontinuum:arcane/golem_upgrade_order"
+  ],
+  "UpgradeWater": [
+    "thaumacontinuum:arcane/golem_upgrade_water"
+  ],
+  "VisAmulet": [
+    "thaumacontinuum:infusion/vis_amulet"
+  ],
+  "VoidAxe": [
+    "thaumacontinuum:void_axe"
+  ],
+  "VoidBoots": [
+    "thaumacontinuum:void_boots"
+  ],
+  "VoidChest": [
+    "thaumacontinuum:void_chestplate"
+  ],
+  "VoidHelm": [
+    "thaumacontinuum:void_helmet"
+  ],
+  "VoidHoe": [
+    "thaumacontinuum:void_hoe"
+  ],
+  "VoidLegs": [
+    "thaumacontinuum:void_leggings"
+  ],
+  "VoidMetal": [
+    "thaumacontinuum:crucible/void_metal"
+  ],
+  "VoidPick": [
+    "thaumacontinuum:void_pickaxe"
+  ],
+  "VoidRobeChest": [
+    "thaumacontinuum:infusion/void_robe_chestplate"
+  ],
+  "VoidRobeHelm": [
+    "thaumacontinuum:infusion/void_robe_helmet"
+  ],
+  "VoidRobeLegs": [
+    "thaumacontinuum:infusion/void_robe_leggings"
+  ],
+  "VoidSeed": [
+    "thaumacontinuum:crucible/void_seed"
+  ],
+  "VoidShovel": [
+    "thaumacontinuum:void_shovel"
+  ],
+  "VoidSword": [
+    "thaumacontinuum:void_sword"
+  ],
+  "WandBasic": [
+    "thaumacontinuum:casting_wand"
+  ],
+  "WandCapCopper": [
+    "thaumacontinuum:arcane/wand_cap_copper"
+  ],
+  "WandCapGold": [
+    "thaumacontinuum:arcane/wand_cap_gold"
+  ],
+  "WandCapIron": [
+    "thaumacontinuum:wand_cap_iron"
+  ],
+  "WandCapThaumium": [
+    "thaumacontinuum:infusion/wand_cap_thaumium"
+  ],
+  "WandCapThaumiumInert": [
+    "thaumacontinuum:arcane/wand_cap_thaumium_inert"
+  ],
+  "WandCapVoid": [
+    "thaumacontinuum:infusion/wand_cap_void"
+  ],
+  "WandCapVoidInert": [
+    "thaumacontinuum:arcane/wand_cap_void_inert"
+  ],
+  "WandPed": [
+    "thaumacontinuum:infusion/wand_pedestal"
+  ],
+  "WandPedFocus": [
+    "thaumacontinuum:infusion/wand_pedestal_focus"
+  ],
+  "WandRodBlaze": [
+    "thaumacontinuum:infusion/wand_rod_blaze"
+  ],
+  "WandRodBlazeStaff": [
+    "thaumacontinuum:arcane/staff_rod_blaze"
+  ],
+  "WandRodBone": [
+    "thaumacontinuum:infusion/wand_rod_bone"
+  ],
+  "WandRodBoneStaff": [
+    "thaumacontinuum:arcane/staff_rod_bone"
+  ],
+  "WandRodGreatwood": [
+    "thaumacontinuum:arcane/wand_rod_greatwood"
+  ],
+  "WandRodGreatwoodStaff": [
+    "thaumacontinuum:arcane/staff_rod_greatwood"
+  ],
+  "WandRodIce": [
+    "thaumacontinuum:infusion/wand_rod_ice"
+  ],
+  "WandRodIceStaff": [
+    "thaumacontinuum:arcane/staff_rod_ice"
+  ],
+  "WandRodObsidian": [
+    "thaumacontinuum:infusion/wand_rod_obsidian"
+  ],
+  "WandRodObsidianStaff": [
+    "thaumacontinuum:arcane/staff_rod_obsidian"
+  ],
+  "WandRodPrimalStaff": [
+    "thaumacontinuum:infusion/staff_rod_primal"
+  ],
+  "WandRodQuartz": [
+    "thaumacontinuum:infusion/wand_rod_quartz"
+  ],
+  "WandRodQuartzStaff": [
+    "thaumacontinuum:arcane/staff_rod_quartz"
+  ],
+  "WandRodReed": [
+    "thaumacontinuum:infusion/wand_rod_reed"
+  ],
+  "WandRodReedStaff": [
+    "thaumacontinuum:arcane/staff_rod_reed"
+  ],
+  "WandRodSilverwood": [
+    "thaumacontinuum:infusion/wand_rod_silverwood"
+  ],
+  "WandRodSilverwoodStaff": [
+    "thaumacontinuum:arcane/staff_rod_silverwood"
+  ],
+  "WardedGlass": [
+    "thaumacontinuum:arcane/warded_glass"
+  ],
+  "WardedJar": [
+    "thaumacontinuum:arcane/essentia_jar"
+  ],
+  "Banner_0": [
+    "minecraft:white_banner"
+  ],
+  "Banner_1": [
+    "minecraft:orange_banner"
+  ],
+  "Banner_2": [
+    "minecraft:magenta_banner"
+  ],
+  "Banner_3": [
+    "minecraft:light_blue_banner"
+  ],
+  "Banner_4": [
+    "minecraft:yellow_banner"
+  ],
+  "Banner_5": [
+    "minecraft:lime_banner"
+  ],
+  "Banner_6": [
+    "minecraft:pink_banner"
+  ],
+  "Banner_7": [
+    "minecraft:gray_banner"
+  ],
+  "Banner_8": [
+    "minecraft:light_gray_banner"
+  ],
+  "Banner_9": [
+    "minecraft:cyan_banner"
+  ],
+  "Banner_10": [
+    "minecraft:purple_banner"
+  ],
+  "Banner_11": [
+    "minecraft:blue_banner"
+  ],
+  "Banner_12": [
+    "minecraft:brown_banner"
+  ],
+  "Banner_13": [
+    "minecraft:green_banner"
+  ],
+  "Banner_14": [
+    "minecraft:red_banner"
+  ],
+  "Banner_15": [
+    "minecraft:black_banner"
+  ],
+  "InfEnch0": [
+    "thaumacontinuum:infusion/enchantment/protection"
+  ],
+  "InfEnch1": [
+    "thaumacontinuum:infusion/enchantment/fire_protection"
+  ],
+  "InfEnch10": [
+    "thaumacontinuum:infusion/enchantment/bane_of_arthropods"
+  ],
+  "InfEnch11": [
+    "thaumacontinuum:infusion/enchantment/knockback"
+  ],
+  "InfEnch12": [
+    "thaumacontinuum:infusion/enchantment/fire_aspect"
+  ],
+  "InfEnch13": [
+    "thaumacontinuum:infusion/enchantment/looting"
+  ],
+  "InfEnch14": [
+    "thaumacontinuum:infusion/enchantment/efficiency"
+  ],
+  "InfEnch15": [
+    "thaumacontinuum:infusion/enchantment/silk_touch"
+  ],
+  "InfEnch16": [
+    "thaumacontinuum:infusion/enchantment/unbreaking"
+  ],
+  "InfEnch17": [
+    "thaumacontinuum:infusion/enchantment/fortune"
+  ],
+  "InfEnch18": [
+    "thaumacontinuum:infusion/enchantment/power"
+  ],
+  "InfEnch19": [
+    "thaumacontinuum:infusion/enchantment/punch"
+  ],
+  "InfEnch2": [
+    "thaumacontinuum:infusion/enchantment/blast_protection"
+  ],
+  "InfEnch20": [
+    "thaumacontinuum:infusion/enchantment/flame"
+  ],
+  "InfEnch21": [
+    "thaumacontinuum:infusion/enchantment/infinity"
+  ],
+  "InfEnch3": [
+    "thaumacontinuum:infusion/enchantment/projectile_protection"
+  ],
+  "InfEnch4": [
+    "thaumacontinuum:infusion/enchantment/feather_falling"
+  ],
+  "InfEnch5": [
+    "thaumacontinuum:infusion/enchantment/respiration"
+  ],
+  "InfEnch6": [
+    "thaumacontinuum:infusion/enchantment/aqua_affinity"
+  ],
+  "InfEnch7": [
+    "thaumacontinuum:infusion/enchantment/thorns"
+  ],
+  "InfEnch8": [
+    "thaumacontinuum:infusion/enchantment/sharpness"
+  ],
+  "InfEnch9": [
+    "thaumacontinuum:infusion/enchantment/smite"
+  ],
+  "InfEnchHaste": [
+    "thaumacontinuum:infusion/enchantment/haste"
+  ],
+  "InfEnchRepair": [
+    "thaumacontinuum:infusion/enchantment/repair"
+  ],
+  "WandCapSilverInert": [
+    "thaumacontinuum:arcane/wand_cap_silver_inert"
+  ],
+  "WandCapSilver": [
+    "thaumacontinuum:infusion/wand_cap_silver"
+  ]
+}

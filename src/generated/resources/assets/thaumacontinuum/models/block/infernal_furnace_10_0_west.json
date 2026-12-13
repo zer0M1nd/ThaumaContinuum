@@ -1,0 +1,71 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "west": {
+          "texture": "#frame"
+        }
+      },
+      "from": [
+        10,
+        0,
+        0
+      ],
+      "shade": false,
+      "to": [
+        10,
+        16,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "west": {
+          "texture": "#inside"
+        }
+      },
+      "from": [
+        12.8,
+        0,
+        0
+      ],
+      "shade": false,
+      "to": [
+        12.8,
+        16,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "west": {
+          "texture": "#fire",
+          "uv": [
+            0.0,
+            0.0,
+            16.0,
+            16.0
+          ]
+        }
+      },
+      "from": [
+        14.4,
+        0,
+        0
+      ],
+      "shade": false,
+      "to": [
+        14.4,
+        24,
+        16
+      ]
+    }
+  ],
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "fire": "minecraft:block/fire_0",
+    "frame": "thaumacontinuum:block/furnace13",
+    "inside": "thaumacontinuum:block/furnace15",
+    "particle": "thaumacontinuum:block/furnace7"
+  }
+}

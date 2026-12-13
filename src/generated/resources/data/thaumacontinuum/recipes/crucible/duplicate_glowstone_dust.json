@@ -1,0 +1,17 @@
+{
+  "loop_production": true,
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "lux": 3,
+    "sensus": 1
+  },
+  "catalyst": {
+    "tag": "forge:dusts/glowstone"
+  },
+  "legacy_order": 15,
+  "research": "ALCHEMICALDUPLICATION",
+  "result": {
+    "count": 2,
+    "item": "minecraft:glowstone_dust"
+  }
+}

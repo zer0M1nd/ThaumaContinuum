@@ -1,0 +1,30 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "B": {
+      "item": "thaumacontinuum:zombie_brain"
+    },
+    "D": {
+      "item": "thaumacontinuum:greatwood_planks"
+    },
+    "T": {
+      "tag": "forge:ingots/thaumium"
+    }
+  },
+  "pattern": [
+    "TDT",
+    "DBD",
+    "TDT"
+  ],
+  "research": "WARDEDARCANA",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:arcane_door"
+  },
+  "vis": {
+    "aqua": 20,
+    "ignis": 5,
+    "ordo": 10,
+    "terra": 10
+  }
+}

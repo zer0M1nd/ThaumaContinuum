@@ -1,0 +1,175 @@
+{
+  "variants": {
+    "form=0,phase=0": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_0"
+    },
+    "form=0,phase=1": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_1"
+    },
+    "form=0,phase=10": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_10"
+    },
+    "form=0,phase=11": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_11"
+    },
+    "form=0,phase=12": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_12"
+    },
+    "form=0,phase=13": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_13"
+    },
+    "form=0,phase=14": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_14"
+    },
+    "form=0,phase=15": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_15"
+    },
+    "form=0,phase=16": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_16"
+    },
+    "form=0,phase=17": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_17"
+    },
+    "form=0,phase=18": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_18"
+    },
+    "form=0,phase=2": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_2"
+    },
+    "form=0,phase=3": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_3"
+    },
+    "form=0,phase=4": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_4"
+    },
+    "form=0,phase=5": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_5"
+    },
+    "form=0,phase=6": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_6"
+    },
+    "form=0,phase=7": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_7"
+    },
+    "form=0,phase=8": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_8"
+    },
+    "form=0,phase=9": {
+      "model": "thaumacontinuum:block/obsidian_totem_0_9"
+    },
+    "form=1,phase=0": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_0"
+    },
+    "form=1,phase=1": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_1"
+    },
+    "form=1,phase=10": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_10"
+    },
+    "form=1,phase=11": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_11"
+    },
+    "form=1,phase=12": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_12"
+    },
+    "form=1,phase=13": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_13"
+    },
+    "form=1,phase=14": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_14"
+    },
+    "form=1,phase=15": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_15"
+    },
+    "form=1,phase=16": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_16"
+    },
+    "form=1,phase=17": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_17"
+    },
+    "form=1,phase=18": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_18"
+    },
+    "form=1,phase=2": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_2"
+    },
+    "form=1,phase=3": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_3"
+    },
+    "form=1,phase=4": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_4"
+    },
+    "form=1,phase=5": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_5"
+    },
+    "form=1,phase=6": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_6"
+    },
+    "form=1,phase=7": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_7"
+    },
+    "form=1,phase=8": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_8"
+    },
+    "form=1,phase=9": {
+      "model": "thaumacontinuum:block/obsidian_totem_1_9"
+    },
+    "form=2,phase=0": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_0"
+    },
+    "form=2,phase=1": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_1"
+    },
+    "form=2,phase=10": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_10"
+    },
+    "form=2,phase=11": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_11"
+    },
+    "form=2,phase=12": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_12"
+    },
+    "form=2,phase=13": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_13"
+    },
+    "form=2,phase=14": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_14"
+    },
+    "form=2,phase=15": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_15"
+    },
+    "form=2,phase=16": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_16"
+    },
+    "form=2,phase=17": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_17"
+    },
+    "form=2,phase=18": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_18"
+    },
+    "form=2,phase=2": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_2"
+    },
+    "form=2,phase=3": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_3"
+    },
+    "form=2,phase=4": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_4"
+    },
+    "form=2,phase=5": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_5"
+    },
+    "form=2,phase=6": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_6"
+    },
+    "form=2,phase=7": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_7"
+    },
+    "form=2,phase=8": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_8"
+    },
+    "form=2,phase=9": {
+      "model": "thaumacontinuum:block/obsidian_totem_2_9"
+    }
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "block": "minecraft:bamboo_sapling",
+      "aspects": {
+        "arbor": 1,
+        "herba": 2
+      }
+    },
+    {
+      "block": "minecraft:black_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:blue_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:brown_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:bubble_column",
+      "aspects": {
+        "ordo": 1,
+        "terra": 2
+      }
+    },
+    {
+      "block": "minecraft:candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:cave_vines_plant",
+      "aspects": {
+        "herba": 2
+      }
+    },
+    {
+      "block": "minecraft:cyan_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:end_gateway",
+      "aspects": {
+        "alienis": 4,
+        "iter": 4,
+        "praecantatio": 3
+      }
+    },
+    {
+      "block": "minecraft:frosted_ice",
+      "aspects": {
+        "gelum": 2
+      }
+    },
+    {
+      "block": "minecraft:gray_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:green_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:kelp_plant",
+      "aspects": {
+        "herba": 2
+      }
+    },
+    {
+      "block": "minecraft:light_blue_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:light_gray_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:lime_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:magenta_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:moving_piston",
+      "aspects": {
+        "machina": 3,
+        "metallum": 3
+      }
+    },
+    {
+      "block": "minecraft:orange_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:pink_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_azalea_bush",
+      "aspects": {
+        "herba": 2,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_bamboo",
+      "aspects": {
+        "arbor": 1,
+        "herba": 2,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_cherry_sapling",
+      "aspects": {
+        "arbor": 1,
+        "herba": 2,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_cornflower",
+      "aspects": {
+        "herba": 2,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_crimson_fungus",
+      "aspects": {
+        "herba": 2,
+        "tenebrae": 1,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_crimson_roots",
+      "aspects": {
+        "herba": 2,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_flowering_azalea_bush",
+      "aspects": {
+        "herba": 2,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_lily_of_the_valley",
+      "aspects": {
+        "herba": 2,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_mangrove_propagule",
+      "aspects": {
+        "herba": 2,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_torchflower",
+      "aspects": {
+        "herba": 2,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_warped_fungus",
+      "aspects": {
+        "herba": 2,
+        "tenebrae": 1,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_warped_roots",
+      "aspects": {
+        "herba": 2,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:potted_wither_rose",
+      "aspects": {
+        "herba": 2,
+        "terra": 1
+      }
+    },
+    {
+      "block": "minecraft:purple_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:red_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:tall_seagrass",
+      "aspects": {
+        "herba": 2
+      }
+    },
+    {
+      "block": "minecraft:white_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "minecraft:yellow_candle_cake",
+      "aspects": {
+        "fames": 4,
+        "ignis": 1,
+        "lux": 1,
+        "sensus": 1
+      }
+    },
+    {
+      "block": "thaumacontinuum:eldritch_door_barrier",
+      "aspects": {
+        "alienis": 4,
+        "tenebrae": 3,
+        "terra": 2,
+        "tutamen": 2
+      }
+    },
+    {
+      "block": "thaumacontinuum:eldritch_field",
+      "aspects": {
+        "alienis": 4,
+        "tenebrae": 3,
+        "terra": 2,
+        "tutamen": 2
+      }
+    },
+    {
+      "block": "thaumacontinuum:eldritch_void",
+      "aspects": {
+        "alienis": 4,
+        "tenebrae": 3,
+        "terra": 2,
+        "tutamen": 2
+      }
+    },
+    {
+      "block": "thaumacontinuum:energized_node",
+      "aspects": {
+        "auram": 8,
+        "potentia": 4,
+        "praecantatio": 6
+      }
+    },
+    {
+      "block": "thaumacontinuum:flux_gas",
+      "aspects": {
+        "aer": 3,
+        "potentia": 2
+      }
+    },
+    {
+      "block": "thaumacontinuum:flux_goo",
+      "aspects": {
+        "aqua": 3
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "aspects": {
+        "ordo": 2,
+        "praecantatio": 2
+      }
+    },
+    {
+      "block": "thaumacontinuum:infusion_pillar",
+      "aspects": {
+        "ordo": 2,
+        "praecantatio": 2
+      }
+    },
+    {
+      "block": "thaumacontinuum:essentia_jar",
+      "aspects": {"vitreus": 5, "vacuos": 1}
+    },
+    {
+      "block": "thaumacontinuum:infusion_pillar_top",
+      "aspects": {
+        "ordo": 2,
+        "praecantatio": 2
+      }
+    },
+    {
+      "block": "thaumacontinuum:mana_pod",
+      "aspects": {
+        "aqua": 3
+      }
+    },
+    {
+      "block": "thaumacontinuum:portable_hole",
+      "aspects": {
+        "ordo": 2,
+        "praecantatio": 2
+      }
+    },
+    {
+      "block": "thaumacontinuum:void_jar",
+      "aspects": {"vitreus": 5, "vacuos": 2}
+    },
+    {
+      "block": "thaumacontinuum:warded",
+      "aspects": {
+        "ordo": 2,
+        "praecantatio": 2
+      }
+    },
+    {
+      "block": "thaumacontinuum:warding_barrier",
+      "aspects": {
+        "ordo": 2,
+        "praecantatio": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "N": {
+      "tag": "forge:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "NNI",
+    "N  "
+  ],
+  "research": "WARDEDARCANA",
+  "result": {
+    "count": 2,
+    "item": "thaumacontinuum:iron_key"
+  },
+  "vis": {
+    "aqua": 5,
+    "ordo": 5
+  }
+}

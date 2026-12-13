@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "metallum": 1,
+    "ordo": 1
+  },
+  "catalyst": {
+    "tag": "forge:raw_materials/gold"
+  },
+  "legacy_order": 25,
+  "research": "PUREGOLD",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:gold_cluster"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:fire_shard"
+    },
+    {
+      "item": "thaumacontinuum:fire_shard"
+    },
+    {
+      "item": "thaumacontinuum:fire_shard"
+    },
+    {
+      "item": "thaumacontinuum:fire_shard"
+    },
+    {
+      "item": "thaumacontinuum:fire_shard"
+    },
+    {
+      "item": "thaumacontinuum:fire_shard"
+    }
+  ],
+  "result": {
+    "item": "thaumacontinuum:fire_crystal_cluster"
+  }
+}

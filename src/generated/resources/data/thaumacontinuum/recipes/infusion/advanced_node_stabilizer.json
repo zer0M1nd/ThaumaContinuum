@@ -1,0 +1,62 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "auram": 32,
+    "ordo": 16,
+    "potentia": 16,
+    "praecantatio": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:node_stabilizer"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:nitor"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone_block"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:alumentum"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone_block"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:nitor"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone_block"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:alumentum"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone_block"
+      }
+    }
+  ],
+  "instability": 10,
+  "legacy_order": 68,
+  "research": "NODESTABILIZERADV",
+  "result": {
+    "item": "thaumacontinuum:advanced_node_stabilizer"
+  }
+}

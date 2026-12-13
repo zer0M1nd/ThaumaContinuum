@@ -1,0 +1,52 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "aer": 32,
+    "iter": 16,
+    "potentia": 32,
+    "volatus": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:mundane_belt"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:feather"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:feather"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      }
+    }
+  ],
+  "instability": 8,
+  "legacy_order": 29,
+  "research": "HOVERGIRDLE",
+  "result": {
+    "item": "thaumacontinuum:hover_girdle"
+  }
+}

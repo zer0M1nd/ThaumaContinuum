@@ -1,0 +1,13 @@
+{
+  "type": "thaumacontinuum:jar_label",
+  "label": {
+    "item": "thaumacontinuum:jar_label"
+  },
+  "result": {
+    "item": "thaumacontinuum:jar_label"
+  },
+  "source": {
+    "item": "thaumacontinuum:essentia_phial"
+  },
+  "source_amount": 8
+}

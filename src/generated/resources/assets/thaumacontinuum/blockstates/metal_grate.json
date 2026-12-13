@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "closed=false": {
+      "model": "thaumacontinuum:block/metal_grate"
+    },
+    "closed=true": {
+      "model": "thaumacontinuum:block/metal_grate_closed"
+    }
+  }
+}

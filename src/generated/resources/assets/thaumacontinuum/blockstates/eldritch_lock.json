@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "thaumacontinuum:block/eldritch_lock",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "thaumacontinuum:block/eldritch_lock"
+    },
+    "facing=south": {
+      "model": "thaumacontinuum:block/eldritch_lock",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "thaumacontinuum:block/eldritch_lock",
+      "y": 270
+    }
+  }
+}

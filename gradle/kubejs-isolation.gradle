@@ -1,0 +1,20 @@
+// Verify the optional plugin boundary on the compiled classes used by the distribution.
+def verifyKubeJSIsolation = tasks.register('verifyKubeJSIsolation') {
+    dependsOn tasks.named('classes')
+    inputs.files(sourceSets.main.output.classesDirs)
+    doLast {
+        sourceSets.main.output.classesDirs.each { root ->
+            fileTree(root).matching { include '**/*.class' }.each { compiled ->
+                def path = root.toPath().relativize(compiled.toPath()).toString().replace(File.separator, '/')
+                if (path.startsWith('dev/latvian/')) throw new GradleException("Bundled KubeJS or Rhino class: ${path}")
+                if (!path.contains('/compat/kubejs/')) {
+                    def pool = new String(compiled.bytes, java.nio.charset.StandardCharsets.ISO_8859_1)
+                    if (pool.contains('dev/latvian/') || pool.contains('/compat/kubejs/'))
+                        throw new GradleException("Optional KubeJS type referenced by ${path}")
+                }
+            }
+        }
+    }
+}
+tasks.named('jar') { dependsOn verifyKubeJSIsolation }
+tasks.named('check') { dependsOn verifyKubeJSIsolation }

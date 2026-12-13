@@ -1,0 +1,21 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "I": {
+      "item": "thaumacontinuum:enchanted_fabric"
+    }
+  },
+  "pattern": [
+    "III",
+    "I I",
+    "I I"
+  ],
+  "research": "ENCHFABRIC",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:robe_legs"
+  },
+  "vis": {
+    "aqua": 5
+  }
+}

@@ -1,0 +1,1410 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "block": "thaumacontinuum:table",
+      "item": "thaumacontinuum:table",
+      "legacy_item": "Thaumcraft:blockTable",
+      "metadata": 0,
+      "properties": {
+        "part": "single"
+      }
+    },
+    {
+      "block": "thaumacontinuum:table",
+      "item": "thaumacontinuum:research_table",
+      "legacy_item": "Thaumcraft:blockTable",
+      "metadata": 2,
+      "properties": {
+        "part": "master"
+      }
+    },
+    {
+      "block": "thaumacontinuum:table",
+      "item": "thaumacontinuum:research_table",
+      "legacy_item": "Thaumcraft:blockTable",
+      "metadata": 2,
+      "properties": {
+        "part": "extension"
+      }
+    },
+    {
+      "block": "thaumacontinuum:magic_box",
+      "item": "thaumacontinuum:magic_box",
+      "legacy_item": "Thaumcraft:blockMagicBox",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:travel_paving_stone",
+      "item": "thaumacontinuum:travel_paving_stone",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:warding_paving_stone",
+      "item": "thaumacontinuum:warding_paving_stone",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 3,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:warding_barrier",
+      "legacy_item": "Thaumcraft:blockAiry",
+      "metadata": 4,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:cinnabar_ore",
+      "item": "thaumacontinuum:cinnabar_ore",
+      "legacy_item": "Thaumcraft:blockCustomOre",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:air_infused_stone",
+      "item": "thaumacontinuum:air_infused_stone",
+      "legacy_item": "Thaumcraft:blockCustomOre",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:fire_infused_stone",
+      "item": "thaumacontinuum:fire_infused_stone",
+      "legacy_item": "Thaumcraft:blockCustomOre",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:water_infused_stone",
+      "item": "thaumacontinuum:water_infused_stone",
+      "legacy_item": "Thaumcraft:blockCustomOre",
+      "metadata": 3,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:earth_infused_stone",
+      "item": "thaumacontinuum:earth_infused_stone",
+      "legacy_item": "Thaumcraft:blockCustomOre",
+      "metadata": 4,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:order_infused_stone",
+      "item": "thaumacontinuum:order_infused_stone",
+      "legacy_item": "Thaumcraft:blockCustomOre",
+      "metadata": 5,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:entropy_infused_stone",
+      "item": "thaumacontinuum:entropy_infused_stone",
+      "legacy_item": "Thaumcraft:blockCustomOre",
+      "metadata": 6,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:amber_ore",
+      "item": "thaumacontinuum:amber_ore",
+      "legacy_item": "Thaumcraft:blockCustomOre",
+      "metadata": 7,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:obsidian_totem",
+      "item": "thaumacontinuum:obsidian_totem",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:obsidian_node_totem",
+      "item": "thaumacontinuum:obsidian_node_totem",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 8,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:metal_grate",
+      "item": "thaumacontinuum:metal_grate",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 5,
+      "properties": {
+        "closed": "false"
+      }
+    },
+    {
+      "block": "thaumacontinuum:metal_grate",
+      "item": "thaumacontinuum:metal_grate",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 5,
+      "properties": {
+        "closed": "true"
+      }
+    },
+    {
+      "block": "thaumacontinuum:arcane_spa",
+      "item": "thaumacontinuum:arcane_spa",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 12,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:flux_scrubber",
+      "item": "thaumacontinuum:flux_scrubber",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 14,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:deconstruction_table",
+      "item": "thaumacontinuum:deconstruction_table",
+      "legacy_item": "Thaumcraft:blockTable",
+      "metadata": 14,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:arcane_workbench",
+      "item": "thaumacontinuum:arcane_workbench",
+      "legacy_item": "Thaumcraft:blockTable",
+      "metadata": 15,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:thaumium_block",
+      "item": "thaumacontinuum:thaumium_block",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 4,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:hungry_chest",
+      "item": "thaumacontinuum:hungry_chest",
+      "legacy_item": "Thaumcraft:blockChestHungry",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:golem_fetter",
+      "item": "thaumacontinuum:golem_fetter",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 9,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:ethereal_bloom",
+      "item": "thaumacontinuum:ethereal_bloom",
+      "legacy_item": "Thaumcraft:blockCustomPlant",
+      "metadata": 4,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:alchemy_centrifuge",
+      "item": "thaumacontinuum:alchemy_centrifuge",
+      "legacy_item": "Thaumcraft:blockTube",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:essentia_crystallizer",
+      "item": "thaumacontinuum:essentia_crystallizer",
+      "legacy_item": "Thaumcraft:blockTube",
+      "metadata": 7,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:vis_relay",
+      "item": "thaumacontinuum:vis_relay",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 14,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:workbench_charger",
+      "item": "thaumacontinuum:workbench_charger",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:nitor",
+      "item": "thaumacontinuum:nitor",
+      "legacy_item": "Thaumcraft:ItemResource",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:crucible",
+      "item": "thaumacontinuum:crucible",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:bellows",
+      "item": "thaumacontinuum:bellows",
+      "legacy_item": "Thaumcraft:blockWoodenDevice",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:arcane_pedestal",
+      "item": "thaumacontinuum:arcane_pedestal",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:alchemy_furnace",
+      "item": "thaumacontinuum:alchemy_furnace",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:alembic",
+      "item": "thaumacontinuum:alembic",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:essentia_reservoir",
+      "item": "thaumacontinuum:essentia_reservoir",
+      "legacy_item": "Thaumcraft:blockEssentiaReservoir",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:essentia_mirror",
+      "item": "thaumacontinuum:essentia_mirror",
+      "legacy_item": "Thaumcraft:blockMirror",
+      "metadata": 6,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:item_mirror",
+      "item": "thaumacontinuum:item_mirror",
+      "legacy_item": "Thaumcraft:blockMirror",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:liquid_death",
+      "item": "thaumacontinuum:liquid_death",
+      "legacy_item": "Thaumcraft:blockFluidDeath",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:arcane_door",
+      "item": "thaumacontinuum:arcane_door",
+      "legacy_item": "Thaumcraft:ItemArcaneDoor",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:warded_glass",
+      "item": "thaumacontinuum:warded_glass",
+      "legacy_item": "Thaumcraft:blockCosmeticOpaque",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:alchemical_construct",
+      "item": "thaumacontinuum:alchemical_construct",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 9,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:advanced_alchemical_construct",
+      "item": "thaumacontinuum:advanced_alchemical_construct",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 3,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:mnemonic_matrix",
+      "item": "thaumacontinuum:mnemonic_matrix",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 12,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:essentia_tube",
+      "item": "thaumacontinuum:essentia_tube",
+      "legacy_item": "Thaumcraft:blockTube",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:essentia_valve",
+      "item": "thaumacontinuum:essentia_valve",
+      "legacy_item": "Thaumcraft:blockTube",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:essentia_filter",
+      "item": "thaumacontinuum:essentia_filter",
+      "legacy_item": "Thaumcraft:blockTube",
+      "metadata": 3,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:essentia_buffer",
+      "item": "thaumacontinuum:essentia_buffer",
+      "legacy_item": "Thaumcraft:blockTube",
+      "metadata": 4,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:essentia_restrictor",
+      "item": "thaumacontinuum:essentia_restrictor",
+      "legacy_item": "Thaumcraft:blockTube",
+      "metadata": 5,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:essentia_oneway",
+      "item": "thaumacontinuum:essentia_oneway",
+      "legacy_item": "Thaumcraft:blockTube",
+      "metadata": 6,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:infusion_matrix",
+      "item": "thaumacontinuum:infusion_matrix",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:brain_jar",
+      "item": "thaumacontinuum:brain_jar",
+      "legacy_item": "Thaumcraft:blockJar",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:essentia_jar",
+      "item": "thaumacontinuum:essentia_jar",
+      "legacy_item": "Thaumcraft:blockJar",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:void_jar",
+      "item": "thaumacontinuum:void_jar",
+      "legacy_item": "Thaumcraft:blockJar",
+      "metadata": 3,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:taint_crust",
+      "item": "thaumacontinuum:taint_crust",
+      "legacy_item": "Thaumcraft:blockTaint",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:taint_soil",
+      "item": "thaumacontinuum:taint_soil",
+      "legacy_item": "Thaumcraft:blockTaint",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:flesh_block",
+      "item": "thaumacontinuum:flesh_block",
+      "legacy_item": "Thaumcraft:blockTaint",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:wand_pedestal",
+      "item": "thaumacontinuum:wand_pedestal",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 5,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:wand_pedestal_focus",
+      "item": "thaumacontinuum:wand_pedestal_focus",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 8,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:node_stabilizer",
+      "item": "thaumacontinuum:node_stabilizer",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 9,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:advanced_node_stabilizer",
+      "item": "thaumacontinuum:advanced_node_stabilizer",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 10,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:node_converter",
+      "item": "thaumacontinuum:node_converter",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 11,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:focal_manipulator",
+      "item": "thaumacontinuum:focal_manipulator",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 13,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:arcane_stone",
+      "item": "thaumacontinuum:arcane_stone",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 6,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:arcane_stone_bricks",
+      "item": "thaumacontinuum:arcane_stone_bricks",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 7,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:arcane_stone_slab",
+      "item": "thaumacontinuum:arcane_stone_slab",
+      "legacy_item": "Thaumcraft:blockCosmeticSlabStone",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:arcane_stone_stairs",
+      "item": "thaumacontinuum:arcane_stone_stairs",
+      "legacy_item": "Thaumcraft:blockStairsArcaneStone",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_altar",
+      "item": "thaumacontinuum:eldritch_altar",
+      "legacy_item": "Thaumcraft:blockEldritch",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_obelisk",
+      "item": "thaumacontinuum:eldritch_obelisk",
+      "legacy_item": "Thaumcraft:blockEldritch",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_obelisk_segment",
+      "item": "thaumacontinuum:eldritch_obelisk_segment",
+      "legacy_item": "Thaumcraft:blockEldritch",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_cap",
+      "item": "thaumacontinuum:eldritch_cap",
+      "legacy_item": "Thaumcraft:blockEldritch",
+      "metadata": 3,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_glowing_stone",
+      "item": "thaumacontinuum:eldritch_glowing_stone",
+      "legacy_item": "Thaumcraft:blockEldritch",
+      "metadata": 4,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_glyphed_stone",
+      "item": "thaumacontinuum:eldritch_glyphed_stone",
+      "legacy_item": "Thaumcraft:blockEldritch",
+      "metadata": 5,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_carved_stone",
+      "item": "thaumacontinuum:eldritch_carved_stone",
+      "legacy_item": "Thaumcraft:blockEldritch",
+      "metadata": 6,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_door_frame",
+      "item": "thaumacontinuum:eldritch_door_frame",
+      "legacy_item": "Thaumcraft:blockEldritch",
+      "metadata": 7,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_lock",
+      "item": "thaumacontinuum:eldritch_lock",
+      "legacy_item": "Thaumcraft:blockEldritch",
+      "metadata": 8,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_crab_spawner",
+      "item": "thaumacontinuum:eldritch_crab_spawner",
+      "legacy_item": "Thaumcraft:blockEldritch",
+      "metadata": 9,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_rune_trap",
+      "item": "thaumacontinuum:eldritch_rune_trap",
+      "legacy_item": "Thaumcraft:blockEldritch",
+      "metadata": 10,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_stone",
+      "item": "thaumacontinuum:eldritch_stone",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 11,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_rock",
+      "item": "thaumacontinuum:eldritch_rock",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 12,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_stone_nonspawning",
+      "item": "thaumacontinuum:eldritch_stone_nonspawning",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 13,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_crust",
+      "item": "thaumacontinuum:eldritch_crust",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 14,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_pedestal_stone",
+      "item": "thaumacontinuum:eldritch_pedestal_stone",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 15,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:obsidian_tile",
+      "item": "thaumacontinuum:obsidian_tile",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_crystal",
+      "item": "thaumacontinuum:eldritch_crystal",
+      "legacy_item": "Thaumcraft:blockCrystal",
+      "metadata": 7,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_stairs",
+      "item": "thaumacontinuum:eldritch_stairs",
+      "legacy_item": "Thaumcraft:blockStairsEldritch",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_slab",
+      "item": "thaumacontinuum:eldritch_slab",
+      "legacy_item": "Thaumcraft:blockCosmeticSlabStone",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:loot_urn_0",
+      "item": "thaumacontinuum:loot_urn_0",
+      "legacy_item": "Thaumcraft:blockLootUrn",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:loot_urn_1",
+      "item": "thaumacontinuum:loot_urn_1",
+      "legacy_item": "Thaumcraft:blockLootUrn",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:loot_urn_2",
+      "item": "thaumacontinuum:loot_urn_2",
+      "legacy_item": "Thaumcraft:blockLootUrn",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:loot_crate_0",
+      "item": "thaumacontinuum:loot_crate_0",
+      "legacy_item": "Thaumcraft:blockLootCrate",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:loot_crate_1",
+      "item": "thaumacontinuum:loot_crate_1",
+      "legacy_item": "Thaumcraft:blockLootCrate",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:loot_crate_2",
+      "item": "thaumacontinuum:loot_crate_2",
+      "legacy_item": "Thaumcraft:blockLootCrate",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_block",
+      "item": "thaumacontinuum:tallow_block",
+      "legacy_item": "Thaumcraft:blockCosmeticSolid",
+      "metadata": 5,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:purifying_water",
+      "item": "thaumacontinuum:purifying_water",
+      "legacy_item": "Thaumcraft:blockFluidPure",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:taint_fibres",
+      "item": "thaumacontinuum:taint_fibres",
+      "legacy_item": "Thaumcraft:blockTaintFibres",
+      "metadata": 0,
+      "properties": {
+        "variant": "0"
+      }
+    },
+    {
+      "block": "thaumacontinuum:taint_fibres",
+      "item": "thaumacontinuum:taint_grass",
+      "legacy_item": "Thaumcraft:blockTaintFibres",
+      "metadata": 1,
+      "properties": {
+        "variant": "1"
+      }
+    },
+    {
+      "block": "thaumacontinuum:taint_fibres",
+      "item": "thaumacontinuum:taint_plant",
+      "legacy_item": "Thaumcraft:blockTaintFibres",
+      "metadata": 2,
+      "properties": {
+        "variant": "2"
+      }
+    },
+    {
+      "block": "thaumacontinuum:taint_fibres",
+      "item": "thaumacontinuum:taint_spore_stalk",
+      "legacy_item": "Thaumcraft:blockTaintFibres",
+      "metadata": 3,
+      "properties": {
+        "variant": "3"
+      }
+    },
+    {
+      "block": "thaumacontinuum:taint_fibres",
+      "item": "thaumacontinuum:taint_spore_stalk_mature",
+      "legacy_item": "Thaumcraft:blockTaintFibres",
+      "metadata": 4,
+      "properties": {
+        "variant": "4"
+      }
+    },
+    {
+      "block": "thaumacontinuum:thaumatorium",
+      "item": "thaumacontinuum:alchemical_construct",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 9,
+      "properties": {
+        "upper": "false"
+      }
+    },
+    {
+      "block": "thaumacontinuum:thaumatorium",
+      "item": "thaumacontinuum:alchemical_construct",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 9,
+      "properties": {
+        "upper": "true"
+      }
+    },
+    {
+      "block": "thaumacontinuum:arcane_pressure_plate",
+      "item": "thaumacontinuum:arcane_pressure_plate",
+      "legacy_item": "Thaumcraft:blockWoodenDevice",
+      "metadata": 2,
+      "properties": {
+        "powered": "false"
+      }
+    },
+    {
+      "block": "thaumacontinuum:arcane_pressure_plate",
+      "item": "thaumacontinuum:arcane_pressure_plate",
+      "legacy_item": "Thaumcraft:blockWoodenDevice",
+      "metadata": 2,
+      "properties": {
+        "powered": "true"
+      }
+    },
+    {
+      "block": "thaumacontinuum:advanced_alchemy_furnace",
+      "legacy_item": "Thaumcraft:blockAlchemyFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "0"
+      }
+    },
+    {
+      "block": "thaumacontinuum:advanced_alchemy_furnace",
+      "legacy_item": "Thaumcraft:blockAlchemyFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "1"
+      }
+    },
+    {
+      "block": "thaumacontinuum:advanced_alchemy_furnace",
+      "legacy_item": "Thaumcraft:blockAlchemyFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "2"
+      }
+    },
+    {
+      "block": "thaumacontinuum:advanced_alchemy_furnace",
+      "legacy_item": "Thaumcraft:blockAlchemyFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "3"
+      }
+    },
+    {
+      "block": "thaumacontinuum:advanced_alchemy_furnace",
+      "legacy_item": "Thaumcraft:blockAlchemyFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "4"
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "legacy_item": "Thaumcraft:blockArcaneFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "0"
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "legacy_item": "Thaumcraft:blockArcaneFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "1"
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "legacy_item": "Thaumcraft:blockArcaneFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "2"
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "legacy_item": "Thaumcraft:blockArcaneFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "3"
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "legacy_item": "Thaumcraft:blockArcaneFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "4"
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "legacy_item": "Thaumcraft:blockArcaneFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "5"
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "legacy_item": "Thaumcraft:blockArcaneFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "6"
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "legacy_item": "Thaumcraft:blockArcaneFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "7"
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "legacy_item": "Thaumcraft:blockArcaneFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "8"
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "legacy_item": "Thaumcraft:blockArcaneFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "9"
+      }
+    },
+    {
+      "block": "thaumacontinuum:infernal_furnace",
+      "legacy_item": "Thaumcraft:blockArcaneFurnace",
+      "metadata": 0,
+      "properties": {
+        "part": "10"
+      }
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_0",
+      "item": "thaumacontinuum:tallow_candle_0",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_1",
+      "item": "thaumacontinuum:tallow_candle_1",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_2",
+      "item": "thaumacontinuum:tallow_candle_2",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_3",
+      "item": "thaumacontinuum:tallow_candle_3",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 3,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_4",
+      "item": "thaumacontinuum:tallow_candle_4",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 4,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_5",
+      "item": "thaumacontinuum:tallow_candle_5",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 5,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_6",
+      "item": "thaumacontinuum:tallow_candle_6",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 6,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_7",
+      "item": "thaumacontinuum:tallow_candle_7",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 7,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_8",
+      "item": "thaumacontinuum:tallow_candle_8",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 8,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_9",
+      "item": "thaumacontinuum:tallow_candle_9",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 9,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_10",
+      "item": "thaumacontinuum:tallow_candle_10",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 10,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_11",
+      "item": "thaumacontinuum:tallow_candle_11",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 11,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_12",
+      "item": "thaumacontinuum:tallow_candle_12",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 12,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_13",
+      "item": "thaumacontinuum:tallow_candle_13",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 13,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_14",
+      "item": "thaumacontinuum:tallow_candle_14",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 14,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:tallow_candle_15",
+      "item": "thaumacontinuum:tallow_candle_15",
+      "legacy_item": "Thaumcraft:blockCandle",
+      "metadata": 15,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:infusion_pillar",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 7,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:infusion_pillar_top",
+      "legacy_item": "Thaumcraft:blockStoneDevice",
+      "metadata": 6,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:portable_hole",
+      "legacy_item": "Thaumcraft:blockHole",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_void",
+      "legacy_item": "Thaumcraft:blockEldritchNothing",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:eldritch_portal",
+      "legacy_item": "Thaumcraft:blockPortalEldritch",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:flux_gas",
+      "legacy_item": "Thaumcraft:blockFluxGas",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:flux_goo",
+      "legacy_item": "Thaumcraft:blockFluxGoo",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:air_crystal_cluster",
+      "item": "thaumacontinuum:air_crystal_cluster",
+      "legacy_item": "Thaumcraft:blockCrystal",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:amber_block",
+      "item": "thaumacontinuum:amber_block",
+      "legacy_item": "Thaumcraft:blockCosmeticOpaque",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:arcane_bore",
+      "item": "thaumacontinuum:arcane_bore",
+      "legacy_item": "Thaumcraft:blockWoodenDevice",
+      "metadata": 5,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:arcane_bore_base",
+      "item": "thaumacontinuum:arcane_bore_base",
+      "legacy_item": "Thaumcraft:blockWoodenDevice",
+      "metadata": 4,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:arcane_ear",
+      "item": "thaumacontinuum:arcane_ear",
+      "legacy_item": "Thaumcraft:blockWoodenDevice",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:arcane_lamp",
+      "item": "thaumacontinuum:arcane_lamp",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 7,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:cinderpearl",
+      "item": "thaumacontinuum:cinderpearl",
+      "legacy_item": "Thaumcraft:blockCustomPlant",
+      "metadata": 3,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:earth_crystal_cluster",
+      "item": "thaumacontinuum:earth_crystal_cluster",
+      "legacy_item": "Thaumcraft:blockCrystal",
+      "metadata": 3,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:entropy_crystal_cluster",
+      "item": "thaumacontinuum:entropy_crystal_cluster",
+      "legacy_item": "Thaumcraft:blockCrystal",
+      "metadata": 5,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:fertility_lamp",
+      "item": "thaumacontinuum:fertility_lamp",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 13,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:fire_crystal_cluster",
+      "item": "thaumacontinuum:fire_crystal_cluster",
+      "legacy_item": "Thaumcraft:blockCrystal",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_leaves",
+      "item": "thaumacontinuum:greatwood_leaves",
+      "legacy_item": "Thaumcraft:blockMagicalLeaves",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_log",
+      "item": "thaumacontinuum:greatwood_log",
+      "legacy_item": "Thaumcraft:blockMagicalLog",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_planks",
+      "item": "thaumacontinuum:greatwood_planks",
+      "legacy_item": "Thaumcraft:blockWoodenDevice",
+      "metadata": 6,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_sapling",
+      "item": "thaumacontinuum:greatwood_sapling",
+      "legacy_item": "Thaumcraft:blockCustomPlant",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_slab",
+      "item": "thaumacontinuum:greatwood_slab",
+      "legacy_item": "Thaumcraft:blockCosmeticSlabWood",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_stairs",
+      "item": "thaumacontinuum:greatwood_stairs",
+      "legacy_item": "Thaumcraft:blockStairsGreatwood",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:growth_lamp",
+      "item": "thaumacontinuum:growth_lamp",
+      "legacy_item": "Thaumcraft:blockMetalDevice",
+      "metadata": 8,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:levitator",
+      "item": "thaumacontinuum:levitator",
+      "legacy_item": "Thaumcraft:blockLifter",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:mixed_crystal_cluster",
+      "item": "thaumacontinuum:mixed_crystal_cluster",
+      "legacy_item": "Thaumcraft:blockCrystal",
+      "metadata": 6,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:order_crystal_cluster",
+      "item": "thaumacontinuum:order_crystal_cluster",
+      "legacy_item": "Thaumcraft:blockCrystal",
+      "metadata": 4,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:shimmerleaf",
+      "item": "thaumacontinuum:shimmerleaf",
+      "legacy_item": "Thaumcraft:blockCustomPlant",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_leaves",
+      "item": "thaumacontinuum:silverwood_leaves",
+      "legacy_item": "Thaumcraft:blockMagicalLeaves",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_log",
+      "item": "thaumacontinuum:silverwood_log",
+      "legacy_item": "Thaumcraft:blockMagicalLog",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_node_log",
+      "item": "thaumacontinuum:silverwood_log",
+      "legacy_item": "Thaumcraft:blockMagicalLog",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_planks",
+      "item": "thaumacontinuum:silverwood_planks",
+      "legacy_item": "Thaumcraft:blockWoodenDevice",
+      "metadata": 7,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_sapling",
+      "item": "thaumacontinuum:silverwood_sapling",
+      "legacy_item": "Thaumcraft:blockCustomPlant",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_slab",
+      "item": "thaumacontinuum:silverwood_slab",
+      "legacy_item": "Thaumcraft:blockCosmeticSlabWood",
+      "metadata": 1,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_stairs",
+      "item": "thaumacontinuum:silverwood_stairs",
+      "legacy_item": "Thaumcraft:blockStairsSilverwood",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:vishroom",
+      "item": "thaumacontinuum:vishroom",
+      "legacy_item": "Thaumcraft:blockCustomPlant",
+      "metadata": 5,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:water_crystal_cluster",
+      "item": "thaumacontinuum:water_crystal_cluster",
+      "legacy_item": "Thaumcraft:blockCrystal",
+      "metadata": 2,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:mana_pod",
+      "item": "thaumacontinuum:mana_bean",
+      "legacy_item": "Thaumcraft:ItemManaBean",
+      "metadata": 0,
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_wood",
+      "item": "thaumacontinuum:greatwood_wood",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_fence",
+      "item": "thaumacontinuum:greatwood_fence",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_fence_gate",
+      "item": "thaumacontinuum:greatwood_fence_gate",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_door",
+      "item": "thaumacontinuum:greatwood_door",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_trapdoor",
+      "item": "thaumacontinuum:greatwood_trapdoor",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_button",
+      "item": "thaumacontinuum:greatwood_button",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_pressure_plate",
+      "item": "thaumacontinuum:greatwood_pressure_plate",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_sign",
+      "item": "thaumacontinuum:greatwood_sign",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_wall_sign",
+      "item": "thaumacontinuum:greatwood_sign",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_hanging_sign",
+      "item": "thaumacontinuum:greatwood_hanging_sign",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:greatwood_wall_hanging_sign",
+      "item": "thaumacontinuum:greatwood_hanging_sign",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:stripped_greatwood_log",
+      "item": "thaumacontinuum:stripped_greatwood_log",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:stripped_greatwood_wood",
+      "item": "thaumacontinuum:stripped_greatwood_wood",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_wood",
+      "item": "thaumacontinuum:silverwood_wood",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_fence",
+      "item": "thaumacontinuum:silverwood_fence",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_fence_gate",
+      "item": "thaumacontinuum:silverwood_fence_gate",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_door",
+      "item": "thaumacontinuum:silverwood_door",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_trapdoor",
+      "item": "thaumacontinuum:silverwood_trapdoor",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_button",
+      "item": "thaumacontinuum:silverwood_button",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_pressure_plate",
+      "item": "thaumacontinuum:silverwood_pressure_plate",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_sign",
+      "item": "thaumacontinuum:silverwood_sign",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_wall_sign",
+      "item": "thaumacontinuum:silverwood_sign",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_hanging_sign",
+      "item": "thaumacontinuum:silverwood_hanging_sign",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:silverwood_wall_hanging_sign",
+      "item": "thaumacontinuum:silverwood_hanging_sign",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:stripped_silverwood_log",
+      "item": "thaumacontinuum:stripped_silverwood_log",
+      "properties": {}
+    },
+    {
+      "block": "thaumacontinuum:stripped_silverwood_wood",
+      "item": "thaumacontinuum:stripped_silverwood_wood",
+      "properties": {}
+    }
+  ]
+}

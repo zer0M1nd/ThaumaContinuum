@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "thaumacontinuum:block/silverwood_slab"
+    },
+    "type=double": {
+      "model": "thaumacontinuum:block/silverwood_planks"
+    },
+    "type=top": {
+      "model": "thaumacontinuum:block/silverwood_slab_top"
+    }
+  }
+}

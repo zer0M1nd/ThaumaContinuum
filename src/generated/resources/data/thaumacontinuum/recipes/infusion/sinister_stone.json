@@ -1,0 +1,42 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "alienis": 8,
+    "auram": 8,
+    "sensus": 8,
+    "tenebrae": 8
+  },
+  "center": {
+    "ingredient": {
+      "item": "minecraft:flint"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:nitor"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:order_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:knowledge_fragment"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:entropy_shard"
+      }
+    }
+  ],
+  "instability": 5,
+  "legacy_order": 1,
+  "research": "SINSTONE",
+  "result": {
+    "item": "thaumacontinuum:sinister_stone"
+  }
+}

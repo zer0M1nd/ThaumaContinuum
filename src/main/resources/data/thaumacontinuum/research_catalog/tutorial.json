@@ -1,0 +1,1634 @@
+{
+  "format": 1,
+  "categories": [
+    {
+      "key": "TUTORIAL",
+      "icon": "thaumacontinuum:textures/gui/research_tutorial.png",
+      "background": "thaumacontinuum:textures/gui/gui_researchback.png",
+      "research": [
+        {
+          "key": "TUT_FIRST_MEET",
+          "category": "TUTORIAL",
+          "displayColumn": -3,
+          "displayRow": 0,
+          "parents": [],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isAutoUnlock": true,
+          "isTutorial": true,
+          "pageCount": 3,
+          "icon_resource": "thaumacontinuum:textures/gui/research_tutorial.png"
+        },
+        {
+          "key": "TUT_GUIDE_INTRO",
+          "category": "TUTORIAL",
+          "displayColumn": 0,
+          "displayRow": 3,
+          "parents": [],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isAutoUnlock": true,
+          "isTutorial": true,
+          "pageCount": 3,
+          "icon_item": {
+            "item": "thaumacontinuum:cheat_thaumonomicon",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_WELCOME",
+          "category": "TUTORIAL",
+          "displayColumn": 0,
+          "displayRow": 0,
+          "parents": [],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isAutoUnlock": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "RESEARCH",
+            "ASPECTS",
+            "NODES",
+            "WARP"
+          ],
+          "pageCount": 17,
+          "icon_item": {
+            "item": "thaumacontinuum:thaumonomicon",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_CONTINUATION",
+          "category": "TUTORIAL",
+          "displayColumn": 0,
+          "displayRow": -3,
+          "parents": [
+            "TUT_WELCOME"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "THAUMONOMICON",
+            "REVIVAL_RESEARCH_ASSISTANCE",
+            "REVIVAL_LISTENING_GUIDANCE"
+          ],
+          "pageCount": 13,
+          "icon_resource": "thaumacontinuum:textures/misc/r_tut_continuation.png"
+        },
+        {
+          "key": "TUT_BOOK",
+          "category": "TUTORIAL",
+          "displayColumn": 3,
+          "displayRow": 0,
+          "parents": [
+            "TUT_WELCOME"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "THAUMONOMICON",
+            "RESEARCH"
+          ],
+          "pageCount": 14,
+          "icon_item": {
+            "item": "minecraft:bookshelf",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_BOOK_UI",
+          "category": "TUTORIAL",
+          "displayColumn": 3,
+          "displayRow": -3,
+          "parents": [
+            "TUT_BOOK"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "THAUMONOMICON"
+          ],
+          "pageCount": 16,
+          "icon_aspect": "cognitio"
+        },
+        {
+          "key": "TUT_ORE",
+          "category": "TUTORIAL",
+          "displayColumn": 3,
+          "displayRow": 3,
+          "parents": [
+            "TUT_BOOK"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ORE"
+          ],
+          "pageCount": 12,
+          "icon_item": {
+            "item": "thaumacontinuum:air_infused_stone",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_PLANTS",
+          "category": "TUTORIAL",
+          "displayColumn": 6,
+          "displayRow": 3,
+          "parents": [
+            "TUT_ORE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "PLANTS"
+          ],
+          "pageCount": 11,
+          "icon_item": {
+            "item": "thaumacontinuum:greatwood_sapling",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_BIOMES",
+          "category": "TUTORIAL",
+          "displayColumn": 9,
+          "displayRow": 3,
+          "parents": [
+            "TUT_PLANTS"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "PECH",
+            "KNOWFRAG",
+            "NODES"
+          ],
+          "pageCount": 12,
+          "icon_resource": "thaumacontinuum:textures/misc/r_pech.png"
+        },
+        {
+          "key": "TUT_FIRST_WAND",
+          "category": "TUTORIAL",
+          "displayColumn": 6,
+          "displayRow": 0,
+          "parents": [
+            "TUT_BOOK"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "BASICTHAUMATURGY"
+          ],
+          "pageCount": 14,
+          "icon_item": {
+            "item": "Thaumcraft:WandCasting",
+            "metadata": 0,
+            "count": 1,
+            "nbt": "{cap:\"iron\",rod:\"wood\",}"
+          }
+        },
+        {
+          "key": "TUT_WAND_CONVERT",
+          "category": "TUTORIAL",
+          "displayColumn": 9,
+          "displayRow": 0,
+          "parents": [
+            "TUT_FIRST_WAND"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "THAUMONOMICON",
+            "ARCTABLE",
+            "CRUCIBLE"
+          ],
+          "pageCount": 16,
+          "icon_item": {
+            "item": "thaumacontinuum:table",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_VIS_BASICS",
+          "category": "TUTORIAL",
+          "displayColumn": 12,
+          "displayRow": 0,
+          "parents": [
+            "TUT_WAND_CONVERT"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "NODES",
+            "NODETAPPER1"
+          ],
+          "pageCount": 13,
+          "icon_resource": "thaumacontinuum:textures/misc/r_nodes.png"
+        },
+        {
+          "key": "TUT_NODE_TYPES",
+          "category": "TUTORIAL",
+          "displayColumn": 12,
+          "displayRow": -3,
+          "parents": [
+            "TUT_VIS_BASICS"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "NODES",
+            "NODESTABILIZER"
+          ],
+          "pageCount": 12,
+          "icon_resource": "thaumacontinuum:textures/misc/r_nodes_2.png"
+        },
+        {
+          "key": "TUT_NODE_TAP",
+          "category": "TUTORIAL",
+          "displayColumn": 12,
+          "displayRow": -6,
+          "parents": [
+            "TUT_NODE_TYPES"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "NODETAPPER1",
+            "NODETAPPER2",
+            "NODEPRESERVE"
+          ],
+          "pageCount": 9,
+          "icon_resource": "thaumacontinuum:textures/misc/r_nodetap2.png"
+        },
+        {
+          "key": "TUT_THAUMOMETER",
+          "category": "TUTORIAL",
+          "displayColumn": 15,
+          "displayRow": 0,
+          "parents": [
+            "TUT_VIS_BASICS"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "THAUMOMETER",
+            "RESEARCH"
+          ],
+          "pageCount": 12,
+          "icon_item": {
+            "item": "thaumacontinuum:thaumometer",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_SCAN",
+          "category": "TUTORIAL",
+          "displayColumn": 18,
+          "displayRow": 0,
+          "parents": [
+            "TUT_THAUMOMETER"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "RESEARCH",
+            "KNOWFRAG"
+          ],
+          "pageCount": 12,
+          "icon_aspect": "sensus"
+        },
+        {
+          "key": "TUT_ASPECTS",
+          "category": "TUTORIAL",
+          "displayColumn": 21,
+          "displayRow": 0,
+          "parents": [
+            "TUT_SCAN"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ASPECTS"
+          ],
+          "pageCount": 16,
+          "icon_resource": "thaumacontinuum:textures/misc/r_aspects.png"
+        },
+        {
+          "key": "TUT_RESEARCH_TABLE",
+          "category": "TUTORIAL",
+          "displayColumn": 24,
+          "displayRow": 0,
+          "parents": [
+            "TUT_ASPECTS"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "RESTABLE",
+            "TABLE"
+          ],
+          "pageCount": 17,
+          "icon_item": {
+            "item": "thaumacontinuum:research_table",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_COMBINE",
+          "category": "TUTORIAL",
+          "displayColumn": 27,
+          "displayRow": 0,
+          "parents": [
+            "TUT_RESEARCH_TABLE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "RESEARCHER1",
+            "RESEARCHER2"
+          ],
+          "pageCount": 18,
+          "icon_aspect": "praecantatio"
+        },
+        {
+          "key": "TUT_NOTES_GET",
+          "category": "TUTORIAL",
+          "displayColumn": 30,
+          "displayRow": 0,
+          "parents": [
+            "TUT_COMBINE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "RESEARCH"
+          ],
+          "pageCount": 13,
+          "icon_item": {
+            "item": "thaumacontinuum:scribing_tools",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_NOTES_SOLVE",
+          "category": "TUTORIAL",
+          "displayColumn": 33,
+          "displayRow": 0,
+          "parents": [
+            "TUT_NOTES_GET"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "RESEARCHER1",
+            "RESEARCHER2",
+            "REVIVAL_ASPECT_RELATIONS"
+          ],
+          "pageCount": 16,
+          "icon_item": {
+            "item": "thaumacontinuum:research_notes",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_RESEARCH_TYPES",
+          "category": "TUTORIAL",
+          "displayColumn": 33,
+          "displayRow": -3,
+          "parents": [
+            "TUT_NOTES_SOLVE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "KNOWFRAG",
+            "REVIVAL_LISTENING_GUIDANCE"
+          ],
+          "pageCount": 10,
+          "icon_item": {
+            "item": "thaumacontinuum:discovery",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_FRAGMENTS",
+          "category": "TUTORIAL",
+          "displayColumn": 33,
+          "displayRow": -6,
+          "parents": [
+            "TUT_RESEARCH_TYPES"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "KNOWFRAG",
+            "DECONSTRUCTOR"
+          ],
+          "pageCount": 9,
+          "icon_item": {
+            "item": "thaumacontinuum:knowledge_fragment",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_RESEARCH_SKILLS",
+          "category": "TUTORIAL",
+          "displayColumn": 33,
+          "displayRow": 3,
+          "parents": [
+            "TUT_NOTES_SOLVE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "RESEARCHER1",
+            "RESEARCHER2",
+            "REVIVAL_RESEARCH_ASSISTANCE",
+            "REVIVAL_ASPECT_RELATIONS",
+            "RESEARCHDUPE"
+          ],
+          "pageCount": 9,
+          "icon_resource": "thaumacontinuum:textures/misc/r_researcher2.png"
+        },
+        {
+          "key": "TUT_ARCANE",
+          "category": "TUTORIAL",
+          "displayColumn": 36,
+          "displayRow": 0,
+          "parents": [
+            "TUT_NOTES_SOLVE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ARCTABLE",
+            "BASICARTIFACE",
+            "ARCANESTONE"
+          ],
+          "pageCount": 13,
+          "icon_item": {
+            "item": "thaumacontinuum:arcane_workbench",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_GOGGLES",
+          "category": "TUTORIAL",
+          "displayColumn": 36,
+          "displayRow": -3,
+          "parents": [
+            "TUT_ARCANE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "GOGGLES",
+            "ARCANEEAR",
+            "SINSTONE"
+          ],
+          "pageCount": 10,
+          "icon_item": {
+            "item": "thaumacontinuum:goggles",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_PRIMAL_CHARM",
+          "category": "TUTORIAL",
+          "displayColumn": 36,
+          "displayRow": 3,
+          "parents": [
+            "TUT_ARCANE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "BASICARTIFACE",
+            "ARCANESTONE"
+          ],
+          "pageCount": 9,
+          "icon_item": {
+            "item": "thaumacontinuum:primal_charm",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_GADGETS",
+          "category": "TUTORIAL",
+          "displayColumn": 36,
+          "displayRow": 6,
+          "parents": [
+            "TUT_PRIMAL_CHARM"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "HUNGRYCHEST",
+            "GRATE",
+            "ARCANELAMP",
+            "LEVITATOR",
+            "WARDEDARCANA",
+            "ARCANEEAR",
+            "THAUMIUMCHEST",
+            "VOIDCHEST"
+          ],
+          "pageCount": 6,
+          "icon_item": {
+            "item": "thaumacontinuum:hungry_chest",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_GOLD_WAND",
+          "category": "TUTORIAL",
+          "displayColumn": 39,
+          "displayRow": 0,
+          "parents": [
+            "TUT_ARCANE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "CAP_gold",
+            "ROD_greatwood",
+            "CAP_copper",
+            "BASICTHAUMATURGY"
+          ],
+          "pageCount": 19,
+          "icon_item": {
+            "item": "thaumacontinuum:wand_cap_gold",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_FOCUS",
+          "category": "TUTORIAL",
+          "displayColumn": 39,
+          "displayRow": -3,
+          "parents": [
+            "TUT_GOLD_WAND"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "FOCUSFIRE"
+          ],
+          "pageCount": 12,
+          "icon_item": {
+            "item": "thaumacontinuum:focus_fire",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_FOCUS_MORE",
+          "category": "TUTORIAL",
+          "displayColumn": 39,
+          "displayRow": -6,
+          "parents": [
+            "TUT_FOCUS"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "FOCUSSHOCK",
+            "FOCUSFROST",
+            "FOCUSEXCAVATION",
+            "FOCUSTRADE",
+            "FOCUSPOUCH",
+            "FOCUSPORTABLEHOLE"
+          ],
+          "pageCount": 10,
+          "icon_item": {
+            "item": "thaumacontinuum:focus_shock",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_ROBES",
+          "category": "TUTORIAL",
+          "displayColumn": 39,
+          "displayRow": 3,
+          "parents": [
+            "TUT_GOLD_WAND"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ENCHFABRIC",
+            "GOGGLES"
+          ],
+          "pageCount": 14,
+          "icon_item": {
+            "item": "thaumacontinuum:robe_chest",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_CRUCIBLE",
+          "category": "TUTORIAL",
+          "displayColumn": 42,
+          "displayRow": 0,
+          "parents": [
+            "TUT_GOLD_WAND"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "CRUCIBLE"
+          ],
+          "pageCount": 11,
+          "icon_item": {
+            "item": "thaumacontinuum:crucible",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_CRUCIBLE_RECIPE",
+          "category": "TUTORIAL",
+          "displayColumn": 45,
+          "displayRow": 0,
+          "parents": [
+            "TUT_CRUCIBLE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "NITOR",
+            "ALUMENTUM",
+            "TALLOW"
+          ],
+          "pageCount": 15,
+          "icon_item": {
+            "item": "thaumacontinuum:nitor",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_CRUCIBLE_MORE",
+          "category": "TUTORIAL",
+          "displayColumn": 45,
+          "displayRow": -3,
+          "parents": [
+            "TUT_CRUCIBLE_RECIPE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "TALLOW",
+            "ALCHEMICALDUPLICATION",
+            "ALCHEMICALMANUFACTURE",
+            "ENTROPICPROCESSING",
+            "PHIAL"
+          ],
+          "pageCount": 12,
+          "icon_item": {
+            "item": "thaumacontinuum:salis_mundus",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_FLUX",
+          "category": "TUTORIAL",
+          "displayColumn": 42,
+          "displayRow": 3,
+          "parents": [
+            "TUT_CRUCIBLE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "WARP",
+            "FLUXSCRUB"
+          ],
+          "pageCount": 8,
+          "icon_item": {
+            "item": "thaumacontinuum:flux_scrubber",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_TAINT",
+          "category": "TUTORIAL",
+          "displayColumn": 42,
+          "displayRow": 6,
+          "parents": [
+            "TUT_FLUX"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ETHEREALBLOOM",
+            "BOTTLETAINT"
+          ],
+          "pageCount": 11,
+          "icon_item": {
+            "item": "thaumacontinuum:ethereal_bloom",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_GOLEM_FIRST",
+          "category": "TUTORIAL",
+          "displayColumn": 45,
+          "displayRow": 3,
+          "parents": [
+            "TUT_CRUCIBLE_RECIPE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "HUNGRYCHEST",
+            "GOLEMSTRAW",
+            "GOLEMBELL",
+            "COREGATHER"
+          ],
+          "pageCount": 11,
+          "icon_item": {
+            "item": "thaumacontinuum:golem_straw",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_GOLEM_CORES",
+          "category": "TUTORIAL",
+          "displayColumn": 45,
+          "displayRow": 6,
+          "parents": [
+            "TUT_GOLEM_FIRST"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "COREHARVEST",
+            "COREFILL",
+            "COREEMPTY",
+            "COREGUARD",
+            "CORELIQUID",
+            "COREUSE",
+            "CORESORTING"
+          ],
+          "pageCount": 9,
+          "icon_item": {
+            "item": "thaumacontinuum:golem_core_gather",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_GOLEM_UPGRADE",
+          "category": "TUTORIAL",
+          "displayColumn": 45,
+          "displayRow": 9,
+          "parents": [
+            "TUT_GOLEM_CORES"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "GOLEMWOOD",
+            "GOLEMCLAY",
+            "GOLEMSTONE",
+            "GOLEMIRON",
+            "UPGRADEAIR",
+            "ADVANCEDGOLEM"
+          ],
+          "pageCount": 9,
+          "icon_item": {
+            "item": "thaumacontinuum:golem_thaumium",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_THAUMIUM",
+          "category": "TUTORIAL",
+          "displayColumn": 48,
+          "displayRow": 0,
+          "parents": [
+            "TUT_CRUCIBLE_RECIPE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "THAUMIUM"
+          ],
+          "pageCount": 14,
+          "icon_item": {
+            "item": "thaumacontinuum:thaumium_ingot",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_TRANSMUTE",
+          "category": "TUTORIAL",
+          "displayColumn": 48,
+          "displayRow": -3,
+          "parents": [
+            "TUT_THAUMIUM"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "PUREIRON",
+            "PUREGOLD",
+            "TRANSIRON",
+            "TRANSGOLD",
+            "TRANSCOPPER"
+          ],
+          "pageCount": 9,
+          "icon_item": {
+            "item": "thaumacontinuum:iron_cluster",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_THAUMIUM_GEAR",
+          "category": "TUTORIAL",
+          "displayColumn": 48,
+          "displayRow": 3,
+          "parents": [
+            "TUT_THAUMIUM"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "THAUMIUM",
+            "ELEMENTALPICK",
+            "ARMORFORTRESS"
+          ],
+          "pageCount": 10,
+          "icon_item": {
+            "item": "thaumacontinuum:thaumium_chestplate",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_ELEMENTAL_TOOLS",
+          "category": "TUTORIAL",
+          "displayColumn": 51,
+          "displayRow": 3,
+          "parents": [
+            "TUT_THAUMIUM_GEAR"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ELEMENTALPICK",
+            "ELEMENTALAXE",
+            "ELEMENTALSHOVEL",
+            "ELEMENTALSWORD",
+            "ELEMENTALHOE"
+          ],
+          "pageCount": 8,
+          "icon_item": {
+            "item": "thaumacontinuum:elemental_pickaxe",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_FORTRESS",
+          "category": "TUTORIAL",
+          "displayColumn": 48,
+          "displayRow": 6,
+          "parents": [
+            "TUT_THAUMIUM_GEAR"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ARMORFORTRESS",
+            "HELMGOGGLES",
+            "MASKGRINNINGDEVIL"
+          ],
+          "pageCount": 8,
+          "icon_item": {
+            "item": "thaumacontinuum:fortress_helmet",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_DISTILL",
+          "category": "TUTORIAL",
+          "displayColumn": 51,
+          "displayRow": 0,
+          "parents": [
+            "TUT_THAUMIUM"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "DISTILESSENTIA"
+          ],
+          "pageCount": 15,
+          "icon_item": {
+            "item": "thaumacontinuum:alchemy_furnace",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_JARS",
+          "category": "TUTORIAL",
+          "displayColumn": 54,
+          "displayRow": 0,
+          "parents": [
+            "TUT_DISTILL"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "JARLABEL",
+            "TUBES",
+            "PHIAL"
+          ],
+          "pageCount": 16,
+          "icon_item": {
+            "item": "thaumacontinuum:essentia_jar",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_ESSENTIA_LOGISTICS",
+          "category": "TUTORIAL",
+          "displayColumn": 54,
+          "displayRow": -3,
+          "parents": [
+            "TUT_JARS"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "TUBEFILTER",
+            "CENTRIFUGE",
+            "ESSENTIACRYSTAL",
+            "JARVOID"
+          ],
+          "pageCount": 9,
+          "icon_item": {
+            "item": "thaumacontinuum:alchemy_centrifuge",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_THAUMATORIUM",
+          "category": "TUTORIAL",
+          "displayColumn": 54,
+          "displayRow": -6,
+          "parents": [
+            "TUT_ESSENTIA_LOGISTICS"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "THAUMATORIUM",
+            "CHAOSMATRIX"
+          ],
+          "pageCount": 8,
+          "icon_item": {
+            "item": "Thaumcraft:blockMetalDevice",
+            "metadata": 10,
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_NODE_JAR",
+          "category": "TUTORIAL",
+          "displayColumn": 54,
+          "displayRow": 3,
+          "parents": [
+            "TUT_JARS"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "NODEPRESERVE",
+            "NODEJAR"
+          ],
+          "pageCount": 11,
+          "icon_item": {
+            "item": "Thaumcraft:BlockJarNodeItem",
+            "metadata": 0,
+            "count": 1,
+            "nbt": "{nodetype:0,Aspects:[0:{amount:40,key:\"aer\",},1:{amount:40,key:\"ignis\",},2:{amount:40,key:\"aqua\",},3:{amount:40,key:\"terra\",},],nodeid:\"\",}"
+          }
+        },
+        {
+          "key": "TUT_INFUSION_ALTAR",
+          "category": "TUTORIAL",
+          "displayColumn": 57,
+          "displayRow": 0,
+          "parents": [
+            "TUT_JARS"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "INFUSION"
+          ],
+          "pageCount": 15,
+          "icon_item": {
+            "item": "thaumacontinuum:infusion_matrix",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_INFUSION_RUN",
+          "category": "TUTORIAL",
+          "displayColumn": 60,
+          "displayRow": 0,
+          "parents": [
+            "TUT_INFUSION_ALTAR"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "INFUSION",
+            "BOOTSTRAVELLER",
+            "ROD_silverwood",
+            "CAP_thaumium"
+          ],
+          "pageCount": 16,
+          "icon_item": {
+            "item": "thaumacontinuum:arcane_pedestal",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_INSTABILITY",
+          "category": "TUTORIAL",
+          "displayColumn": 60,
+          "displayRow": -3,
+          "parents": [
+            "TUT_INFUSION_RUN"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "INFUSION",
+            "TALLOW"
+          ],
+          "pageCount": 10,
+          "icon_aspect": "ordo"
+        },
+        {
+          "key": "TUT_INFUSION_ENCHANT",
+          "category": "TUTORIAL",
+          "displayColumn": 60,
+          "displayRow": -6,
+          "parents": [
+            "TUT_INSTABILITY"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "JARBRAIN",
+            "INFUSIONENCHANTMENT"
+          ],
+          "pageCount": 9,
+          "icon_resource": "thaumacontinuum:textures/misc/r_enchant.png"
+        },
+        {
+          "key": "TUT_TRAVEL_GEAR",
+          "category": "TUTORIAL",
+          "displayColumn": 57,
+          "displayRow": -3,
+          "parents": [
+            "TUT_INFUSION_ALTAR"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "BOOTSTRAVELLER",
+            "HOVERHARNESS",
+            "HOVERGIRDLE",
+            "MIRROR"
+          ],
+          "pageCount": 9,
+          "icon_item": {
+            "item": "thaumacontinuum:hover_harness",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_RUNIC",
+          "category": "TUTORIAL",
+          "displayColumn": 57,
+          "displayRow": -6,
+          "parents": [
+            "TUT_TRAVEL_GEAR"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "RUNICARMOR",
+            "RUNICCHARGED",
+            "RUNICHEALING",
+            "RUNICKINETIC",
+            "RUNICEMERGENCY",
+            "RUNICAUGMENTATION"
+          ],
+          "pageCount": 8,
+          "icon_item": {
+            "item": "thaumacontinuum:runic_ring",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_SILVER_WAND",
+          "category": "TUTORIAL",
+          "displayColumn": 63,
+          "displayRow": 0,
+          "parents": [
+            "TUT_INFUSION_RUN"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ROD_silverwood",
+            "CAP_thaumium",
+            "SCEPTRE",
+            "ENCHFABRIC",
+            "GOGGLES"
+          ],
+          "pageCount": 24,
+          "icon_item": {
+            "item": "thaumacontinuum:wand_rod_silverwood",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_SCEPTRE",
+          "category": "TUTORIAL",
+          "displayColumn": 63,
+          "displayRow": -3,
+          "parents": [
+            "TUT_SILVER_WAND"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "SCEPTRE",
+            "BASICARTIFACE"
+          ],
+          "pageCount": 10,
+          "icon_item": {
+            "item": "Thaumcraft:WandCasting",
+            "metadata": 81,
+            "count": 1,
+            "nbt": "{cap:\"thaumium\",rod:\"silverwood\",sceptre:1b,}"
+          }
+        },
+        {
+          "key": "TUT_SPECIAL_RODS",
+          "category": "TUTORIAL",
+          "displayColumn": 63,
+          "displayRow": 3,
+          "parents": [
+            "TUT_SILVER_WAND"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ROD_greatwood_staff",
+            "ROD_silverwood_staff",
+            "ROD_blaze",
+            "ROD_obsidian",
+            "ROD_ice",
+            "ROD_quartz",
+            "ROD_reed",
+            "ROD_bone"
+          ],
+          "pageCount": 7,
+          "icon_item": {
+            "item": "Thaumcraft:WandRod",
+            "metadata": 50,
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_NODE_STABILIZER",
+          "category": "TUTORIAL",
+          "displayColumn": 57,
+          "displayRow": 3,
+          "parents": [
+            "TUT_NODE_JAR"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "NODESTABILIZER",
+            "NODESTABILIZERADV"
+          ],
+          "pageCount": 9,
+          "icon_item": {
+            "item": "thaumacontinuum:node_stabilizer",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_ENERGIZED_NODE",
+          "category": "TUTORIAL",
+          "displayColumn": 57,
+          "displayRow": 6,
+          "parents": [
+            "TUT_NODE_STABILIZER"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "VISPOWER",
+            "VISCHARGERELAY",
+            "INFERNALFURNACE"
+          ],
+          "pageCount": 17,
+          "icon_item": {
+            "item": "thaumacontinuum:node_converter",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_WAND_PEDESTAL",
+          "category": "TUTORIAL",
+          "displayColumn": 60,
+          "displayRow": 3,
+          "parents": [
+            "TUT_INFUSION_RUN",
+            "TUT_NODE_STABILIZER"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "WANDPED",
+            "WANDPEDFOC",
+            "VISAMULET",
+            "VISCHARGERELAY"
+          ],
+          "pageCount": 13,
+          "icon_item": {
+            "item": "thaumacontinuum:wand_pedestal",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_FOCAL_MANIP",
+          "category": "TUTORIAL",
+          "displayColumn": 60,
+          "displayRow": 6,
+          "parents": [
+            "TUT_ENERGIZED_NODE"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "FOCALMANIPULATION"
+          ],
+          "pageCount": 8,
+          "icon_item": {
+            "item": "thaumacontinuum:focal_manipulator",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_WARP",
+          "category": "TUTORIAL",
+          "displayColumn": 66,
+          "displayRow": 0,
+          "parents": [
+            "TUT_SILVER_WAND"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "WARP",
+            "BATHSALTS",
+            "ELDRITCHMINOR"
+          ],
+          "pageCount": 13,
+          "icon_resource": "thaumacontinuum:textures/misc/r_warp.png"
+        },
+        {
+          "key": "TUT_WARP_CONTROL",
+          "category": "TUTORIAL",
+          "displayColumn": 66,
+          "displayRow": -3,
+          "parents": [
+            "TUT_WARP"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "BATHSALTS",
+            "SANESOAP",
+            "ARCANESPA",
+            "SANITYCHECK"
+          ],
+          "pageCount": 11,
+          "icon_item": {
+            "item": "thaumacontinuum:sanity_checker",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_ELDRITCH_MINOR",
+          "category": "TUTORIAL",
+          "displayColumn": 69,
+          "displayRow": 0,
+          "parents": [
+            "TUT_WARP"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ELDRITCHMINOR",
+            "VOIDMETAL",
+            "SANITYCHECK",
+            "FOCUSPRIMAL"
+          ],
+          "pageCount": 10,
+          "icon_resource": "thaumacontinuum:textures/misc/r_eldritchminor.png"
+        },
+        {
+          "key": "TUT_VOID_GEAR",
+          "category": "TUTORIAL",
+          "displayColumn": 69,
+          "displayRow": -3,
+          "parents": [
+            "TUT_ELDRITCH_MINOR"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "VOIDMETAL",
+            "CAP_void",
+            "ESSENTIARESERVOIR"
+          ],
+          "pageCount": 11,
+          "icon_item": {
+            "item": "thaumacontinuum:void_ingot",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_VOID_ROBES",
+          "category": "TUTORIAL",
+          "displayColumn": 69,
+          "displayRow": -6,
+          "parents": [
+            "TUT_VOID_GEAR"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ARMORVOIDFORTRESS"
+          ],
+          "pageCount": 7,
+          "icon_item": {
+            "item": "thaumacontinuum:void_robe_helmet",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_CRIMSON",
+          "category": "TUTORIAL",
+          "displayColumn": 72,
+          "displayRow": 0,
+          "parents": [
+            "TUT_ELDRITCH_MINOR"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "CRIMSON"
+          ],
+          "pageCount": 10,
+          "icon_item": {
+            "item": "thaumacontinuum:crimson_rites",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_OCULUS",
+          "category": "TUTORIAL",
+          "displayColumn": 75,
+          "displayRow": 0,
+          "parents": [
+            "TUT_CRIMSON"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "OCULUS",
+            "ELDRITCHMAJOR"
+          ],
+          "pageCount": 13,
+          "icon_item": {
+            "item": "thaumacontinuum:eldritch_eye",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_OUTER",
+          "category": "TUTORIAL",
+          "displayColumn": 78,
+          "displayRow": 0,
+          "parents": [
+            "TUT_OCULUS"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "ENTEROUTER",
+            "OUTERREV"
+          ],
+          "pageCount": 11,
+          "icon_resource": "thaumacontinuum:textures/misc/r_outer.png"
+        },
+        {
+          "key": "TUT_BOSS",
+          "category": "TUTORIAL",
+          "displayColumn": 81,
+          "displayRow": 0,
+          "parents": [
+            "TUT_OUTER"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "PRIMPEARL",
+            "PRIMNODE"
+          ],
+          "pageCount": 7,
+          "icon_item": {
+            "item": "thaumacontinuum:primordial_pearl",
+            "count": 1
+          }
+        },
+        {
+          "key": "TUT_GRADUATE",
+          "category": "TUTORIAL",
+          "displayColumn": 84,
+          "displayRow": 0,
+          "parents": [
+            "TUT_BOSS"
+          ],
+          "complexity": 1,
+          "aspects": [],
+          "isRound": true,
+          "isTutorial": true,
+          "suggestedResearch": [
+            "PRIMALCRUSHER",
+            "ROD_primal_staff",
+            "PRIMNODE",
+            "ADVALCHEMYFURNACE",
+            "ESSENTIARESERVOIR",
+            "REVIVAL_RESEARCH_CONNECTIONS"
+          ],
+          "pageCount": 9,
+          "icon_item": {
+            "item": "thaumacontinuum:primal_crusher",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

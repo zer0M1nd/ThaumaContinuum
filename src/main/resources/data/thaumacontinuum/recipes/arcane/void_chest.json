@@ -1,0 +1,29 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "research": "VOIDCHEST",
+  "pattern": [
+    "IWI",
+    "WCW",
+    "IWI"
+  ],
+  "key": {
+    "I": {
+      "item": "thaumacontinuum:void_ingot"
+    },
+    "W": {
+      "item": "thaumacontinuum:silverwood_planks"
+    },
+    "C": {
+      "item": "thaumacontinuum:thaumium_chest"
+    }
+  },
+  "vis": {
+    "ordo": 15,
+    "perditio": 15,
+    "terra": 10
+  },
+  "result": {
+    "item": "thaumacontinuum:void_chest",
+    "count": 1
+  }
+}

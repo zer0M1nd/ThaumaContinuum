@@ -1,0 +1,21 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "I": {
+      "item": "thaumacontinuum:enchanted_fabric"
+    }
+  },
+  "pattern": [
+    "I I",
+    "III",
+    "III"
+  ],
+  "research": "ENCHFABRIC",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:robe_chest"
+  },
+  "vis": {
+    "aer": 5
+  }
+}

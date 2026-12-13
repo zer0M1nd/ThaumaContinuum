@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "thaumacontinuum:item/golem_flesh",
+    "layer1": "thaumacontinuum:item/golem_over_adv",
+    "layer2": "thaumacontinuum:item/golem_over_core"
+  }
+}

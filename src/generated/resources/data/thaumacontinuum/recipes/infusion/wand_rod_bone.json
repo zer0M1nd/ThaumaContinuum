@@ -1,0 +1,31 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "exanimis": 6,
+    "perditio": 12,
+    "praecantatio": 6
+  },
+  "center": {
+    "ingredient": {
+      "item": "minecraft:bone"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:balanced_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:entropy_shard"
+      }
+    }
+  ],
+  "instability": 3,
+  "legacy_order": 61,
+  "research": "ROD_bone",
+  "result": {
+    "item": "thaumacontinuum:wand_rod_bone"
+  }
+}

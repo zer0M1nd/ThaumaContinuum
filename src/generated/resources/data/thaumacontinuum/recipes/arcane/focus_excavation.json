@@ -1,0 +1,29 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "#": {
+      "tag": "forge:gems/emerald"
+    },
+    "C": {
+      "item": "thaumacontinuum:earth_shard"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    }
+  },
+  "pattern": [
+    "CQC",
+    "Q#Q",
+    "CQC"
+  ],
+  "research": "FOCUSEXCAVATION",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:focus_excavation"
+  },
+  "vis": {
+    "ordo": 5,
+    "perditio": 5,
+    "terra": 20
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "C": {
+      "item": "thaumacontinuum:fire_shard"
+    },
+    "N": {
+      "item": "minecraft:gold_nugget"
+    }
+  },
+  "pattern": [
+    "NNN",
+    "NCN",
+    "NNN"
+  ],
+  "research": "UPGRADEFIRE",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_upgrade_fire"
+  },
+  "vis": {
+    "ignis": 10
+  }
+}

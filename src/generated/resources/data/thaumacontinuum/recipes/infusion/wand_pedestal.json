@@ -1,0 +1,41 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "auram": 10,
+    "permutatio": 15,
+    "praecantatio": 15
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:arcane_pedestal"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "tag": "forge:ingots/gold"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:diamond"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:primal_charm"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:diamond"
+      }
+    }
+  ],
+  "instability": 3,
+  "legacy_order": 66,
+  "research": "WANDPED",
+  "result": {
+    "item": "thaumacontinuum:wand_pedestal"
+  }
+}

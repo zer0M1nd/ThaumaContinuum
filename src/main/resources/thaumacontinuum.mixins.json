@@ -1,0 +1,50 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.zer0m1nd.thaumacont.base.mixin",
+  "plugin": "me.zer0m1nd.thaumacont.base.mixin.OptionalCompatMixins",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "NamespaceLocationMixin",
+    "LegacySignPostRegistryMixin",
+    "LegacySignPostHolderMixin",
+    "LegacySignPostRecipeMixin",
+    "NamespacePackMixin",
+    "KubeRecipeFunctionsMixin",
+    "KubeModFilterMixin",
+    "WorldNamespaceMixin",
+    "FunctionalDrawerWoodMixin",
+    "ChunkReadSnapshotMixin",
+    "AutoResearchNoteMixin",
+    "AutoResearchLegacyMixin",
+    "AutoResearchBatchMixin",
+    "LegacyResearchTypesMixin",
+    "WandBlockInteractionMixin",
+    "FeatureRecipeReloadMixin",
+    "FeatureRecipeConditionsMixin",
+    "MetalIngredientMixin",
+    "ElementalArrowDamageMixin"
+  ],
+  "client": [
+    "BlockRenderDispatcherMixin",
+    "LegacyResearchClientTypesMixin",
+    "NamespacePackOptionsMixin",
+    "ArsSpellBookPedestalMixin",
+    "AeAspectSearchMixin",
+    "AeAspectScreenMixin",
+    "AeAspectRepoMixin",
+    "JeiAspectSearchMixin",
+    "EasyVillagersItemRendererMixin",
+    "EasyVillagersBlockRendererMixin",
+    "BookFontTypographyMixin",
+    "BookGraphicsTypographyMixin",
+    "ExternalResourceOrderMixin",
+    "OriginalDownloadBootstrapMixin",
+    "StartupDownloadsMixin",
+    "ResearchSubtitleLocalizationMixin",
+    "GregTechBucketTooltipMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

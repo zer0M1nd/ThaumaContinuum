@@ -1,0 +1,28 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "C": {
+      "item": "thaumacontinuum:crucible"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "S": {
+      "item": "thaumacontinuum:arcane_stone"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "SFS",
+    "SSS"
+  ],
+  "research": "DISTILESSENTIA",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:alchemy_furnace"
+  },
+  "vis": {
+    "aqua": 5,
+    "ignis": 5
+  }
+}

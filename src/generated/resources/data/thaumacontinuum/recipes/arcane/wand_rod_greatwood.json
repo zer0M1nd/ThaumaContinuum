@@ -1,0 +1,20 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "G": {
+      "item": "thaumacontinuum:greatwood_log"
+    }
+  },
+  "pattern": [
+    " G",
+    "G "
+  ],
+  "research": "ROD_greatwood",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:wand_rod_greatwood"
+  },
+  "vis": {
+    "perditio": 3
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "thaumacontinuum:essence_crystal",
+    "thaumacontinuum:node_jar",
+    { "id": "thaumacont_gadomancy:remote_jar", "required": false },
+    { "id": "thaumacont_gadomancy:extended_node_jar", "required": false },
+    { "id": "thaumacont_omniverse:essentia_minecart", "required": false },
+    { "id": "thaumacont_energistics:essentia_ampoule", "required": false }
+  ]
+}

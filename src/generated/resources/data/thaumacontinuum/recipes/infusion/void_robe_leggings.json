@@ -1,0 +1,54 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "alienis": 16,
+    "metallum": 20,
+    "pannus": 20,
+    "praecantatio": 16,
+    "tutamen": 20,
+    "vacuos": 20
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:void_leggings"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:robe_legs"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:void_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:thaumium_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:enchanted_fabric"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:leather"
+      }
+    }
+  ],
+  "instability": 6,
+  "legacy_order": 33,
+  "research": "ARMORVOIDFORTRESS",
+  "result": {
+    "item": "thaumacontinuum:void_robe_leggings"
+  }
+}

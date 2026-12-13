@@ -1,0 +1,29 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "research": "CHAOSMATRIX",
+  "pattern": [
+    "IAI",
+    "ABA",
+    "IAI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "A": {
+      "item": "thaumacontinuum:entropy_shard"
+    },
+    "B": {
+      "item": "thaumacontinuum:zombie_brain"
+    }
+  },
+  "vis": {
+    "ignis": 5,
+    "aqua": 5,
+    "perditio": 5
+  },
+  "result": {
+    "item": "thaumacontinuum:chaos_matrix",
+    "count": 1
+  }
+}

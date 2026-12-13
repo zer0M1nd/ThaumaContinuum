@@ -1,0 +1,344 @@
+{
+  "format": 1,
+  "required_mods": [
+    "thaumacont_horizons"
+  ],
+  "entries": [
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/cactus",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/cake",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/clay",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/cloth",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/dirt",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/grass",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/ice",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/metal",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/plant",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/redstone",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/rock",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/sand",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/tnt",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/void",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/web",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "entity": "thaumacontinuum:golem",
+      "legacy_name": "ThaumicHorizons.GolemTH",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "golem_material": "thaumacont_horizons:material/wood",
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    }
+  ]
+}

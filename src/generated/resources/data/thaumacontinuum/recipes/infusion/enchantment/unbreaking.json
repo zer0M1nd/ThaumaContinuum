@@ -1,0 +1,30 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "instrumentum": 4,
+    "ordo": 8,
+    "praecantatio": 4
+  },
+  "base_xp": 1,
+  "components": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_pickaxe"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:obsidian"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    }
+  ],
+  "enchantment": "minecraft:unbreaking",
+  "instability": 2,
+  "legacy_order": 87,
+  "research": "INFUSIONENCHANTMENT"
+}

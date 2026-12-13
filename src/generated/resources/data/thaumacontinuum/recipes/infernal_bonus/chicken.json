@@ -1,0 +1,11 @@
+{
+  "type": "thaumacontinuum:infernal_bonus",
+  "base_count": 0,
+  "ingredient": {
+    "item": "minecraft:chicken"
+  },
+  "legacy_order": 4,
+  "result": {
+    "item": "thaumacontinuum:chicken_nugget"
+  }
+}

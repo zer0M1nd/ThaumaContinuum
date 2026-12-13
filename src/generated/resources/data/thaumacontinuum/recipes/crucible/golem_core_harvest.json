@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "messis": 5,
+    "meto": 5
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:golem_core_blank"
+  },
+  "legacy_order": 45,
+  "research": "COREHARVEST",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_core_harvest"
+  }
+}

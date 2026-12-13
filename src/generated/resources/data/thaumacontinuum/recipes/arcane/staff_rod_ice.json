@@ -1,0 +1,24 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "G": {
+      "item": "thaumacontinuum:wand_rod_ice"
+    },
+    "S": {
+      "item": "thaumacontinuum:primal_charm"
+    }
+  },
+  "pattern": [
+    "  S",
+    " G ",
+    "G  "
+  ],
+  "research": "ROD_ice_staff",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:staff_rod_ice"
+  },
+  "vis": {
+    "ordo": 14
+  }
+}

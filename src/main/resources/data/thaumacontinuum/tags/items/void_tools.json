@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "thaumacontinuum:void_pickaxe",
+    "thaumacontinuum:void_axe",
+    "thaumacontinuum:void_shovel",
+    "thaumacontinuum:void_hoe",
+    "thaumacontinuum:void_sword"
+  ]
+}

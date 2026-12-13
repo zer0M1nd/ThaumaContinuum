@@ -1,0 +1,31 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "P": {
+      "item": "thaumacontinuum:empty_phial"
+    },
+    "R": {
+      "item": "thaumacontinuum:essentia_restrictor"
+    },
+    "T": {
+      "item": "thaumacontinuum:essentia_tube"
+    },
+    "V": {
+      "item": "thaumacontinuum:essentia_valve"
+    }
+  },
+  "pattern": [
+    "PVP",
+    "T T",
+    "PRP"
+  ],
+  "research": "CENTRIFUGE",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:essentia_buffer"
+  },
+  "vis": {
+    "aqua": 5,
+    "ordo": 5
+  }
+}

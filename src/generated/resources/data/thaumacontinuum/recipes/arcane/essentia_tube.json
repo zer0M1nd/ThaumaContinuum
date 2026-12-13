@@ -1,0 +1,31 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "B": {
+      "item": "minecraft:gold_nugget"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Q": {
+      "item": "thaumacontinuum:quicksilver_drop"
+    }
+  },
+  "pattern": [
+    " Q ",
+    "IGI",
+    " B "
+  ],
+  "research": "TUBES",
+  "result": {
+    "count": 8,
+    "item": "thaumacontinuum:essentia_tube"
+  },
+  "vis": {
+    "aqua": 5,
+    "ordo": 5
+  }
+}

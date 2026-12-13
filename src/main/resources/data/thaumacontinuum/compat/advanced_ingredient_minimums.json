@@ -1,0 +1,12 @@
+{
+  "minecraft:egg": {
+    "feature": "exchange_in_eggs",
+    "aspect": "permutatio",
+    "minimum": 1
+  },
+  "minecraft:bone": {
+    "feature": "undead_in_bones",
+    "aspect": "exanimis",
+    "minimum": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "loop_production": true,
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "aqua": 2,
+    "victus": 2
+  },
+  "catalyst": {
+    "item": "minecraft:slime_ball"
+  },
+  "legacy_order": 13,
+  "research": "ALCHEMICALDUPLICATION",
+  "result": {
+    "count": 2,
+    "item": "minecraft:slime_ball"
+  }
+}

@@ -1,0 +1,689 @@
+{
+  "alembicknock": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:alembicknock",
+        "stream": false
+      }
+    ]
+  },
+  "brain": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:brain1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:brain2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:brain3",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:brain4",
+        "stream": false
+      }
+    ]
+  },
+  "bubble": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:bubble1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:bubble2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:bubble3",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:bubble4",
+        "stream": false
+      }
+    ]
+  },
+  "cameraclack": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:cameraclack1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:cameraclack2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:cameraclack3",
+        "stream": false
+      }
+    ]
+  },
+  "cameraticks": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:cameraticks",
+        "stream": false
+      }
+    ]
+  },
+  "chant": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:chant1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:chant2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:chant3",
+        "stream": false
+      }
+    ]
+  },
+  "coins": {
+    "sounds": [
+      "thaumacontinuum:coins"
+    ]
+  },
+  "crabclaw": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:crabclaw",
+        "stream": false
+      }
+    ]
+  },
+  "crabdeath": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:crabdeath",
+        "stream": false
+      }
+    ]
+  },
+  "crabtalk": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:crabtalk1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:crabtalk2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:crabtalk3",
+        "stream": false
+      }
+    ]
+  },
+  "craftfail": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:craftfail",
+        "stream": false
+      }
+    ]
+  },
+  "craftstart": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:craftstart",
+        "stream": false
+      }
+    ]
+  },
+  "creak": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:creak1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:creak2",
+        "stream": false
+      }
+    ]
+  },
+  "crystal": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:crystal",
+        "stream": false
+      }
+    ]
+  },
+  "doorfail": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:doorfail",
+        "stream": false
+      }
+    ]
+  },
+  "egattack": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:egattack",
+        "stream": false
+      }
+    ]
+  },
+  "egdeath": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:egdeath",
+        "stream": false
+      }
+    ]
+  },
+  "egidle": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:egidle1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:egidle2",
+        "stream": false
+      }
+    ]
+  },
+  "egscreech": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:egscreech",
+        "stream": false
+      }
+    ]
+  },
+  "erase": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:erase",
+        "stream": false
+      }
+    ]
+  },
+  "evilportal": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:evilportal",
+        "stream": false
+      }
+    ]
+  },
+  "fireloop": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:fireloop",
+        "stream": false
+      }
+    ]
+  },
+  "fly": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:fly1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:fly2",
+        "stream": false
+      }
+    ]
+  },
+  "golemironshoot": {
+    "sounds": [
+      "thaumacontinuum:golemironshoot"
+    ]
+  },
+  "gore": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:gore1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:gore2",
+        "stream": false
+      }
+    ]
+  },
+  "heartbeat": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:heartbeat",
+        "stream": false
+      }
+    ]
+  },
+  "hhoff": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:hhoff",
+        "stream": false
+      }
+    ]
+  },
+  "hhon": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:hhon",
+        "stream": false
+      }
+    ]
+  },
+  "ice": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:ice1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:ice2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:ice3",
+        "stream": false
+      }
+    ]
+  },
+  "infuser": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:infuser",
+        "stream": false
+      }
+    ]
+  },
+  "infuserstart": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:infuserstart",
+        "stream": false
+      }
+    ]
+  },
+  "jacobs": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:jacobs",
+        "stream": false
+      }
+    ]
+  },
+  "jar": {
+    "sounds": [
+      "thaumacontinuum:jar1",
+      "thaumacontinuum:jar2",
+      "thaumacontinuum:jar3",
+      "thaumacontinuum:jar4"
+    ]
+  },
+  "key": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:key",
+        "stream": false
+      }
+    ]
+  },
+  "learn": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:learn",
+        "stream": false
+      }
+    ]
+  },
+  "monolith": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:monolith",
+        "stream": false
+      }
+    ]
+  },
+  "page": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:page1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:page2",
+        "stream": false
+      }
+    ]
+  },
+  "pech_charge": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:pech_charge1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:pech_charge2",
+        "stream": false
+      }
+    ]
+  },
+  "pech_death": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:pech_death",
+        "stream": false
+      }
+    ]
+  },
+  "pech_dice": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:pech_dice",
+        "stream": false
+      }
+    ]
+  },
+  "pech_hit": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:pech_hit1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:pech_hit2",
+        "stream": false
+      }
+    ]
+  },
+  "pech_idle": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:pech_idle1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:pech_idle2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:pech_idle3",
+        "stream": false
+      }
+    ]
+  },
+  "pech_trade": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:pech_trade",
+        "stream": false
+      }
+    ]
+  },
+  "pump": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:pump1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:pump2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:pump3",
+        "stream": false
+      }
+    ]
+  },
+  "roots": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:roots1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:roots2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:roots3",
+        "stream": false
+      }
+    ]
+  },
+  "rumble": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:rumble",
+        "stream": false
+      }
+    ]
+  },
+  "runic_shield_charge": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:runic_shield_charge",
+        "stream": false
+      }
+    ]
+  },
+  "runic_shield_effect": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:runic_shield_effect",
+        "stream": false
+      }
+    ]
+  },
+  "shock": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:shock1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:shock2",
+        "stream": false
+      }
+    ]
+  },
+  "spill": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:spill",
+        "stream": false
+      }
+    ]
+  },
+  "squeek": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:squeek1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:squeek2",
+        "stream": false
+      }
+    ]
+  },
+  "swarm": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:swarm1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:swarm2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:swarm3",
+        "stream": false
+      }
+    ]
+  },
+  "swarmattack": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:swarmattack",
+        "stream": false
+      }
+    ]
+  },
+  "swing": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:swing1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:swing2",
+        "stream": false
+      }
+    ]
+  },
+  "tentacle": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:tentacle1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:tentacle2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:tentacle3",
+        "stream": false
+      }
+    ]
+  },
+  "tool": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:tool1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:tool2",
+        "stream": false
+      }
+    ]
+  },
+  "upgrade": {
+    "sounds": [
+      "thaumacontinuum:upgrade"
+    ]
+  },
+  "urnbreak": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:urnbreak",
+        "stream": false
+      }
+    ]
+  },
+  "wand": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:wand1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:wand2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:wand3",
+        "stream": false
+      }
+    ]
+  },
+  "wandfail": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:wandfail",
+        "stream": false
+      }
+    ]
+  },
+  "whispers": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:whispers",
+        "stream": false
+      }
+    ]
+  },
+  "wind": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:wind1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:wind2",
+        "stream": false
+      }
+    ]
+  },
+  "wispdead": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:wispdead",
+        "stream": false
+      }
+    ]
+  },
+  "wisplive": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:wisplive1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:wisplive2",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:wisplive3",
+        "stream": false
+      }
+    ]
+  },
+  "write": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:write1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:write2",
+        "stream": false
+      }
+    ]
+  },
+  "zap": {
+    "sounds": [
+      {
+        "name": "thaumacontinuum:zap1",
+        "stream": false
+      },
+      {
+        "name": "thaumacontinuum:zap2",
+        "stream": false
+      }
+    ]
+  }
+}

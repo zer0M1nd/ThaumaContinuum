@@ -1,0 +1,11 @@
+{
+  "type": "thaumacontinuum:infernal_bonus",
+  "base_count": 0,
+  "ingredient": {
+    "item": "thaumacontinuum:copper_cluster"
+  },
+  "legacy_order": 3,
+  "result": {
+    "item": "thaumacontinuum:copper_nugget"
+  }
+}

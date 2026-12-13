@@ -1,0 +1,52 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "potentia": 64,
+    "praecantatio": 16,
+    "tutamen": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:runic_ring"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:balanced_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:fire_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:fire_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:potion"
+      },
+      "nbt": "{Potion:\"minecraft:strong_swiftness\"}"
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:fire_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:fire_shard"
+      }
+    }
+  ],
+  "instability": 6,
+  "legacy_order": 49,
+  "research": "RUNICCHARGED",
+  "result": {
+    "item": "thaumacontinuum:runic_ring_charged"
+  }
+}

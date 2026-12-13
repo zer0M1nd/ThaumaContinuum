@@ -1,0 +1,61 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "ordo": 10,
+    "permutatio": 10,
+    "praecantatio": 15
+  },
+  "center": {
+    "ingredient": {
+      "item": "minecraft:comparator"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:vis_filter"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:vis_filter"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:vis_filter"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:vis_filter"
+      }
+    }
+  ],
+  "instability": 4,
+  "legacy_order": 67,
+  "research": "WANDPEDFOC",
+  "result": {
+    "item": "thaumacontinuum:wand_pedestal_focus"
+  }
+}

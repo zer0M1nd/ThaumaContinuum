@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "model": "thaumacontinuum:item/essentia_mirror_linked",
+      "predicate": {
+        "thaumacontinuum:linked": 1.0
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "thaumacontinuum:block/mirrorframe2",
+    "layer1": "thaumacontinuum:block/mirrorpane"
+  }
+}

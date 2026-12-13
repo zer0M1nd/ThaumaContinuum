@@ -1,0 +1,50 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "potentia": 8,
+    "auram": 4
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:wand_cap_silver_inert"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    }
+  ],
+  "instability": 4,
+  "research": "CAP_silver",
+  "result": {
+    "item": "thaumacontinuum:wand_cap_silver"
+  },
+  "conditions": [
+    {
+      "type": "forge:or",
+      "values": [
+        {
+          "type": "forge:not",
+          "value": {
+            "type": "forge:tag_empty",
+            "tag": "forge:ingots/silver"
+          }
+        },
+        {
+          "type": "forge:not",
+          "value": {
+            "type": "forge:tag_empty",
+            "tag": "forge:nuggets/silver"
+          }
+        }
+      ]
+    }
+  ]
+}

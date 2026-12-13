@@ -1,0 +1,17 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "humanus": 4,
+    "motus": 4,
+    "spiritus": 4
+  },
+  "catalyst": {
+    "item": "minecraft:hay_block"
+  },
+  "legacy_order": 34,
+  "research": "GOLEMSTRAW",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_straw"
+  }
+}

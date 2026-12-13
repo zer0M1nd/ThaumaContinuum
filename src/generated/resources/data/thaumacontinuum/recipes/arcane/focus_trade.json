@@ -1,0 +1,29 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "#": {
+      "item": "thaumacontinuum:quicksilver"
+    },
+    "C": {
+      "item": "thaumacontinuum:balanced_shard"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    }
+  },
+  "pattern": [
+    "CQC",
+    "Q#Q",
+    "CQC"
+  ],
+  "research": "FOCUSTRADE",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:focus_trade"
+  },
+  "vis": {
+    "ordo": 15,
+    "perditio": 15,
+    "terra": 10
+  }
+}

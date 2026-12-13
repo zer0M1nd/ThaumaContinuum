@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "thaumacontinuum:legacy_container",
+          "rarity": 0
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "thaumacontinuum:blocks/loot_crate_0"
+}

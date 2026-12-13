@@ -1,0 +1,31 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "B": {
+      "item": "thaumacontinuum:arcane_stone_bricks"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    },
+    "S": {
+      "item": "thaumacontinuum:arcane_stone"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "IRI",
+    "BBB"
+  ],
+  "research": "GOLEMFETTER",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_fetter"
+  },
+  "vis": {
+    "ordo": 5,
+    "terra": 5
+  }
+}

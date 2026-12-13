@@ -1,0 +1,24 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "W": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    "GWG",
+    "G G",
+    "GGG"
+  ],
+  "research": "DISTILESSENTIA",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:essentia_jar"
+  },
+  "vis": {
+    "aqua": 1
+  }
+}

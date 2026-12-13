@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:shimmerleaf"
+    }
+  ],
+  "result": {
+    "item": "thaumacontinuum:quicksilver"
+  }
+}

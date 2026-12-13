@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "thaumacontinuum:bags/roll_1"
+        }
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 12,
+        "min": 8
+      }
+    }
+  ]
+}

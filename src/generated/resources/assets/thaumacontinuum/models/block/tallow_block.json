@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "thaumacontinuum:block/tallowblock_top",
+    "side": "thaumacontinuum:block/tallowblock"
+  }
+}

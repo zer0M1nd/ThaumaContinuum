@@ -1,0 +1,35 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "N": {
+      "item": "thaumacontinuum:nitor"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "Q": {
+      "item": "minecraft:quartz_block"
+    },
+    "S": {
+      "item": "thaumacontinuum:arcane_stone_bricks"
+    }
+  },
+  "pattern": [
+    " G ",
+    "QPQ",
+    "SNS"
+  ],
+  "research": "NODESTABILIZER",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:node_stabilizer"
+  },
+  "vis": {
+    "aqua": 32,
+    "ordo": 32,
+    "terra": 32
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:earth_shard"
+    },
+    {
+      "item": "thaumacontinuum:earth_shard"
+    },
+    {
+      "item": "thaumacontinuum:earth_shard"
+    },
+    {
+      "item": "thaumacontinuum:earth_shard"
+    },
+    {
+      "item": "thaumacontinuum:earth_shard"
+    },
+    {
+      "item": "thaumacontinuum:earth_shard"
+    }
+  ],
+  "result": {
+    "item": "thaumacontinuum:earth_crystal_cluster"
+  }
+}

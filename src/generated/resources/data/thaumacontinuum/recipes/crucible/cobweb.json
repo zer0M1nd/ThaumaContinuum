@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "pannus": 2,
+    "vinculum": 2
+  },
+  "catalyst": {
+    "item": "minecraft:string"
+  },
+  "legacy_order": 17,
+  "research": "ALCHEMICALMANUFACTURE",
+  "result": {
+    "count": 1,
+    "item": "minecraft:cobweb"
+  }
+}

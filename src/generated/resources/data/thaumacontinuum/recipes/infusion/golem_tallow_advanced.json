@@ -1,0 +1,46 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "cognitio": 8,
+    "sensus": 8,
+    "victus": 8
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:golem_tallow"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "minecraft:redstone"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:essentia_jar"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:zombie_brain"
+      }
+    }
+  ],
+  "instability": 3,
+  "legacy_order": 9,
+  "research": "ADVANCEDGOLEM",
+  "result": {
+    "patch": "{advanced:1b}"
+  }
+}

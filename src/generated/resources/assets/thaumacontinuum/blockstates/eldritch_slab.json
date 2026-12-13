@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "thaumacontinuum:block/eldritch_slab"
+    },
+    "type=double": {
+      "model": "thaumacontinuum:block/eldritch_stone"
+    },
+    "type=top": {
+      "model": "thaumacontinuum:block/eldritch_slab_top"
+    }
+  }
+}

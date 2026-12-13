@@ -1,0 +1,405 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "items": [
+        "minecraft:black_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:blue_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:brown_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:cake"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:gula",
+          "amount": 7
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:comparator"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:invidia",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:cookie"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:gula",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:creeper_head"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:ira",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:cyan_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:ender_eye"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:invidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:fire_charge"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:ira",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:ghast_tear"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:ira",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:golden_boots"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:superbia",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:golden_chestplate"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:superbia",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:golden_helmet"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:superbia",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:golden_leggings"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:superbia",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:golden_sword"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:superbia",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:gray_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:green_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:light_blue_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:light_gray_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:lime_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:magenta_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:nether_brick"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:infernus",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:nether_bricks"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:infernus",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:nether_quartz_ore"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:infernus",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:nether_star"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:infernus",
+          "amount": 8
+        },
+        {
+          "aspect": "thaumacont_forbidden:superbia",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:nether_wart"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:infernus",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:netherrack"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:infernus",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:orange_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:pink_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:purple_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:red_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:tnt"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:ira",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:white_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:wither_skeleton_skull"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:infernus",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:yellow_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:desidia",
+          "amount": 4
+        }
+      ]
+    }
+  ]
+}

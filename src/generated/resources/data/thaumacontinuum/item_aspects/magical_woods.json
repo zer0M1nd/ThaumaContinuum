@@ -1,0 +1,211 @@
+{
+  "entries": [
+    {
+      "aspects": [
+        {
+          "amount": 3,
+          "aspect": "arbor"
+        },
+        {
+          "amount": 1,
+          "aspect": "praecantatio"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:greatwood_wood",
+        "thaumacontinuum:stripped_greatwood_log",
+        "thaumacontinuum:stripped_greatwood_wood"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 3,
+          "aspect": "arbor"
+        },
+        {
+          "amount": 1,
+          "aspect": "ordo"
+        },
+        {
+          "amount": 1,
+          "aspect": "praecantatio"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:silverwood_wood",
+        "thaumacontinuum:stripped_silverwood_log",
+        "thaumacontinuum:stripped_silverwood_wood"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 2,
+          "aspect": "arbor"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:greatwood_fence",
+        "thaumacontinuum:silverwood_fence"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 4,
+          "aspect": "arbor"
+        },
+        {
+          "amount": 1,
+          "aspect": "iter"
+        },
+        {
+          "amount": 1,
+          "aspect": "machina"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:greatwood_fence_gate",
+        "thaumacontinuum:silverwood_fence_gate"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 4,
+          "aspect": "arbor"
+        },
+        {
+          "amount": 1,
+          "aspect": "machina"
+        },
+        {
+          "amount": 1,
+          "aspect": "motus"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:greatwood_door",
+        "thaumacontinuum:silverwood_door"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 2,
+          "aspect": "arbor"
+        },
+        {
+          "amount": 1,
+          "aspect": "motus"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:greatwood_trapdoor",
+        "thaumacontinuum:silverwood_trapdoor"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 1,
+          "aspect": "machina"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:greatwood_button",
+        "thaumacontinuum:silverwood_button"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 1,
+          "aspect": "arbor"
+        },
+        {
+          "amount": 1,
+          "aspect": "machina"
+        },
+        {
+          "amount": 1,
+          "aspect": "sensus"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:greatwood_pressure_plate",
+        "thaumacontinuum:silverwood_pressure_plate"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 1,
+          "aspect": "arbor"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:greatwood_sign",
+        "thaumacontinuum:silverwood_sign"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 2,
+          "aspect": "arbor"
+        },
+        {
+          "amount": 1,
+          "aspect": "cognitio"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:greatwood_hanging_sign",
+        "thaumacontinuum:silverwood_hanging_sign"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 4,
+          "aspect": "aqua"
+        },
+        {
+          "amount": 3,
+          "aspect": "arbor"
+        },
+        {
+          "amount": 4,
+          "aspect": "iter"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:greatwood_boat",
+        "thaumacontinuum:silverwood_boat"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 2,
+          "aspect": "arbor"
+        },
+        {
+          "amount": 2,
+          "aspect": "iter"
+        },
+        {
+          "amount": 1,
+          "aspect": "vinculum"
+        }
+      ],
+      "items": [
+        "thaumacontinuum:greatwood_chest_boat",
+        "thaumacontinuum:silverwood_chest_boat"
+      ]
+    }
+  ],
+  "format": 1
+}

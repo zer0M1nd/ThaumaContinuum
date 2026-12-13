@@ -1,0 +1,15 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "perditio": 1
+  },
+  "catalyst": {
+    "item": "minecraft:bone"
+  },
+  "legacy_order": 21,
+  "research": "ENTROPICPROCESSING",
+  "result": {
+    "count": 4,
+    "item": "minecraft:bone_meal"
+  }
+}

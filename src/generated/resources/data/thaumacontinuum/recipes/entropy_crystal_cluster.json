@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:entropy_shard"
+    },
+    {
+      "item": "thaumacontinuum:entropy_shard"
+    },
+    {
+      "item": "thaumacontinuum:entropy_shard"
+    },
+    {
+      "item": "thaumacontinuum:entropy_shard"
+    },
+    {
+      "item": "thaumacontinuum:entropy_shard"
+    },
+    {
+      "item": "thaumacontinuum:entropy_shard"
+    }
+  ],
+  "result": {
+    "item": "thaumacontinuum:entropy_crystal_cluster"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "conditions": [
+        {
+          "chance": 0.33333334,
+          "condition": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:tainted_goo"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:tainted_tendril",
+          "weight": 1
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

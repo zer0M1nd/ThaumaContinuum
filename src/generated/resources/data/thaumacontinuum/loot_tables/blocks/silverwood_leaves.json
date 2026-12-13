@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "forge:can_tool_perform_action",
+          "action": "shears_dig"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:silverwood_leaves"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "forge:can_tool_perform_action",
+            "action": "shears_dig"
+          }
+        },
+        {
+          "block": "thaumacontinuum:silverwood_leaves",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "check_decay": "true",
+            "persistent": "false"
+          }
+        },
+        {
+          "chance": 0.004,
+          "condition": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:silverwood_sapling"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "thaumacontinuum:blocks/silverwood_leaves"
+}

@@ -1,0 +1,24 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "praecantatio": 4,
+    "telum": 8
+  },
+  "base_xp": 1,
+  "components": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_sword"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    }
+  ],
+  "enchantment": "minecraft:sharpness",
+  "instability": 2,
+  "legacy_order": 79,
+  "research": "INFUSIONENCHANTMENT"
+}

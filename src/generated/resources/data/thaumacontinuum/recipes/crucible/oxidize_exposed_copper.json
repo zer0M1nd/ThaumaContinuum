@@ -1,0 +1,15 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "research": "ENTROPICPROCESSING",
+  "legacy_order": 101,
+  "catalyst": {
+    "item": "minecraft:exposed_copper"
+  },
+  "result": {
+    "item": "minecraft:weathered_copper",
+    "count": 1
+  },
+  "aspects": {
+    "perditio": 1
+  }
+}

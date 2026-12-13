@@ -1,0 +1,31 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "aer": 12,
+    "motus": 6,
+    "praecantatio": 6
+  },
+  "center": {
+    "ingredient": {
+      "item": "minecraft:sugar_cane"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:balanced_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    }
+  ],
+  "instability": 3,
+  "legacy_order": 59,
+  "research": "ROD_reed",
+  "result": {
+    "item": "thaumacontinuum:wand_rod_reed"
+  }
+}

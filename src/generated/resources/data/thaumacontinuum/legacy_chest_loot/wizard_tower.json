@@ -1,0 +1,84 @@
+{
+  "entries": [
+    {
+      "max": 3,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:glowstone_dust"
+      },
+      "weight": 3
+    },
+    {
+      "max": 5,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:glass_bottle"
+      },
+      "weight": 10
+    },
+    {
+      "max": 3,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:gold_nugget"
+      },
+      "weight": 5
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:fire_charge"
+      },
+      "weight": 5
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:skeleton_skull"
+      },
+      "weight": 3
+    },
+    {
+      "max": 3,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:knowledge_fragment"
+      },
+      "weight": 20
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:alumentum"
+      },
+      "weight": 5
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:nitor"
+      },
+      "weight": 5
+    },
+    {
+      "max": 2,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:thaumium_ingot"
+      },
+      "weight": 5
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:thaumonomicon"
+      },
+      "weight": 20
+    }
+  ]
+}

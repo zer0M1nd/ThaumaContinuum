@@ -1,0 +1,53 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "praecantatio": 35,
+    "terra": 32,
+    "tutamen": 20,
+    "vacuos": 32
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:runic_amulet"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:balanced_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:potion"
+      },
+      "nbt": "{Potion:\"minecraft:strong_strength\"}"
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    }
+  ],
+  "instability": 7,
+  "legacy_order": 51,
+  "research": "RUNICEMERGENCY",
+  "result": {
+    "item": "thaumacontinuum:runic_amulet_emergency"
+  }
+}

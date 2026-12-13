@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 5368341,
+    "separation": 12,
+    "spacing": 24
+  },
+  "structures": [
+    {
+      "structure": "thaumacontinuum:sinister_dungeon",
+      "weight": 1
+    }
+  ]
+}

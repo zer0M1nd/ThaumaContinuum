@@ -1,0 +1,30 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "herba": 8,
+    "praecantatio": 4,
+    "telum": 8
+  },
+  "base_xp": 3,
+  "components": [
+    {
+      "ingredient": {
+        "item": "minecraft:dead_bush"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:quartz"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    }
+  ],
+  "enchantment": "minecraft:thorns",
+  "instability": 2,
+  "legacy_order": 78,
+  "research": "INFUSIONENCHANTMENT"
+}

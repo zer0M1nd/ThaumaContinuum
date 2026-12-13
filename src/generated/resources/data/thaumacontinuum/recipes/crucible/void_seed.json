@@ -1,0 +1,17 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "alienis": 2,
+    "tenebrae": 8,
+    "vacuos": 8
+  },
+  "catalyst": {
+    "item": "minecraft:wheat_seeds"
+  },
+  "legacy_order": 10,
+  "research": "VOIDMETAL",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:void_seed"
+  }
+}

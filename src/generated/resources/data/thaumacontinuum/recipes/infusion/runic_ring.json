@@ -1,0 +1,47 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "potentia": 25,
+    "praecantatio": 25,
+    "tutamen": 10
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:mundane_ring"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:primal_charm"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:amber"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:enchanted_fabric"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:nitor"
+      }
+    },
+    {
+      "damage": 0,
+      "ingredient": {
+        "item": "thaumacontinuum:scribing_tools"
+      }
+    }
+  ],
+  "instability": 3,
+  "legacy_order": 46,
+  "research": "RUNICARMOR",
+  "result": {
+    "item": "thaumacontinuum:runic_ring"
+  }
+}

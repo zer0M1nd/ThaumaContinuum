@@ -1,0 +1,30 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "B": {
+      "item": "thaumacontinuum:zombie_brain"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "W": {
+      "item": "thaumacontinuum:greatwood_planks"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "WBW",
+    "GGG"
+  ],
+  "research": "WARDEDARCANA",
+  "result": {
+    "count": 8,
+    "item": "thaumacontinuum:warded_glass"
+  },
+  "vis": {
+    "aqua": 5,
+    "ignis": 5,
+    "ordo": 10,
+    "terra": 5
+  }
+}

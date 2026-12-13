@@ -1,0 +1,51 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "herba": 16,
+    "lux": 8,
+    "victus": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:arcane_lamp"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:bone_meal"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:bone_meal"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:earth_shard"
+      }
+    }
+  ],
+  "instability": 4,
+  "legacy_order": 26,
+  "research": "LAMPGROWTH",
+  "result": {
+    "item": "thaumacontinuum:growth_lamp"
+  }
+}

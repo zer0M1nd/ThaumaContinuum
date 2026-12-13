@@ -1,0 +1,41 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "ignis": 8,
+    "perfodio": 8,
+    "sensus": 8
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:thaumium_pickaxe"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:fire_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:fire_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:diamond"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:greatwood_log"
+      }
+    }
+  ],
+  "instability": 1,
+  "legacy_order": 24,
+  "research": "ELEMENTALPICK",
+  "result": {
+    "item": "thaumacontinuum:elemental_pickaxe"
+  }
+}

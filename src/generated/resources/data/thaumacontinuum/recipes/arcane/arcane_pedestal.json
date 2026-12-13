@@ -1,0 +1,21 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "S": {
+      "item": "thaumacontinuum:arcane_stone"
+    }
+  },
+  "pattern": [
+    "SSS",
+    " S ",
+    "SSS"
+  ],
+  "research": "INFUSION",
+  "result": {
+    "count": 2,
+    "item": "thaumacontinuum:arcane_pedestal"
+  },
+  "vis": {
+    "aer": 5
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "entity": "minecraft:area_effect_cloud",
+      "aspects": {
+        "aer": 3,
+        "auram": 2,
+        "praecantatio": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:armor_stand",
+      "aspects": {
+        "bestia": 3,
+        "victus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:arrow",
+      "aspects": {
+        "motus": 1,
+        "telum": 2,
+        "volatus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:block_display",
+      "aspects": {
+        "motus": 2,
+        "terra": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:chest_boat",
+      "aspects": {
+        "aqua": 1,
+        "arbor": 3,
+        "iter": 3,
+        "motus": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:command_block_minecart",
+      "aspects": {
+        "iter": 3,
+        "machina": 2,
+        "metallum": 3,
+        "motus": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:dragon_fireball",
+      "aspects": {
+        "ignis": 3,
+        "perditio": 4,
+        "potentia": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:egg",
+      "aspects": {
+        "motus": 2,
+        "ordo": 1
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:ender_pearl",
+      "aspects": {
+        "alienis": 3,
+        "iter": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:evoker_fangs",
+      "aspects": {
+        "cognitio": 2,
+        "humanus": 3,
+        "praecantatio": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:experience_bottle",
+      "aspects": {
+        "aqua": 2,
+        "praecantatio": 2,
+        "vitreus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:eye_of_ender",
+      "aspects": {
+        "alienis": 3,
+        "iter": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:falling_block",
+      "aspects": {
+        "motus": 2,
+        "terra": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:fireball",
+      "aspects": {
+        "ignis": 3,
+        "perditio": 4,
+        "potentia": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:firework_rocket",
+      "aspects": {
+        "ignis": 3,
+        "perditio": 4,
+        "potentia": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:fishing_bobber",
+      "aspects": {
+        "motus": 2,
+        "ordo": 1
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:glow_item_frame",
+      "aspects": {
+        "bestia": 3,
+        "victus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:interaction",
+      "aspects": {
+        "motus": 2,
+        "ordo": 1
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:item",
+      "aspects": {
+        "bestia": 3,
+        "victus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:item_display",
+      "aspects": {
+        "motus": 2,
+        "ordo": 1
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:leash_knot",
+      "aspects": {
+        "motus": 2,
+        "ordo": 1
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:lightning_bolt",
+      "aspects": {
+        "motus": 1,
+        "telum": 2,
+        "volatus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:llama_spit",
+      "aspects": {
+        "motus": 2,
+        "ordo": 1
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:marker",
+      "aspects": {
+        "motus": 2,
+        "ordo": 1
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:potion",
+      "aspects": {
+        "aqua": 2,
+        "praecantatio": 2,
+        "vitreus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:shulker_bullet",
+      "aspects": {
+        "motus": 1,
+        "telum": 2,
+        "volatus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:small_fireball",
+      "aspects": {
+        "ignis": 3,
+        "perditio": 4,
+        "potentia": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:snowball",
+      "aspects": {
+        "motus": 2,
+        "ordo": 1
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:spectral_arrow",
+      "aspects": {
+        "motus": 1,
+        "telum": 2,
+        "volatus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:text_display",
+      "aspects": {
+        "motus": 2,
+        "ordo": 1
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:tnt",
+      "aspects": {
+        "ignis": 3,
+        "perditio": 4,
+        "potentia": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:trident",
+      "aspects": {
+        "motus": 1,
+        "telum": 2,
+        "volatus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "minecraft:wither_skull",
+      "aspects": {
+        "corpus": 2,
+        "exanimis": 3,
+        "mortuus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:alumentum",
+      "aspects": {
+        "bestia": 3,
+        "victus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:aspect_orb",
+      "aspects": {
+        "auram": 2,
+        "praecantatio": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:cultist_leader",
+      "legacy_name": "Thaumcraft.CultistLeader",
+      "variant": "any",
+      "legacy_qualifier": "",
+      "aspects": {
+        "alienis": 3,
+        "humanus": 2,
+        "perditio": 1,
+        "praecantatio": 3,
+        "tenebrae": 2
+      }
+    },
+    {
+      "entity": "thaumacontinuum:cultist_portal",
+      "aspects": {
+        "alienis": 3,
+        "auram": 2,
+        "iter": 3,
+        "praecantatio": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:eldritch_crab",
+      "aspects": {
+        "alienis": 3,
+        "bestia": 2,
+        "tenebrae": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:eldritch_golem",
+      "aspects": {
+        "machina": 4,
+        "metallum": 4,
+        "motus": 3,
+        "spiritus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:eldritch_warden",
+      "aspects": {
+        "alienis": 6,
+        "bestia": 4,
+        "potentia": 4,
+        "telum": 4,
+        "tenebrae": 4
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:ember",
+      "aspects": {
+        "bestia": 3,
+        "victus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:explosive_orb",
+      "aspects": {
+        "auram": 2,
+        "praecantatio": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:falling_taint",
+      "aspects": {
+        "alienis": 3,
+        "bestia": 2,
+        "tenebrae": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:following_item",
+      "aspects": {
+        "bestia": 3,
+        "victus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:frost_shard",
+      "aspects": {
+        "gelum": 2,
+        "motus": 1,
+        "telum": 2,
+        "volatus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:golem_bobber",
+      "aspects": {
+        "machina": 4,
+        "metallum": 4,
+        "motus": 3,
+        "spiritus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:golem_dart",
+      "aspects": {
+        "motus": 1,
+        "telum": 2,
+        "volatus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:golem_orb",
+      "aspects": {
+        "auram": 2,
+        "praecantatio": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:grate_item",
+      "aspects": {
+        "bestia": 3,
+        "victus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:greatwood_boat",
+      "aspects": {
+        "aqua": 1,
+        "arbor": 3,
+        "iter": 3,
+        "motus": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:greatwood_chest_boat",
+      "aspects": {
+        "aqua": 1,
+        "arbor": 3,
+        "iter": 3,
+        "motus": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:inhabited_zombie",
+      "aspects": {
+        "corpus": 2,
+        "exanimis": 3,
+        "mortuus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:pech_blast",
+      "aspects": {
+        "cognitio": 2,
+        "humanus": 3,
+        "praecantatio": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:permanent_item",
+      "aspects": {
+        "bestia": 3,
+        "victus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:primal_arrow",
+      "aspects": {
+        "motus": 1,
+        "telum": 2,
+        "volatus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:shock_orb",
+      "aspects": {
+        "auram": 2,
+        "potentia": 3,
+        "praecantatio": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:silverwood_boat",
+      "aspects": {
+        "aqua": 1,
+        "arbor": 3,
+        "iter": 3,
+        "motus": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:silverwood_chest_boat",
+      "aspects": {
+        "aqua": 1,
+        "arbor": 3,
+        "iter": 3,
+        "motus": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:special_item",
+      "aspects": {
+        "bestia": 3,
+        "victus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:taint_bottle",
+      "aspects": {
+        "aqua": 2,
+        "praecantatio": 2,
+        "vitreus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:taintacle_giant",
+      "aspects": {
+        "herba": 3,
+        "terra": 2,
+        "victus": 2,
+        "vitium": 3
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:traveling_trunk",
+      "aspects": {
+        "bestia": 3,
+        "victus": 2
+      },
+      "optional": true
+    },
+    {
+      "entity": "thaumacontinuum:wisp",
+      "aspects": {
+        "auram": 2,
+        "praecantatio": 3
+      },
+      "optional": true
+    }
+  ]
+}

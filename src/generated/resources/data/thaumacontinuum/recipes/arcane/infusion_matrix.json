@@ -1,0 +1,27 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "B": {
+      "tag": "thaumacontinuum:shards"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "S": {
+      "item": "thaumacontinuum:arcane_stone"
+    }
+  },
+  "pattern": [
+    "SBS",
+    "BEB",
+    "SBS"
+  ],
+  "research": "INFUSION",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:infusion_matrix"
+  },
+  "vis": {
+    "ordo": 40
+  }
+}

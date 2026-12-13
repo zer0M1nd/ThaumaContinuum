@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "functionalstorage:greatwood_2"
+    }
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:chests/wooden"
+    },
+    "P": {
+      "item": "thaumacontinuum:greatwood_planks"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "PPP",
+    "PCP"
+  ],
+  "result": {
+    "count": 2,
+    "item": "functionalstorage:greatwood_2"
+  }
+}

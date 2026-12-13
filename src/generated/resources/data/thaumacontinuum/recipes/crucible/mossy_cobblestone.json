@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "herba": 2,
+    "praecantatio": 1
+  },
+  "catalyst": {
+    "item": "minecraft:cobblestone"
+  },
+  "legacy_order": 18,
+  "research": "ALCHEMICALMANUFACTURE",
+  "result": {
+    "count": 1,
+    "item": "minecraft:mossy_cobblestone"
+  }
+}

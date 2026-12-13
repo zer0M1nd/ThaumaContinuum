@@ -1,0 +1,11 @@
+{
+  "type": "thaumacontinuum:infernal_bonus",
+  "base_count": 0,
+  "ingredient": {
+    "tag": "forge:ores/gold"
+  },
+  "legacy_order": 100,
+  "result": {
+    "item": "minecraft:gold_nugget"
+  }
+}

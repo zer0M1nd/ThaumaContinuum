@@ -1,0 +1,21 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:essentia_tube"
+    },
+    {
+      "tag": "forge:dyes/blue"
+    }
+  ],
+  "mode": "shapeless",
+  "research": "TUBEFILTER",
+  "result": {
+    "item": "thaumacontinuum:essentia_oneway"
+  },
+  "vis": {
+    "aqua": 5,
+    "ordo": 8,
+    "perditio": 8
+  }
+}

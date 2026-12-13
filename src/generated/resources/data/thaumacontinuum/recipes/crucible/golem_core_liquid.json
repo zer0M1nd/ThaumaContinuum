@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "aqua": 5,
+    "vacuos": 5
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:golem_core_blank"
+  },
+  "legacy_order": 48,
+  "research": "CORELIQUID",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_core_liquid"
+  }
+}

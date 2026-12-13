@@ -1,0 +1,38 @@
+[
+  {
+    "file": "functionalstorage-1.20.1-1.2.13.jar",
+    "sha256": "0d458bcd5c23e53b5479acdb2e9ac2f762f2a1f3b14951bf3cc4cafeabefb687",
+    "url": "https://edge.forgecdn.net/files/6702/553/functionalstorage-1.20.1-1.2.13.jar"
+  },
+  {
+    "file": "ae2-15.4.10.jar",
+    "sha256": "fbfee05c6674cb6b00fe425e945ca4818d41eb34069b60dcb4a36221a0390fcc",
+    "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/7KVs6HMQ/appliedenergistics2-forge-15.4.10.jar",
+    "upstreamFile": "appliedenergistics2-forge-15.4.10.jar"
+  },
+  {
+    "file": "jei-1.20.1-common-api-15.20.0.106.jar",
+    "sha256": "277ad6284671748a2b63ef2721e4f5a547cef0589522904003e6f859364badd8",
+    "url": "https://maven.blamejared.com/mezz/jei/jei-1.20.1-common-api/15.20.0.106/jei-1.20.1-common-api-15.20.0.106.jar"
+  },
+  {
+    "file": "jei-1.20.1-forge-api-15.20.0.106.jar",
+    "sha256": "95aaf1bb8c095ad8447e32a6291ac2fe7673f1eb2ba2092f57c79eacaaa9da5b",
+    "url": "https://maven.blamejared.com/mezz/jei/jei-1.20.1-forge-api/15.20.0.106/jei-1.20.1-forge-api-15.20.0.106.jar"
+  },
+  {
+    "file": "architectury-9.2.14-forge.jar",
+    "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+    "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
+  },
+  {
+    "file": "kubejs-forge-2001.6.5-build.16.jar",
+    "sha256": "3de6b7267d3aab981848ed54d3afe7edf20532fa4060631fd6fffcd99ac5f3d5",
+    "url": "https://cdn.modrinth.com/data/umyGl7zF/versions/g5igndAv/kubejs-forge-2001.6.5-build.16.jar"
+  },
+  {
+    "file": "rhino-forge-2001.2.3-build.10.jar",
+    "sha256": "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6",
+    "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/uNALdylI/rhino-forge-2001.2.3-build.10.jar"
+  }
+]

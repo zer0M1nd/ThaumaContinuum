@@ -1,0 +1,50 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "iter": 25,
+    "volatus": 25
+  },
+  "center": {
+    "ingredient": {
+      "item": "minecraft:leather_boots"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:enchanted_fabric"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:enchanted_fabric"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:feather"
+      }
+    },
+    {
+      "ingredient": {
+        "tag": "forge:raw_fishes"
+      }
+    }
+  ],
+  "instability": 1,
+  "legacy_order": 30,
+  "research": "BOOTSTRAVELLER",
+  "result": {
+    "item": "thaumacontinuum:traveller_boots"
+  }
+}

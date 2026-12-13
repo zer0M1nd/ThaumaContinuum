@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "thaumacontinuum:block/mnemonic_matrix_down"
+    },
+    "facing=east": {
+      "model": "thaumacontinuum:block/mnemonic_matrix_east"
+    },
+    "facing=north": {
+      "model": "thaumacontinuum:block/mnemonic_matrix_north"
+    },
+    "facing=south": {
+      "model": "thaumacontinuum:block/mnemonic_matrix_south"
+    },
+    "facing=up": {
+      "model": "thaumacontinuum:block/mnemonic_matrix_up"
+    },
+    "facing=west": {
+      "model": "thaumacontinuum:block/mnemonic_matrix_west"
+    }
+  }
+}

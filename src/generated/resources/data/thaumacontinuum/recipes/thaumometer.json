@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "minecraft:glass"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "S": {
+      "tag": "thaumacontinuum:shards"
+    }
+  },
+  "pattern": [
+    " S ",
+    "GCG",
+    " S "
+  ],
+  "result": {
+    "item": "thaumacontinuum:thaumometer"
+  },
+  "show_notification": true
+}

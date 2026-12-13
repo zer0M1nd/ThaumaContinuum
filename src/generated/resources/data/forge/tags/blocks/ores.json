@@ -1,0 +1,20 @@
+{
+  "values": [
+    "thaumacontinuum:cinnabar_ore",
+    "thaumacontinuum:deepslate_cinnabar_ore",
+    "thaumacontinuum:air_infused_stone",
+    "thaumacontinuum:deepslate_air_infused_stone",
+    "thaumacontinuum:fire_infused_stone",
+    "thaumacontinuum:deepslate_fire_infused_stone",
+    "thaumacontinuum:water_infused_stone",
+    "thaumacontinuum:deepslate_water_infused_stone",
+    "thaumacontinuum:earth_infused_stone",
+    "thaumacontinuum:deepslate_earth_infused_stone",
+    "thaumacontinuum:order_infused_stone",
+    "thaumacontinuum:deepslate_order_infused_stone",
+    "thaumacontinuum:entropy_infused_stone",
+    "thaumacontinuum:deepslate_entropy_infused_stone",
+    "thaumacontinuum:amber_ore",
+    "thaumacontinuum:deepslate_amber_ore"
+  ]
+}

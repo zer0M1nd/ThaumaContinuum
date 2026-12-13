@@ -1,0 +1,46 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "1": {
+      "item": "thaumacontinuum:air_shard"
+    },
+    "2": {
+      "item": "thaumacontinuum:fire_shard"
+    },
+    "3": {
+      "item": "thaumacontinuum:water_shard"
+    },
+    "4": {
+      "item": "thaumacontinuum:earth_shard"
+    },
+    "5": {
+      "item": "thaumacontinuum:order_shard"
+    },
+    "6": {
+      "item": "thaumacontinuum:entropy_shard"
+    },
+    "I": {
+      "item": "minecraft:gold_ingot"
+    },
+    "S": {
+      "item": "thaumacontinuum:balanced_shard"
+    }
+  },
+  "pattern": [
+    "123",
+    "ISI",
+    "456"
+  ],
+  "research": "BASICARTIFACE",
+  "result": {
+    "item": "thaumacontinuum:primal_charm"
+  },
+  "vis": {
+    "aer": 25,
+    "aqua": 25,
+    "ignis": 25,
+    "ordo": 25,
+    "perditio": 25,
+    "terra": 25
+  }
+}

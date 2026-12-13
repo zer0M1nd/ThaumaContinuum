@@ -1,0 +1,25 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "C": {
+      "item": "minecraft:brick"
+    },
+    "N": {
+      "item": "thaumacontinuum:nitor"
+    }
+  },
+  "pattern": [
+    " C ",
+    "CNC",
+    " C "
+  ],
+  "research": "COREGATHER",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_core_blank"
+  },
+  "vis": {
+    "ignis": 5,
+    "ordo": 5
+  }
+}

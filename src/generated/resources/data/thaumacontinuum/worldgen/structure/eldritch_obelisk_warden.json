@@ -1,0 +1,8 @@
+{
+  "type": "thaumacontinuum:eldritch_obelisk",
+  "biomes": "#minecraft:is_overworld",
+  "boss": 1,
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "none"
+}

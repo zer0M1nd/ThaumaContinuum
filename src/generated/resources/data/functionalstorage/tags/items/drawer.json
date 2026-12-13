@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "functionalstorage:greatwood_1",
+      "required": false
+    },
+    {
+      "id": "functionalstorage:greatwood_2",
+      "required": false
+    },
+    {
+      "id": "functionalstorage:greatwood_4",
+      "required": false
+    },
+    {
+      "id": "functionalstorage:silverwood_1",
+      "required": false
+    },
+    {
+      "id": "functionalstorage:silverwood_2",
+      "required": false
+    },
+    {
+      "id": "functionalstorage:silverwood_4",
+      "required": false
+    }
+  ]
+}

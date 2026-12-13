@@ -1,0 +1,20 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:essentia_tube"
+    },
+    {
+      "item": "minecraft:lever"
+    }
+  ],
+  "mode": "shapeless",
+  "research": "TUBES",
+  "result": {
+    "item": "thaumacontinuum:essentia_valve"
+  },
+  "vis": {
+    "aqua": 5,
+    "ordo": 5
+  }
+}

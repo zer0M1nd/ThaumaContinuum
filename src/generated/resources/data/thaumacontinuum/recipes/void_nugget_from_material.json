@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:void_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "thaumacontinuum:void_nugget"
+  }
+}

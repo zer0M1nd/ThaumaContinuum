@@ -1,0 +1,310 @@
+{
+  "entries": [
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:saddle"
+      },
+      "weight": 10
+    },
+    {
+      "max": 4,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:iron_ingot"
+      },
+      "weight": 10
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:bread"
+      },
+      "weight": 10
+    },
+    {
+      "max": 4,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:wheat"
+      },
+      "weight": 10
+    },
+    {
+      "max": 4,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:gunpowder"
+      },
+      "weight": 10
+    },
+    {
+      "max": 4,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:string"
+      },
+      "weight": 10
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:bucket"
+      },
+      "weight": 10
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:golden_apple"
+      },
+      "weight": 1
+    },
+    {
+      "max": 4,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:redstone"
+      },
+      "weight": 10
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:music_disc_13"
+      },
+      "weight": 10
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:music_disc_cat"
+      },
+      "weight": 10
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:name_tag"
+      },
+      "weight": 10
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:golden_horse_armor"
+      },
+      "weight": 2
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:iron_horse_armor"
+      },
+      "weight": 5
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "minecraft:diamond_horse_armor"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "random_book": true,
+      "stack": {
+        "item": "minecraft:enchanted_book"
+      },
+      "weight": 1
+    },
+    {
+      "max": 3,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:common_loot_bag"
+      },
+      "weight": 5
+    },
+    {
+      "max": 3,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:thaumium_ingot"
+      },
+      "weight": 5
+    },
+    {
+      "max": 3,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:amber"
+      },
+      "weight": 5
+    },
+    {
+      "max": 2,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:uncommon_loot_bag"
+      },
+      "weight": 4
+    },
+    {
+      "max": 2,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:mundane_amulet"
+      },
+      "weight": 4
+    },
+    {
+      "max": 2,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:mundane_ring"
+      },
+      "weight": 4
+    },
+    {
+      "max": 2,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:mundane_belt"
+      },
+      "weight": 4
+    },
+    {
+      "max": 2,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:knowledge_fragment"
+      },
+      "weight": 4
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:rare_loot_bag"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:thaumonomicon"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:thaumium_sword"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:thaumium_pickaxe"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:thaumium_axe"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:thaumium_hoe"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:runic_ring_lesser"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:air_ring"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:earth_ring"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:fire_ring"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:water_ring"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:order_ring"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:entropy_ring"
+      },
+      "weight": 1
+    },
+    {
+      "max": 1,
+      "min": 1,
+      "stack": {
+        "item": "thaumacontinuum:lesser_vis_amulet",
+        "precharged_amulet": true
+      },
+      "weight": 1
+    }
+  ]
+}

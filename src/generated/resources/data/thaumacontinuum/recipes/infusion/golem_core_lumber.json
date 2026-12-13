@@ -1,0 +1,41 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "arbor": 16,
+    "instrumentum": 16,
+    "meto": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:golem_core_harvest"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:elemental_axe"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_axe"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_axe"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_axe"
+      }
+    }
+  ],
+  "instability": 2,
+  "legacy_order": 17,
+  "research": "CORELUMBER",
+  "result": {
+    "item": "thaumacontinuum:golem_core_lumber"
+  }
+}

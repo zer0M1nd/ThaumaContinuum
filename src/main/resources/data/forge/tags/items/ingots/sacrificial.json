@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumacont_technomancy:sacrificial_ingot",
+      "required": false
+    }
+  ]
+}

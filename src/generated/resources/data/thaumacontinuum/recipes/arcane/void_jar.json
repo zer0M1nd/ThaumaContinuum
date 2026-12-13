@@ -1,0 +1,28 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "J": {
+      "item": "thaumacontinuum:essentia_jar"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "P": {
+      "item": "minecraft:blaze_powder"
+    }
+  },
+  "pattern": [
+    "O",
+    "J",
+    "P"
+  ],
+  "research": "JARVOID",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:void_jar"
+  },
+  "vis": {
+    "aqua": 5,
+    "perditio": 15
+  }
+}

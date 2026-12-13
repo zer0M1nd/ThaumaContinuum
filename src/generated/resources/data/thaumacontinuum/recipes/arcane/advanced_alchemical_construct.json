@@ -1,0 +1,29 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "A": {
+      "item": "thaumacontinuum:alchemical_construct"
+    },
+    "P": {
+      "item": "thaumacontinuum:primordial_pearl"
+    },
+    "V": {
+      "item": "thaumacontinuum:void_ingot"
+    }
+  },
+  "pattern": [
+    "VAV",
+    "APA",
+    "VAV"
+  ],
+  "research": "ADVALCHEMYFURNACE",
+  "result": {
+    "count": 4,
+    "item": "thaumacontinuum:advanced_alchemical_construct"
+  },
+  "vis": {
+    "aqua": 10,
+    "ordo": 30,
+    "terra": 10
+  }
+}

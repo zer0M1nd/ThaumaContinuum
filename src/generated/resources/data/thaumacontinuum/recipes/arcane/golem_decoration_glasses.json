@@ -1,0 +1,23 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "GIG"
+  ],
+  "research": "TINYGLASSES",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_decoration_glasses"
+  },
+  "vis": {
+    "aer": 4,
+    "aqua": 4
+  }
+}

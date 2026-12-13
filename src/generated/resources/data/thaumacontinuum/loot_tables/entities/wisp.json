@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "function": "thaumacontinuum:item_state",
+              "settings": {
+                "amount": 2,
+                "from_entity": true,
+                "operation": "aspect"
+              }
+            }
+          ],
+          "name": "thaumacontinuum:wisp_essence"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

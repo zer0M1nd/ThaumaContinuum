@@ -1,0 +1,24 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "A": {
+      "item": "minecraft:arrow"
+    },
+    "S": {
+      "item": "thaumacontinuum:air_shard"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "ASA",
+    "AAA"
+  ],
+  "research": "PRIMALARROW",
+  "result": {
+    "count": 8,
+    "item": "thaumacontinuum:primal_arrow_air"
+  },
+  "vis": {
+    "aer": 8
+  }
+}

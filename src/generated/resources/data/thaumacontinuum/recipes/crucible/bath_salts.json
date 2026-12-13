@@ -1,0 +1,18 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "auram": 6,
+    "cognitio": 6,
+    "ordo": 6,
+    "sano": 6
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:salis_mundus"
+  },
+  "legacy_order": 32,
+  "research": "BATHSALTS",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:bath_salts"
+  }
+}

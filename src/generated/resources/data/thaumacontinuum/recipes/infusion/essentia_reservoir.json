@@ -1,0 +1,52 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "aqua": 8,
+    "permutatio": 8,
+    "praecantatio": 8,
+    "vacuos": 8
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:essentia_buffer"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:void_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:essentia_jar"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:essentia_jar"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:void_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:essentia_jar"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:essentia_jar"
+      }
+    }
+  ],
+  "instability": 6,
+  "legacy_order": 43,
+  "research": "ESSENTIARESERVOIR",
+  "result": {
+    "item": "thaumacontinuum:essentia_reservoir"
+  }
+}

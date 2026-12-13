@@ -1,0 +1,52 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "aer": 64,
+    "praecantatio": 55,
+    "tutamen": 33
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:runic_girdle"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:balanced_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:splash_potion"
+      },
+      "nbt": "{Potion:\"minecraft:strong_harming\"}"
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    }
+  ],
+  "instability": 7,
+  "legacy_order": 52,
+  "research": "RUNICKINETIC",
+  "result": {
+    "item": "thaumacontinuum:runic_girdle_kinetic"
+  }
+}

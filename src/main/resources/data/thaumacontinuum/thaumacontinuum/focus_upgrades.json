@@ -1,0 +1,201 @@
+[
+  {
+    "key": "thaumacontinuum:potency",
+    "id": 0,
+    "path": "potency",
+    "aspects": [
+      "telum"
+    ],
+    "texture": "thaumacontinuum:textures/foci/potency.png"
+  },
+  {
+    "key": "thaumacontinuum:frugal",
+    "id": 1,
+    "path": "frugal",
+    "aspects": [
+      "fames"
+    ],
+    "texture": "thaumacontinuum:textures/foci/frugal.png"
+  },
+  {
+    "key": "thaumacontinuum:treasure",
+    "id": 2,
+    "path": "treasure",
+    "aspects": [
+      "lucrum"
+    ],
+    "texture": "thaumacontinuum:textures/foci/treasure.png"
+  },
+  {
+    "key": "thaumacontinuum:enlarge",
+    "id": 3,
+    "path": "enlarge",
+    "aspects": [
+      "iter"
+    ],
+    "texture": "thaumacontinuum:textures/foci/enlarge.png"
+  },
+  {
+    "key": "thaumacontinuum:alchemistsfire",
+    "id": 4,
+    "path": "alchemistsfire",
+    "aspects": [
+      "potentia",
+      "limus"
+    ],
+    "texture": "thaumacontinuum:textures/foci/alchemistsfire.png"
+  },
+  {
+    "key": "thaumacontinuum:alchemistsfrost",
+    "id": 5,
+    "path": "alchemistsfrost",
+    "aspects": [
+      "gelum",
+      "vinculum"
+    ],
+    "texture": "thaumacontinuum:textures/foci/alchemistsfrost.png"
+  },
+  {
+    "key": "thaumacontinuum:architect",
+    "id": 6,
+    "path": "architect",
+    "aspects": [
+      "fabrico"
+    ],
+    "texture": "thaumacontinuum:textures/foci/architect.png"
+  },
+  {
+    "key": "thaumacontinuum:extend",
+    "id": 7,
+    "path": "extend",
+    "aspects": [
+      "permutatio"
+    ],
+    "texture": "thaumacontinuum:textures/foci/extend.png"
+  },
+  {
+    "key": "thaumacontinuum:silktouch",
+    "id": 8,
+    "path": "silktouch",
+    "aspects": [
+      "lucrum"
+    ],
+    "texture": "thaumacontinuum:textures/foci/silktouch.png"
+  },
+  {
+    "key": "thaumacontinuum:fireball",
+    "id": 9,
+    "path": "fireball",
+    "aspects": [
+      "tenebrae"
+    ],
+    "texture": "thaumacontinuum:textures/foci/fireball.png"
+  },
+  {
+    "key": "thaumacontinuum:firebeam",
+    "id": 10,
+    "path": "firebeam",
+    "aspects": [
+      "potentia",
+      "aer"
+    ],
+    "texture": "thaumacontinuum:textures/foci/firebeam.png"
+  },
+  {
+    "key": "thaumacontinuum:scattershot",
+    "id": 11,
+    "path": "scattershot",
+    "aspects": [
+      "gelum",
+      "telum"
+    ],
+    "texture": "thaumacontinuum:textures/foci/scattershot.png"
+  },
+  {
+    "key": "thaumacontinuum:iceboulder",
+    "id": 12,
+    "path": "iceboulder",
+    "aspects": [
+      "gelum",
+      "vitreus"
+    ],
+    "texture": "thaumacontinuum:textures/foci/iceboulder.png"
+  },
+  {
+    "key": "thaumacontinuum:batbombs",
+    "id": 13,
+    "path": "batbombs",
+    "aspects": [
+      "potentia",
+      "vinculum"
+    ],
+    "texture": "thaumacontinuum:textures/foci/batbombs.png"
+  },
+  {
+    "key": "thaumacontinuum:devilbats",
+    "id": 14,
+    "path": "devilbats",
+    "aspects": [
+      "tutamen"
+    ],
+    "texture": "thaumacontinuum:textures/foci/devilbats.png"
+  },
+  {
+    "key": "thaumacontinuum:nightshade",
+    "id": 15,
+    "path": "nightshade",
+    "aspects": [
+      "victus",
+      "venenum",
+      "praecantatio"
+    ],
+    "texture": "thaumacontinuum:textures/foci/nightshade.png"
+  },
+  {
+    "key": "thaumacontinuum:seeker",
+    "id": 16,
+    "path": "seeker",
+    "aspects": [
+      "sensus",
+      "cognitio"
+    ],
+    "texture": "thaumacontinuum:textures/foci/seeker.png"
+  },
+  {
+    "key": "thaumacontinuum:chainlightning",
+    "id": 17,
+    "path": "chainlightning",
+    "aspects": [
+      "tempestas"
+    ],
+    "texture": "thaumacontinuum:textures/foci/chainlightning.png"
+  },
+  {
+    "key": "thaumacontinuum:earthshock",
+    "id": 18,
+    "path": "earthshock",
+    "aspects": [
+      "tempestas"
+    ],
+    "texture": "thaumacontinuum:textures/foci/earthshock.png"
+  },
+  {
+    "key": "thaumacontinuum:vampirebats",
+    "id": 19,
+    "path": "vampirebats",
+    "aspects": [
+      "fames",
+      "victus"
+    ],
+    "texture": "thaumacontinuum:textures/foci/vampirebats.png"
+  },
+  {
+    "key": "thaumacontinuum:dowsing",
+    "id": 20,
+    "path": "dowsing",
+    "aspects": [
+      "perfodio"
+    ],
+    "texture": "thaumacontinuum:textures/foci/dowsing.png"
+  }
+]

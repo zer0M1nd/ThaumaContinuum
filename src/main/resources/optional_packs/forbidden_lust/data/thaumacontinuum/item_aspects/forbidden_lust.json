@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "items": [
+        "minecraft:lead"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:luxuria",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:saddle"
+      ],
+      "aspects": [
+        {
+          "aspect": "thaumacont_forbidden:luxuria",
+          "amount": 2
+        }
+      ]
+    }
+  ]
+}

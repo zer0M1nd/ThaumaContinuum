@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:cactus",
+    "minecraft:sweet_berry_bush",
+    "minecraft:powder_snow",
+    "minecraft:magma_block",
+    "minecraft:fire",
+    "minecraft:soul_fire",
+    "minecraft:lava",
+    "minecraft:campfire",
+    "minecraft:soul_campfire",
+    "minecraft:wither_rose",
+    "minecraft:pointed_dripstone",
+    "thaumacontinuum:shock_field",
+    "thaumacontinuum:flux_gas",
+    "thaumacontinuum:flux_goo",
+    "thaumacontinuum:liquid_death",
+    "thaumacontinuum:eldritch_field",
+    "thaumacontinuum:eldritch_void",
+    "thaumacontinuum:vishroom",
+    "thaumacontinuum:taint_fibres",
+    "thaumacontinuum:crucible",
+    "thaumacontinuum:infernal_furnace"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "B": {
+      "item": "thaumacontinuum:bellows"
+    },
+    "G": {
+      "item": "minecraft:iron_bars"
+    },
+    "O": {
+      "item": "thaumacontinuum:vis_filter"
+    },
+    "S": {
+      "item": "thaumacontinuum:arcane_stone_bricks"
+    },
+    "T": {
+      "item": "thaumacontinuum:essentia_tube"
+    }
+  },
+  "pattern": [
+    " B ",
+    "GOG",
+    "STS"
+  ],
+  "research": "FLUXSCRUB",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:flux_scrubber"
+  },
+  "vis": {
+    "aer": 8,
+    "aqua": 16,
+    "ordo": 16
+  }
+}

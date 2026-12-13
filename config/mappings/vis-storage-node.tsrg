@@ -1,0 +1,2 @@
+me/zer0m1nd/thaumacont/base/api/nodes/VisStorageNode me/zer0m1nd/thaumacont/base/api/nodes/VisStorageNode
+	getBlockPos ()Lnet/minecraft/core/BlockPos; m_58899_

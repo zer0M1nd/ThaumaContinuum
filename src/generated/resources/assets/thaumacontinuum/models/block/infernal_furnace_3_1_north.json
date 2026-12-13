@@ -1,0 +1,51 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#down"
+        },
+        "east": {
+          "cullface": "east",
+          "texture": "#east"
+        },
+        "north": {
+          "cullface": "north",
+          "texture": "#north"
+        },
+        "south": {
+          "cullface": "south",
+          "texture": "#south"
+        },
+        "up": {
+          "cullface": "up",
+          "texture": "#up"
+        },
+        "west": {
+          "cullface": "west",
+          "texture": "#west"
+        }
+      },
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ]
+    }
+  ],
+  "textures": {
+    "down": "thaumacontinuum:block/furnace2",
+    "east": "thaumacontinuum:block/furnace11",
+    "north": "thaumacontinuum:block/furnace12",
+    "particle": "thaumacontinuum:block/furnace7",
+    "south": "thaumacontinuum:block/furnace6",
+    "up": "thaumacontinuum:block/furnace2",
+    "west": "thaumacontinuum:block/furnace6"
+  }
+}

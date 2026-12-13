@@ -1,0 +1,27 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "A": {
+      "item": "thaumacontinuum:air_shard"
+    },
+    "B": {
+      "item": "thaumacontinuum:earth_shard"
+    },
+    "S": {
+      "item": "thaumacontinuum:arcane_stone_bricks"
+    }
+  },
+  "pattern": [
+    "SAS",
+    "SBS"
+  ],
+  "research": "PAVETRAVEL",
+  "result": {
+    "count": 4,
+    "item": "thaumacontinuum:travel_paving_stone"
+  },
+  "vis": {
+    "aer": 10,
+    "terra": 10
+  }
+}

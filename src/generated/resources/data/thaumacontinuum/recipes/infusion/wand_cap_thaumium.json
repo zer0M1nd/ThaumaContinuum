@@ -1,0 +1,35 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "auram": 6,
+    "potentia": 12
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:wand_cap_thaumium_inert"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    }
+  ],
+  "instability": 5,
+  "legacy_order": 54,
+  "research": "CAP_thaumium",
+  "result": {
+    "item": "thaumacontinuum:wand_cap_thaumium"
+  }
+}

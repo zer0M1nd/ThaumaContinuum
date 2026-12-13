@@ -1,0 +1,25 @@
+{
+  "values": [
+    "thaumacontinuum:essentia_mirror",
+    "thaumacontinuum:item_mirror",
+    "thaumacontinuum:brain_jar",
+    "thaumacontinuum:essentia_jar",
+    "thaumacontinuum:void_jar",
+    "thaumacontinuum:eldritch_crystal",
+    "thaumacontinuum:air_crystal_cluster",
+    "thaumacontinuum:earth_crystal_cluster",
+    "thaumacontinuum:entropy_crystal_cluster",
+    "thaumacontinuum:fire_crystal_cluster",
+    "thaumacontinuum:mixed_crystal_cluster",
+    "thaumacontinuum:order_crystal_cluster",
+    "thaumacontinuum:water_crystal_cluster",
+    "thaumacontinuum:node_jar",
+    "thaumacontinuum:air_crystal_cluster",
+    "thaumacontinuum:fire_crystal_cluster",
+    "thaumacontinuum:water_crystal_cluster",
+    "thaumacontinuum:earth_crystal_cluster",
+    "thaumacontinuum:order_crystal_cluster",
+    "thaumacontinuum:entropy_crystal_cluster",
+    "thaumacontinuum:mixed_crystal_cluster"
+  ]
+}

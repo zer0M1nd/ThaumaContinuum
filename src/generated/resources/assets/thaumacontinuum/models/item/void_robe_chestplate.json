@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "thaumacontinuum:item/voidrobechestover",
+    "layer1": "thaumacontinuum:item/voidrobechest"
+  }
+}

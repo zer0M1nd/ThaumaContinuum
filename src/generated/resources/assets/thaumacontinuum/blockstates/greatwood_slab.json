@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "thaumacontinuum:block/greatwood_slab"
+    },
+    "type=double": {
+      "model": "thaumacontinuum:block/greatwood_planks"
+    },
+    "type=top": {
+      "model": "thaumacontinuum:block/greatwood_slab_top"
+    }
+  }
+}

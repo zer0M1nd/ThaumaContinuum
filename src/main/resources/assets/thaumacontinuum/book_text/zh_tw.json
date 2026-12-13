@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "languages": [
+    "zh_tw"
+  ],
+  "protect_spans": [
+    {
+      "key": "tc.research_page.ELDRITCHMAJOR.1",
+      "start": 56,
+      "end": 74,
+      "sha256": "8e4d873064c0b6fded47a179c4d7bc7f7219622bf984e1146f6c84fef28d7fc5"
+    }
+  ]
+}

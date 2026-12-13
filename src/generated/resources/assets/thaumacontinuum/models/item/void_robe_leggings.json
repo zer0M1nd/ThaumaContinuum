@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "thaumacontinuum:item/voidrobelegsover",
+    "layer1": "thaumacontinuum:item/voidrobelegs"
+  }
+}

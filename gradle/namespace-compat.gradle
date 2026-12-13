@@ -1,0 +1,19 @@
+// Forge resolves hard dependencies before it loads game mods. A Jar-in-Jar language
+// provider runs in the plugin layer during that earlier part of discovery.
+def namespaceBootstrap = sourceSets.create('namespaceBootstrap') {
+    compileClasspath += sourceSets.main.compileClasspath
+}
+def bootstrapJar = tasks.register('namespaceBootstrapJar', Jar) {
+    from namespaceBootstrap.output
+    from('src/main/resources') { include 'META-INF/thauma-continuum/namespaces.properties' }
+    archiveFileName = 'namespace-compat.jar'
+    destinationDirectory = layout.buildDirectory.dir('namespace-bootstrap')
+    manifest.attributes('FMLModType':'LANGPROVIDER', 'Automatic-Module-Name':'me.zer0m1nd.thaumacont.base.namespacebootstrap',
+            'Implementation-Version':'1.0', 'Specification-Version':'1.0')
+}
+tasks.named('processResources') {
+    from(bootstrapJar) { into 'META-INF/jarjar' }
+}
+tasks.named('sourcesJar') {
+    from('src/namespaceBootstrap') { into 'namespaceBootstrap' }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "thaumacontinuum:item/clothboots",
+    "layer1": "thaumacontinuum:item/clothbootsover"
+  }
+}

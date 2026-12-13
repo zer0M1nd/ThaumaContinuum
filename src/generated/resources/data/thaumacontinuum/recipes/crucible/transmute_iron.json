@@ -1,0 +1,15 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "metallum": 2
+  },
+  "catalyst": {
+    "tag": "forge:nuggets/iron"
+  },
+  "legacy_order": 29,
+  "research": "TRANSIRON",
+  "result": {
+    "count": 3,
+    "item": "minecraft:iron_nugget"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "west": {
+          "texture": "#all"
+        }
+      },
+      "from": [
+        15.92,
+        0,
+        0
+      ],
+      "to": [
+        15.92,
+        16,
+        16
+      ]
+    }
+  ],
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "all": "thaumacontinuum:block/taint_fibres",
+    "particle": "thaumacontinuum:block/taint_fibres"
+  }
+}

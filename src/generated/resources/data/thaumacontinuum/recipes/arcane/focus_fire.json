@@ -1,0 +1,28 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "#": {
+      "item": "minecraft:fire_charge"
+    },
+    "C": {
+      "item": "thaumacontinuum:fire_shard"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    }
+  },
+  "pattern": [
+    "CQC",
+    "Q#Q",
+    "CQC"
+  ],
+  "research": "FOCUSFIRE",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:focus_fire"
+  },
+  "vis": {
+    "ignis": 20,
+    "perditio": 10
+  }
+}

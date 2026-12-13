@@ -1,0 +1,15 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "praecantatio": 4
+  },
+  "catalyst": {
+    "item": "minecraft:iron_ingot"
+  },
+  "legacy_order": 8,
+  "research": "THAUMIUM",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:thaumium_ingot"
+  }
+}

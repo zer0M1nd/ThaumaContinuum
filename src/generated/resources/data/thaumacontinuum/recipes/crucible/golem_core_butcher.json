@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "bestia": 5,
+    "corpus": 5
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:golem_core_guard"
+  },
+  "legacy_order": 47,
+  "research": "COREBUTCHER",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_core_butcher"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "metallum": 2,
+    "permutatio": 1
+  },
+  "catalyst": {
+    "tag": "forge:nuggets/copper"
+  },
+  "legacy_order": 31,
+  "research": "TRANSCOPPER",
+  "result": {
+    "count": 3,
+    "item": "thaumacontinuum:copper_nugget"
+  }
+}

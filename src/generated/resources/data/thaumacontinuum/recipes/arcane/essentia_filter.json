@@ -1,0 +1,20 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:essentia_tube"
+    },
+    {
+      "item": "thaumacontinuum:vis_filter"
+    }
+  ],
+  "mode": "shapeless",
+  "research": "TUBEFILTER",
+  "result": {
+    "item": "thaumacontinuum:essentia_filter"
+  },
+  "vis": {
+    "aqua": 5,
+    "ordo": 16
+  }
+}

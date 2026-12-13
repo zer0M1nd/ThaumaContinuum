@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "model": "thaumacontinuum:item/golem_straw_1",
+      "predicate": {
+        "thaumacontinuum:golem_configuration": 1.0
+      }
+    },
+    {
+      "model": "thaumacontinuum:item/golem_straw_2",
+      "predicate": {
+        "thaumacontinuum:golem_configuration": 2.0
+      }
+    },
+    {
+      "model": "thaumacontinuum:item/golem_straw_3",
+      "predicate": {
+        "thaumacontinuum:golem_configuration": 3.0
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "thaumacontinuum:item/golem_straw"
+  }
+}

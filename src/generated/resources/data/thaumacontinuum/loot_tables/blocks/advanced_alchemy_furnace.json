@@ -1,0 +1,101 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "thaumacontinuum:advanced_alchemy_furnace",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "part": "0"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:alchemy_furnace"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "thaumacontinuum:advanced_alchemy_furnace",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "part": "1"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:advanced_alchemical_construct"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "thaumacontinuum:advanced_alchemy_furnace",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "part": "2"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:alembic"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "thaumacontinuum:advanced_alchemy_furnace",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "part": "3"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:alchemical_construct"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "thaumacontinuum:advanced_alchemy_furnace",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "part": "4"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:advanced_alchemical_construct"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "thaumacontinuum:blocks/advanced_alchemy_furnace"
+}

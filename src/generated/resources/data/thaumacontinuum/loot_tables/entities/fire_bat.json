@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "thaumacontinuum:entity_state",
+          "state": "not_summoned"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 2,
+                "min": 0
+              },
+              "function": "minecraft:set_count"
+            },
+            {
+              "add": true,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": {
+                  "type": "thaumacontinuum:looting",
+                  "base": 0.0,
+                  "multiplier": 1.0
+                },
+                "min": 0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:gunpowder"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

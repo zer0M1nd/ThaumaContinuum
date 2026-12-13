@@ -1,0 +1,17 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "mortuus": 32,
+    "perditio": 32,
+    "venenum": 32
+  },
+  "catalyst": {
+    "item": "minecraft:bucket"
+  },
+  "legacy_order": 30,
+  "research": "LIQUIDDEATH",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:liquid_death_bucket"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "thaumacontinuum:infernal_bonus",
+  "base_count": 0,
+  "ingredient": {
+    "tag": "forge:ores/iron"
+  },
+  "legacy_order": 101,
+  "result": {
+    "item": "minecraft:iron_nugget"
+  }
+}

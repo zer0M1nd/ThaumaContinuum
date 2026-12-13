@@ -1,0 +1,59 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "alienis": 16,
+    "instrumentum": 24,
+    "lucrum": 16,
+    "perditio": 16,
+    "perfodio": 24,
+    "telum": 16,
+    "vacuos": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:primordial_pearl"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:primal_charm"
+      }
+    },
+    {
+      "damage": -1,
+      "ingredient": {
+        "item": "thaumacontinuum:void_pickaxe"
+      }
+    },
+    {
+      "damage": -1,
+      "ingredient": {
+        "item": "thaumacontinuum:void_shovel"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:primal_charm"
+      }
+    },
+    {
+      "damage": -1,
+      "ingredient": {
+        "item": "thaumacontinuum:elemental_pickaxe"
+      }
+    },
+    {
+      "damage": -1,
+      "ingredient": {
+        "item": "thaumacontinuum:elemental_shovel"
+      }
+    }
+  ],
+  "instability": 6,
+  "legacy_order": 5,
+  "research": "PRIMALCRUSHER",
+  "result": {
+    "item": "thaumacontinuum:primal_crusher"
+  }
+}

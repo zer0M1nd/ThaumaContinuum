@@ -1,0 +1,27 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "A": {
+      "item": "thaumacontinuum:fire_shard"
+    },
+    "B": {
+      "item": "thaumacontinuum:order_shard"
+    },
+    "S": {
+      "item": "thaumacontinuum:arcane_stone_bricks"
+    }
+  },
+  "pattern": [
+    "SAS",
+    "SBS"
+  ],
+  "research": "PAVEWARD",
+  "result": {
+    "count": 4,
+    "item": "thaumacontinuum:warding_paving_stone"
+  },
+  "vis": {
+    "ignis": 10,
+    "ordo": 10
+  }
+}

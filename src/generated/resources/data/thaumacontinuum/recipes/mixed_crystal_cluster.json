@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:air_shard"
+    },
+    {
+      "item": "thaumacontinuum:fire_shard"
+    },
+    {
+      "item": "thaumacontinuum:water_shard"
+    },
+    {
+      "item": "thaumacontinuum:earth_shard"
+    },
+    {
+      "item": "thaumacontinuum:order_shard"
+    },
+    {
+      "item": "thaumacontinuum:entropy_shard"
+    }
+  ],
+  "result": {
+    "item": "thaumacontinuum:mixed_crystal_cluster"
+  }
+}

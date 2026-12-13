@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "gelum": 1,
+    "ordo": 1
+  },
+  "catalyst": {
+    "item": "minecraft:snow_block"
+  },
+  "legacy_order": 19,
+  "research": "ALCHEMICALMANUFACTURE",
+  "result": {
+    "count": 1,
+    "item": "minecraft:ice"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "thaumacontinuum:block/storage_chest_right",
+  "textures": {
+    "planks": "thaumacontinuum:block/thaumium_chest_planks",
+    "band": "thaumacontinuum:block/thaumium_chest_band",
+    "clasp": "thaumacontinuum:block/thaumium_chest_clasp"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "aqua": 8,
+    "iter": 8,
+    "permutatio": 8
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:mirrored_glass"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:ender_pearl"
+      }
+    }
+  ],
+  "instability": 2,
+  "legacy_order": 42,
+  "research": "MIRRORESSENTIA",
+  "result": {
+    "item": "thaumacontinuum:essentia_mirror"
+  }
+}

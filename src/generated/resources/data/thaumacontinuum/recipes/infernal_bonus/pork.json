@@ -1,0 +1,11 @@
+{
+  "type": "thaumacontinuum:infernal_bonus",
+  "base_count": 0,
+  "ingredient": {
+    "item": "minecraft:porkchop"
+  },
+  "legacy_order": 6,
+  "result": {
+    "item": "thaumacontinuum:pork_nugget"
+  }
+}

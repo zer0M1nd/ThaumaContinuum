@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "thaumacontinuum:inventory",
+          "chance": 0.5,
+          "divisor": 2,
+          "minimum": 1,
+          "result": {
+            "item": "thaumacontinuum:essence_crystal"
+          },
+          "source": "entity_aspects"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

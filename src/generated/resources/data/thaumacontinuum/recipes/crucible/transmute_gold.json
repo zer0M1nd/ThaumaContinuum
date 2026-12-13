@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "lucrum": 1,
+    "metallum": 2
+  },
+  "catalyst": {
+    "item": "minecraft:gold_nugget"
+  },
+  "legacy_order": 30,
+  "research": "TRANSGOLD",
+  "result": {
+    "count": 3,
+    "item": "minecraft:gold_nugget"
+  }
+}

@@ -1,0 +1,1707 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "items": [
+        "minecraft:angler_pottery_sherd",
+        "minecraft:archer_pottery_sherd",
+        "minecraft:arms_up_pottery_sherd",
+        "minecraft:blade_pottery_sherd",
+        "minecraft:brewer_pottery_sherd",
+        "minecraft:burn_pottery_sherd",
+        "minecraft:danger_pottery_sherd",
+        "minecraft:explorer_pottery_sherd",
+        "minecraft:friend_pottery_sherd",
+        "minecraft:heart_pottery_sherd",
+        "minecraft:heartbreak_pottery_sherd",
+        "minecraft:howl_pottery_sherd",
+        "minecraft:miner_pottery_sherd",
+        "minecraft:mourner_pottery_sherd",
+        "minecraft:plenty_pottery_sherd",
+        "minecraft:prize_pottery_sherd",
+        "minecraft:sheaf_pottery_sherd",
+        "minecraft:shelter_pottery_sherd",
+        "minecraft:skull_pottery_sherd",
+        "minecraft:snort_pottery_sherd"
+      ],
+      "aspects": [
+        {
+          "aspect": "cognitio",
+          "amount": 2
+        },
+        {
+          "aspect": "ignis",
+          "amount": 1
+        },
+        {
+          "aspect": "sensus",
+          "amount": 1
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:axolotl_bucket"
+      ],
+      "aspects": [
+        {
+          "aspect": "aqua",
+          "amount": 3
+        },
+        {
+          "aspect": "bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "sano",
+          "amount": 2
+        },
+        {
+          "aspect": "victus",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:barrier"
+      ],
+      "aspects": [
+        {
+          "aspect": "ordo",
+          "amount": 8
+        },
+        {
+          "aspect": "tutamen",
+          "amount": 8
+        },
+        {
+          "aspect": "vacuos",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:black_bed",
+        "minecraft:blue_bed",
+        "minecraft:brown_bed",
+        "minecraft:cyan_bed",
+        "minecraft:gray_bed",
+        "minecraft:green_bed",
+        "minecraft:light_blue_bed",
+        "minecraft:light_gray_bed",
+        "minecraft:lime_bed",
+        "minecraft:magenta_bed",
+        "minecraft:orange_bed",
+        "minecraft:pink_bed",
+        "minecraft:purple_bed",
+        "minecraft:white_bed",
+        "minecraft:yellow_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "arbor",
+          "amount": 3
+        },
+        {
+          "aspect": "bestia",
+          "amount": 2
+        },
+        {
+          "aspect": "pannus",
+          "amount": 4
+        },
+        {
+          "aspect": "sensus",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:black_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:blue_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:brown_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:chain_command_block"
+      ],
+      "aspects": [
+        {
+          "aspect": "cognitio",
+          "amount": 8
+        },
+        {
+          "aspect": "machina",
+          "amount": 8
+        },
+        {
+          "aspect": "motus",
+          "amount": 4
+        },
+        {
+          "aspect": "ordo",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:coast_armor_trim_smithing_template",
+        "minecraft:dune_armor_trim_smithing_template",
+        "minecraft:eye_armor_trim_smithing_template",
+        "minecraft:host_armor_trim_smithing_template",
+        "minecraft:raiser_armor_trim_smithing_template",
+        "minecraft:rib_armor_trim_smithing_template",
+        "minecraft:sentry_armor_trim_smithing_template",
+        "minecraft:shaper_armor_trim_smithing_template",
+        "minecraft:silence_armor_trim_smithing_template",
+        "minecraft:snout_armor_trim_smithing_template",
+        "minecraft:spire_armor_trim_smithing_template",
+        "minecraft:tide_armor_trim_smithing_template",
+        "minecraft:vex_armor_trim_smithing_template",
+        "minecraft:ward_armor_trim_smithing_template",
+        "minecraft:wayfinder_armor_trim_smithing_template",
+        "minecraft:wild_armor_trim_smithing_template"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "lucrum",
+          "amount": 3
+        },
+        {
+          "aspect": "sensus",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:cod_bucket",
+        "minecraft:salmon_bucket"
+      ],
+      "aspects": [
+        {
+          "aspect": "aqua",
+          "amount": 3
+        },
+        {
+          "aspect": "bestia",
+          "amount": 2
+        },
+        {
+          "aspect": "fames",
+          "amount": 2
+        },
+        {
+          "aspect": "metallum",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:command_block"
+      ],
+      "aspects": [
+        {
+          "aspect": "cognitio",
+          "amount": 8
+        },
+        {
+          "aspect": "machina",
+          "amount": 8
+        },
+        {
+          "aspect": "ordo",
+          "amount": 8
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:comparator"
+      ],
+      "aspects": [
+        {
+          "aspect": "machina",
+          "amount": 2
+        },
+        {
+          "aspect": "ordo",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:cyan_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:debug_stick"
+      ],
+      "aspects": [
+        {
+          "aspect": "instrumentum",
+          "amount": 8
+        },
+        {
+          "aspect": "ordo",
+          "amount": 8
+        },
+        {
+          "aspect": "permutatio",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:ender_eye"
+      ],
+      "aspects": [
+        {
+          "aspect": "alienis",
+          "amount": 4
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:gray_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:green_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:jigsaw"
+      ],
+      "aspects": [
+        {
+          "aspect": "cognitio",
+          "amount": 4
+        },
+        {
+          "aspect": "fabrico",
+          "amount": 8
+        },
+        {
+          "aspect": "ordo",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:lead"
+      ],
+      "aspects": [
+        {
+          "aspect": "bestia",
+          "amount": 2
+        },
+        {
+          "aspect": "limus",
+          "amount": 1
+        },
+        {
+          "aspect": "pannus",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:light"
+      ],
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 4
+        },
+        {
+          "aspect": "lux",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:light_blue_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:light_gray_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:lime_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:magenta_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:netherite_upgrade_smithing_template"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 4
+        },
+        {
+          "aspect": "ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "lucrum",
+          "amount": 4
+        },
+        {
+          "aspect": "terra",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:orange_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:pink_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:pufferfish_bucket"
+      ],
+      "aspects": [
+        {
+          "aspect": "aqua",
+          "amount": 3
+        },
+        {
+          "aspect": "bestia",
+          "amount": 2
+        },
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "venenum",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:purple_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:red_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:repeating_command_block"
+      ],
+      "aspects": [
+        {
+          "aspect": "cognitio",
+          "amount": 8
+        },
+        {
+          "aspect": "machina",
+          "amount": 8
+        },
+        {
+          "aspect": "ordo",
+          "amount": 8
+        },
+        {
+          "aspect": "potentia",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:sculk_catalyst"
+      ],
+      "aspects": [
+        {
+          "aspect": "exanimis",
+          "amount": 2
+        },
+        {
+          "aspect": "sensus",
+          "amount": 4
+        },
+        {
+          "aspect": "spiritus",
+          "amount": 4
+        },
+        {
+          "aspect": "tenebrae",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:structure_block"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 8
+        },
+        {
+          "aspect": "iter",
+          "amount": 4
+        },
+        {
+          "aspect": "ordo",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:structure_void"
+      ],
+      "aspects": [
+        {
+          "aspect": "ordo",
+          "amount": 4
+        },
+        {
+          "aspect": "vacuos",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:sugar"
+      ],
+      "aspects": [
+        {
+          "aspect": "aer",
+          "amount": 1
+        },
+        {
+          "aspect": "aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "fames",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:tadpole_bucket"
+      ],
+      "aspects": [
+        {
+          "aspect": "aqua",
+          "amount": 3
+        },
+        {
+          "aspect": "bestia",
+          "amount": 2
+        },
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "victus",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:tropical_fish_bucket"
+      ],
+      "aspects": [
+        {
+          "aspect": "aqua",
+          "amount": 3
+        },
+        {
+          "aspect": "bestia",
+          "amount": 2
+        },
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "sensus",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:white_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "minecraft:yellow_bed"
+      ],
+      "aspects": [
+        {
+          "aspect": "fabrico",
+          "amount": 3
+        },
+        {
+          "aspect": "pannus",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:arcane_stone_slab"
+      ],
+      "aspects": [
+        {
+          "aspect": "ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "terra",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:aura_node"
+      ],
+      "aspects": [
+        {
+          "aspect": "auram",
+          "amount": 8
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:crimson_sword"
+      ],
+      "aspects": [
+        {
+          "aspect": "ignis",
+          "amount": 2
+        },
+        {
+          "aspect": "metallum",
+          "amount": 4
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 3
+        },
+        {
+          "aspect": "telum",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:discovery"
+      ],
+      "aspects": [
+        {
+          "aspect": "auram",
+          "amount": 2
+        },
+        {
+          "aspect": "cognitio",
+          "amount": 4
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:earth_ring"
+      ],
+      "aspects": [
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:eldritch_crust"
+      ],
+      "aspects": [
+        {
+          "aspect": "alienis",
+          "amount": 2
+        },
+        {
+          "aspect": "tenebrae",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:eldritch_crystal"
+      ],
+      "aspects": [
+        {
+          "aspect": "alienis",
+          "amount": 4
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 4
+        },
+        {
+          "aspect": "vitreus",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:eldritch_pedestal_stone"
+      ],
+      "aspects": [
+        {
+          "aspect": "alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "tenebrae",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:eldritch_slab"
+      ],
+      "aspects": [
+        {
+          "aspect": "alienis",
+          "amount": 1
+        },
+        {
+          "aspect": "tenebrae",
+          "amount": 1
+        },
+        {
+          "aspect": "terra",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:eldritch_stairs",
+        "thaumacontinuum:eldritch_stone_nonspawning"
+      ],
+      "aspects": [
+        {
+          "aspect": "alienis",
+          "amount": 2
+        },
+        {
+          "aspect": "tenebrae",
+          "amount": 1
+        },
+        {
+          "aspect": "terra",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:entropy_ring"
+      ],
+      "aspects": [
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "perditio",
+          "amount": 4
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:essence_crystal"
+      ],
+      "aspects": []
+    },
+    {
+      "items": [
+        "thaumacontinuum:empty_phial",
+        "thaumacontinuum:essentia_phial"
+      ],
+      "aspects": [
+        { "aspect": "vitreus", "amount": 1 }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:essentia_jar",
+        "thaumacontinuum:filled_essentia_jar"
+      ],
+      "aspects": [
+        { "aspect": "vitreus", "amount": 5 },
+        { "aspect": "vacuos", "amount": 1 }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:void_jar",
+        "thaumacontinuum:filled_void_jar"
+      ],
+      "aspects": [
+        { "aspect": "vitreus", "amount": 5 },
+        { "aspect": "vacuos", "amount": 2 }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:essentia_tube"
+      ],
+      "aspects": [
+        {
+          "aspect": "aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "metallum",
+          "amount": 2
+        },
+        {
+          "aspect": "motus",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:fire_ring"
+      ],
+      "aspects": [
+        {
+          "aspect": "ignis",
+          "amount": 4
+        },
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:legacy_brain"
+      ],
+      "aspects": [
+        {
+          "aspect": "cognitio",
+          "amount": 4
+        },
+        {
+          "aspect": "corpus",
+          "amount": 2
+        },
+        {
+          "aspect": "exanimis",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:lesser_vis_amulet"
+      ],
+      "aspects": [
+        {
+          "aspect": "auram",
+          "amount": 2
+        },
+        {
+          "aspect": "lucrum",
+          "amount": 2
+        },
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:liquid_death"
+      ],
+      "aspects": [
+        {
+          "aspect": "aqua",
+          "amount": 2
+        },
+        {
+          "aspect": "mortuus",
+          "amount": 4
+        },
+        {
+          "aspect": "perditio",
+          "amount": 2
+        },
+        {
+          "aspect": "venenum",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:loot_crate_0"
+      ],
+      "aspects": [
+        {
+          "aspect": "arbor",
+          "amount": 3
+        },
+        {
+          "aspect": "lucrum",
+          "amount": 2
+        },
+        {
+          "aspect": "vacuos",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:loot_crate_1"
+      ],
+      "aspects": [
+        {
+          "aspect": "arbor",
+          "amount": 3
+        },
+        {
+          "aspect": "lucrum",
+          "amount": 4
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 1
+        },
+        {
+          "aspect": "vacuos",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:loot_crate_2"
+      ],
+      "aspects": [
+        {
+          "aspect": "arbor",
+          "amount": 3
+        },
+        {
+          "aspect": "lucrum",
+          "amount": 6
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        },
+        {
+          "aspect": "vacuos",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:loot_urn_0"
+      ],
+      "aspects": [
+        {
+          "aspect": "lucrum",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 3
+        },
+        {
+          "aspect": "vacuos",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:loot_urn_1"
+      ],
+      "aspects": [
+        {
+          "aspect": "lucrum",
+          "amount": 4
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 1
+        },
+        {
+          "aspect": "terra",
+          "amount": 3
+        },
+        {
+          "aspect": "vacuos",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:loot_urn_2"
+      ],
+      "aspects": [
+        {
+          "aspect": "lucrum",
+          "amount": 6
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 3
+        },
+        {
+          "aspect": "vacuos",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:magic_box"
+      ],
+      "aspects": [
+        {
+          "aspect": "arbor",
+          "amount": 3
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        },
+        {
+          "aspect": "vacuos",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:mana_bean"
+      ],
+      "aspects": []
+    },
+    {
+      "items": [
+        "thaumacontinuum:node_jar"
+      ],
+      "aspects": [
+        {
+          "aspect": "arbor",
+          "amount": 1
+        },
+        {
+          "aspect": "auram",
+          "amount": 4
+        },
+        {
+          "aspect": "vitreus",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:obelisk_placer"
+      ],
+      "aspects": [
+        {
+          "aspect": "alienis",
+          "amount": 4
+        },
+        {
+          "aspect": "tenebrae",
+          "amount": 4
+        },
+        {
+          "aspect": "terra",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:obsidian_node_totem"
+      ],
+      "aspects": [
+        {
+          "aspect": "auram",
+          "amount": 4
+        },
+        {
+          "aspect": "ignis",
+          "amount": 2
+        },
+        {
+          "aspect": "tenebrae",
+          "amount": 3
+        },
+        {
+          "aspect": "terra",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:order_ring"
+      ],
+      "aspects": [
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "ordo",
+          "amount": 4
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:primal_arrow_earth"
+      ],
+      "aspects": [
+        {
+          "aspect": "telum",
+          "amount": 2
+        },
+        {
+          "aspect": "terra",
+          "amount": 3
+        },
+        {
+          "aspect": "volatus",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:primal_arrow_entropy"
+      ],
+      "aspects": [
+        {
+          "aspect": "perditio",
+          "amount": 3
+        },
+        {
+          "aspect": "telum",
+          "amount": 2
+        },
+        {
+          "aspect": "volatus",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:primal_arrow_fire"
+      ],
+      "aspects": [
+        {
+          "aspect": "ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "telum",
+          "amount": 2
+        },
+        {
+          "aspect": "volatus",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:primal_arrow_order"
+      ],
+      "aspects": [
+        {
+          "aspect": "ordo",
+          "amount": 3
+        },
+        {
+          "aspect": "telum",
+          "amount": 2
+        },
+        {
+          "aspect": "volatus",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:primal_arrow_water"
+      ],
+      "aspects": [
+        {
+          "aspect": "aqua",
+          "amount": 3
+        },
+        {
+          "aspect": "telum",
+          "amount": 2
+        },
+        {
+          "aspect": "volatus",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:purifying_water"
+      ],
+      "aspects": [
+        {
+          "aspect": "aqua",
+          "amount": 4
+        },
+        {
+          "aspect": "ordo",
+          "amount": 2
+        },
+        {
+          "aspect": "sano",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:purifying_water_bucket"
+      ],
+      "aspects": [
+        {
+          "aspect": "aqua",
+          "amount": 4
+        },
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "ordo",
+          "amount": 2
+        },
+        {
+          "aspect": "sano",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:research_notes"
+      ],
+      "aspects": [
+        {
+          "aspect": "cognitio",
+          "amount": 4
+        },
+        {
+          "aspect": "pannus",
+          "amount": 1
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:runic_ring_lesser"
+      ],
+      "aspects": [
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 3
+        },
+        {
+          "aspect": "tutamen",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:silverwood_node_log"
+      ],
+      "aspects": [
+        {
+          "aspect": "arbor",
+          "amount": 4
+        },
+        {
+          "aspect": "auram",
+          "amount": 4
+        },
+        {
+          "aspect": "ordo",
+          "amount": 2
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:taint_hive_spawn_egg"
+      ],
+      "aspects": [
+        {
+          "aspect": "bestia",
+          "amount": 2
+        },
+        {
+          "aspect": "victus",
+          "amount": 2
+        },
+        {
+          "aspect": "vitium",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:taint_swarm_spawn_egg"
+      ],
+      "aspects": [
+        {
+          "aspect": "bestia",
+          "amount": 2
+        },
+        {
+          "aspect": "victus",
+          "amount": 2
+        },
+        {
+          "aspect": "vitium",
+          "amount": 3
+        },
+        {
+          "aspect": "volatus",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:tainted_chicken_spawn_egg",
+        "thaumacontinuum:tainted_cow_spawn_egg",
+        "thaumacontinuum:tainted_pig_spawn_egg",
+        "thaumacontinuum:tainted_sheep_spawn_egg"
+      ],
+      "aspects": [
+        {
+          "aspect": "bestia",
+          "amount": 2
+        },
+        {
+          "aspect": "victus",
+          "amount": 2
+        },
+        {
+          "aspect": "vitium",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:tainted_creeper_spawn_egg"
+      ],
+      "aspects": [
+        {
+          "aspect": "ignis",
+          "amount": 2
+        },
+        {
+          "aspect": "perditio",
+          "amount": 3
+        },
+        {
+          "aspect": "victus",
+          "amount": 2
+        },
+        {
+          "aspect": "vitium",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:tainted_villager_spawn_egg"
+      ],
+      "aspects": [
+        {
+          "aspect": "humanus",
+          "amount": 2
+        },
+        {
+          "aspect": "victus",
+          "amount": 2
+        },
+        {
+          "aspect": "vitium",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:wand_cap_copper"
+      ],
+      "aspects": [
+        {
+          "aspect": "instrumentum",
+          "amount": 1
+        },
+        {
+          "aspect": "metallum",
+          "amount": 4
+        },
+        {
+          "aspect": "permutatio",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:warded_glass"
+      ],
+      "aspects": [
+        {
+          "aspect": "ordo",
+          "amount": 2
+        },
+        {
+          "aspect": "tutamen",
+          "amount": 4
+        },
+        {
+          "aspect": "vitreus",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "items": [
+        "thaumacontinuum:water_ring"
+      ],
+      "aspects": [
+        {
+          "aspect": "aqua",
+          "amount": 4
+        },
+        {
+          "aspect": "metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "praecantatio",
+          "amount": 2
+        }
+      ]
+    }
+  ]
+}

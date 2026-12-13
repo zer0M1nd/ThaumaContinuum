@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "fames": 5,
+    "vacuos": 5
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:golem_core_blank"
+  },
+  "legacy_order": 43,
+  "research": "COREFILL",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_core_fill"
+  }
+}

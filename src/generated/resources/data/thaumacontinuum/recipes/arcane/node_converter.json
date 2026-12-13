@@ -1,0 +1,35 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "A": {
+      "item": "thaumacontinuum:nitor"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    },
+    "S": {
+      "item": "thaumacontinuum:node_stabilizer"
+    }
+  },
+  "pattern": [
+    "RCR",
+    "ISI",
+    "RAR"
+  ],
+  "research": "VISPOWER",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:node_converter"
+  },
+  "vis": {
+    "aer": 32,
+    "ignis": 32,
+    "perditio": 32
+  }
+}

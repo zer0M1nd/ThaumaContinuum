@@ -1,0 +1,32 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "alienis": 64,
+    "iter": 16,
+    "tenebrae": 16,
+    "vacuos": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:void_seed"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      }
+    }
+  ],
+  "instability": 5,
+  "legacy_order": 41,
+  "research": "OCULUS",
+  "result": {
+    "item": "thaumacontinuum:eldritch_eye"
+  }
+}

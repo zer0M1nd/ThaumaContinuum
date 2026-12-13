@@ -1,0 +1,67 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "iter": 16,
+    "machina": 32,
+    "potentia": 32,
+    "volatus": 32
+  },
+  "center": {
+    "ingredient": {
+      "item": "minecraft:leather_chestplate"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:greatwood_planks"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:greatwood_planks"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:comparator"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      }
+    }
+  ],
+  "instability": 6,
+  "legacy_order": 28,
+  "research": "HOVERHARNESS",
+  "result": {
+    "item": "thaumacontinuum:hover_harness"
+  }
+}

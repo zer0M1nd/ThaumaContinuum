@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "categories": [
+    {
+      "key": "ALCHEMY",
+      "icon": "thaumacontinuum:textures/misc/r_crucible.png",
+      "background": "thaumacontinuum:textures/gui/gui_researchback.png",
+      "research": [
+        {
+          "key": "CHAOSMATRIX",
+          "category": "ALCHEMY",
+          "displayColumn": 12,
+          "displayRow": 0,
+          "complexity": 2,
+          "aspects": [
+            {
+              "aspect": "perditio",
+              "amount": 4
+            },
+            {
+              "aspect": "cognitio",
+              "amount": 4
+            },
+            {
+              "aspect": "machina",
+              "amount": 4
+            }
+          ],
+          "parents": [
+            "CENTRIFUGE"
+          ],
+          "isSecondary": true,
+          "pageCount": 2,
+          "icon_item": {
+            "item": "thaumacontinuum:chaos_matrix",
+            "count": 1,
+            "metadata": 0
+          }
+        }
+      ]
+    }
+  ]
+}

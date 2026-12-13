@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumacont_bases:void_block",
+      "required": false
+    },
+    {
+      "id": "thaumacont_gadgets:void_metal_block",
+      "required": false
+    },
+    {
+      "id": "thaumacont_omniverse:void_block",
+      "required": false
+    }
+  ]
+}

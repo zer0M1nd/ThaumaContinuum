@@ -1,0 +1,41 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "aer": 8,
+    "motus": 8,
+    "potentia": 8
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:thaumium_sword"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:air_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:diamond"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:greatwood_log"
+      }
+    }
+  ],
+  "instability": 1,
+  "legacy_order": 20,
+  "research": "ELEMENTALSWORD",
+  "result": {
+    "item": "thaumacontinuum:elemental_sword"
+  }
+}

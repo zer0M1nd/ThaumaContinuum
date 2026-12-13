@@ -1,0 +1,42 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "fames": 16,
+    "lucrum": 16,
+    "permutatio": 16,
+    "vacuos": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:zombie_brain"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:golem_core_fill"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:comparator"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:golem_core_empty"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:paper"
+      }
+    }
+  ],
+  "instability": 3,
+  "legacy_order": 16,
+  "research": "CORESORTING",
+  "result": {
+    "item": "thaumacontinuum:golem_core_sorting"
+  }
+}

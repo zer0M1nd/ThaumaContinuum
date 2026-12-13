@@ -1,0 +1,31 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "F": {
+      "item": "thaumacontinuum:vis_filter"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "FIG",
+    "IBI",
+    "I I"
+  ],
+  "research": "DISTILESSENTIA",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:alembic"
+  },
+  "vis": {
+    "aer": 5,
+    "aqua": 5
+  }
+}

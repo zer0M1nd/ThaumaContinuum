@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "thaumacontinuum:chicken_nugget"
+    },
+    {
+      "item": "thaumacontinuum:beef_nugget"
+    },
+    {
+      "item": "thaumacontinuum:fish_nugget"
+    }
+  ],
+  "result": {
+    "item": "thaumacontinuum:triple_meat_treat"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "ignis": 8,
+    "praecantatio": 4,
+    "telum": 4
+  },
+  "base_xp": 6,
+  "components": [
+    {
+      "ingredient": {
+        "item": "minecraft:bow"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    }
+  ],
+  "enchantment": "minecraft:flame",
+  "instability": 3,
+  "legacy_order": 91,
+  "research": "INFUSIONENCHANTMENT"
+}

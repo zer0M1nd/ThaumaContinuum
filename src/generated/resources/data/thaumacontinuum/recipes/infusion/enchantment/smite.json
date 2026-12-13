@@ -1,0 +1,30 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "exanimis": 4,
+    "praecantatio": 4,
+    "telum": 4
+  },
+  "base_xp": 1,
+  "components": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_sword"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:salis_mundus"
+      }
+    }
+  ],
+  "enchantment": "minecraft:smite",
+  "instability": 2,
+  "legacy_order": 80,
+  "research": "INFUSIONENCHANTMENT"
+}

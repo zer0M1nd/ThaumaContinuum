@@ -1,0 +1,15 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "metallum": 8
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:void_seed"
+  },
+  "legacy_order": 9,
+  "research": "VOIDMETAL",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:void_ingot"
+  }
+}

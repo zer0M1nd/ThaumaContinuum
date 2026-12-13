@@ -1,0 +1,17 @@
+{
+  "loop_production": true,
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "aqua": 2,
+    "sensus": 2
+  },
+  "catalyst": {
+    "tag": "thaumacontinuum:inks"
+  },
+  "legacy_order": 16,
+  "research": "ALCHEMICALDUPLICATION",
+  "result": {
+    "count": 2,
+    "item": "minecraft:ink_sac"
+  }
+}

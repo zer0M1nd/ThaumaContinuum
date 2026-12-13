@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "praecantatio": 8,
+    "vitium": 8
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:essentia_phial"
+  },
+  "legacy_order": 33,
+  "research": "BOTTLETAINT",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:taint_bottle"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "A": {
+      "item": "minecraft:golden_axe"
+    },
+    "P": {
+      "item": "minecraft:golden_pickaxe"
+    },
+    "S": {
+      "item": "thaumacontinuum:thaumometer"
+    },
+    "T": {
+      "item": "thaumacontinuum:table"
+    }
+  },
+  "pattern": [
+    " S ",
+    "ATP"
+  ],
+  "research": "DECONSTRUCTOR",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:deconstruction_table"
+  },
+  "undamaged": [
+    "minecraft:golden_axe",
+    "minecraft:golden_pickaxe"
+  ],
+  "vis": {
+    "perditio": 20
+  }
+}

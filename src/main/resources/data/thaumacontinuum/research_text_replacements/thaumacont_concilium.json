@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "id": "thaumacont_concilium:lithographer_unit",
+      "research": "thaumacont_concilium:LITHOGRAPHER",
+      "kind": "continuation",
+      "provider": "thaumacont_concilium",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘议会",
+          "en_us": "Thaumic Concilium"
+        }
+      },
+      "keys": [
+        "entry.lithographer.second"
+      ],
+      "translations": {
+        "en_us": {
+          "find": "32 fractions of Sensus vis",
+          "replace": {
+            "text": " 32 points of Sensus essentia"
+          },
+          "count": 1
+        }
+      }
+    }
+  ]
+}

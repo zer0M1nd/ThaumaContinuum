@@ -1,0 +1,29 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "research": "THAUMIUMCHEST",
+  "pattern": [
+    "IWI",
+    "WCW",
+    "IWI"
+  ],
+  "key": {
+    "I": {
+      "item": "thaumacontinuum:thaumium_ingot"
+    },
+    "W": {
+      "item": "thaumacontinuum:greatwood_planks"
+    },
+    "C": {
+      "tag": "forge:chests/wooden"
+    }
+  },
+  "vis": {
+    "ordo": 10,
+    "terra": 10,
+    "aqua": 5
+  },
+  "result": {
+    "item": "thaumacontinuum:thaumium_chest",
+    "count": 1
+  }
+}

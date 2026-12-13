@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "metallum": 1,
+    "ordo": 1
+  },
+  "catalyst": {
+    "tag": "forge:raw_materials/copper"
+  },
+  "legacy_order": 27,
+  "research": "PURECOPPER",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:copper_cluster"
+  }
+}

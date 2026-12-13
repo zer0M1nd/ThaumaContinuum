@@ -1,0 +1,21 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "N": {
+      "tag": "forge:nuggets/gold"
+    }
+  },
+  "pattern": [
+    "NNN",
+    "N N"
+  ],
+  "research": "CAP_gold",
+  "result": {
+    "item": "thaumacontinuum:wand_cap_gold"
+  },
+  "vis": {
+    "aer": 3,
+    "ignis": 3,
+    "ordo": 3
+  }
+}

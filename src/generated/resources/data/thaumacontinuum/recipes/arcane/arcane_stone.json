@@ -1,0 +1,25 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "C": {
+      "tag": "thaumacontinuum:shards"
+    },
+    "S": {
+      "tag": "forge:stone"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "research": "ARCANESTONE",
+  "result": {
+    "count": 9,
+    "item": "thaumacontinuum:arcane_stone"
+  },
+  "vis": {
+    "ignis": 1,
+    "terra": 1
+  }
+}

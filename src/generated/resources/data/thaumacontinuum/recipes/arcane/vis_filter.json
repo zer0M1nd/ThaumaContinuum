@@ -1,0 +1,23 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "W": {
+      "item": "thaumacontinuum:silverwood_planks"
+    }
+  },
+  "pattern": [
+    "GWG"
+  ],
+  "research": "DISTILESSENTIA",
+  "result": {
+    "count": 2,
+    "item": "thaumacontinuum:vis_filter"
+  },
+  "vis": {
+    "aqua": 5,
+    "ordo": 5
+  }
+}

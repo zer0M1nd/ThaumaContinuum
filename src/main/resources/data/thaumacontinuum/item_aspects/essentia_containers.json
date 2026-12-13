@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "items": ["thaumacont_advanced:ethereal_jar", "thaumacont_technomancy:quantum_jar", "thaumacont_gadomancy:remote_jar", "thaumacont_omniverse:essentia_minecart"],
+      "aspects": [
+        {"aspect": "vitreus", "amount": 5},
+        {"aspect": "vacuos", "amount": 1}
+      ]
+    },
+    {
+      "items": ["thaumacont_gadomancy:extended_node_jar"],
+      "aspects": [
+        {"aspect": "vitreus", "amount": 5},
+        {"aspect": "arbor", "amount": 1},
+        {"aspect": "auram", "amount": 4}
+      ]
+    }
+  ]
+}

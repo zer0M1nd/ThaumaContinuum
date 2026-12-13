@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "thaumacontinuum:travel_paving_stone",
+    "thaumacontinuum:arcane_stone",
+    "thaumacontinuum:arcane_stone_bricks",
+    "thaumacontinuum:arcane_stone_slab",
+    "thaumacontinuum:arcane_stone_stairs"
+  ]
+}

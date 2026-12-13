@@ -1,0 +1,53 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "aqua": 32,
+    "praecantatio": 16,
+    "sano": 32,
+    "tutamen": 16
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:runic_ring"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:balanced_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:water_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:water_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:potion"
+      },
+      "nbt": "{Potion:\"minecraft:long_regeneration\"}"
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:water_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:water_shard"
+      }
+    }
+  ],
+  "instability": 6,
+  "legacy_order": 50,
+  "research": "RUNICHEALING",
+  "result": {
+    "item": "thaumacontinuum:runic_ring_regen"
+  }
+}

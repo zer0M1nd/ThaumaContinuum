@@ -1,0 +1,17 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "humanus": 8,
+    "motus": 8,
+    "spiritus": 8
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:flesh_block"
+  },
+  "legacy_order": 38,
+  "research": "GOLEMFLESH",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_flesh"
+  }
+}

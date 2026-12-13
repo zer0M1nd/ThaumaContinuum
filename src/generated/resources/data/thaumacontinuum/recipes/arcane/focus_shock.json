@@ -1,0 +1,28 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "#": {
+      "item": "minecraft:potato"
+    },
+    "C": {
+      "item": "thaumacontinuum:air_shard"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    }
+  },
+  "pattern": [
+    "CQC",
+    "Q#Q",
+    "CQC"
+  ],
+  "research": "FOCUSSHOCK",
+  "result": {
+    "item": "thaumacontinuum:focus_shock"
+  },
+  "vis": {
+    "aer": 10,
+    "ordo": 10,
+    "perditio": 10
+  }
+}

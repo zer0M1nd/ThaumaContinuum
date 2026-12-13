@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_bars"
+    },
+    "T": {
+      "item": "minecraft:oak_trapdoor"
+    }
+  },
+  "pattern": [
+    "I",
+    "T"
+  ],
+  "result": {
+    "item": "thaumacontinuum:metal_grate"
+  },
+  "show_notification": true
+}

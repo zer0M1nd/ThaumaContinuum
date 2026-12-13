@@ -1,0 +1,15 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "research": "ENTROPICPROCESSING",
+  "legacy_order": 100,
+  "catalyst": {
+    "item": "minecraft:waxed_cut_copper_slab"
+  },
+  "result": {
+    "item": "minecraft:cut_copper_slab",
+    "count": 1
+  },
+  "aspects": {
+    "aqua": 1
+  }
+}

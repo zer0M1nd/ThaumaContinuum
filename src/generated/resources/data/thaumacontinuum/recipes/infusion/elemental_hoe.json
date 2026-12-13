@@ -1,0 +1,41 @@
+{
+  "type": "thaumacontinuum:infusion",
+  "aspects": {
+    "herba": 8,
+    "meto": 8,
+    "terra": 8
+  },
+  "center": {
+    "ingredient": {
+      "item": "thaumacontinuum:thaumium_hoe"
+    }
+  },
+  "components": [
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:order_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:entropy_shard"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:diamond"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "thaumacontinuum:greatwood_log"
+      }
+    }
+  ],
+  "instability": 1,
+  "legacy_order": 23,
+  "research": "ELEMENTALHOE",
+  "result": {
+    "item": "thaumacontinuum:elemental_hoe"
+  }
+}

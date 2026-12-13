@@ -1,0 +1,9 @@
+{
+  "feature": "thaumacontinuum:forest_oak",
+  "placement": [
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    }
+  ]
+}

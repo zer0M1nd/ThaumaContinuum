@@ -1,0 +1,38 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "C": {
+      "item": "thaumacontinuum:alchemical_construct"
+    },
+    "D": {
+      "item": "minecraft:dispenser"
+    },
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "Q": {
+      "item": "thaumacontinuum:balanced_shard"
+    },
+    "T": {
+      "item": "thaumacontinuum:essentia_tube"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "IDI",
+    "QCQ",
+    "WTW"
+  ],
+  "research": "ESSENTIACRYSTAL",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:essentia_crystallizer"
+  },
+  "vis": {
+    "aqua": 5,
+    "ordo": 5,
+    "terra": 15
+  }
+}

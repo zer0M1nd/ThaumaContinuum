@@ -1,0 +1,13 @@
+{
+  "type": "thaumacontinuum:outer_lands",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "thaumacontinuum:outer_lands",
+      "features": false,
+      "lakes": false,
+      "layers": [],
+      "structure_overrides": []
+    }
+  }
+}

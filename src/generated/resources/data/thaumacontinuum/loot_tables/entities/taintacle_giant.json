@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "thaumacontinuum:no_same_entity_nearby",
+          "radius": 48
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumacontinuum:primordial_pearl"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

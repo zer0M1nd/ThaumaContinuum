@@ -1,0 +1,31 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "F": {
+      "item": "thaumacontinuum:vis_filter"
+    },
+    "T": {
+      "item": "thaumacontinuum:essentia_tube"
+    },
+    "V": {
+      "item": "thaumacontinuum:essentia_valve"
+    },
+    "W": {
+      "item": "thaumacontinuum:greatwood_planks"
+    }
+  },
+  "pattern": [
+    "VTF",
+    "TWT",
+    "FTV"
+  ],
+  "research": "DISTILESSENTIA",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:alchemical_construct"
+  },
+  "vis": {
+    "aqua": 5,
+    "ordo": 5
+  }
+}

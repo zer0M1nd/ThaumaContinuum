@@ -1,0 +1,401 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "id": "thaumacont_dyes:breach_fix",
+      "research": "thaumacont_dyes:TD.RUNICARMORUPGRADES",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "破盾升级已修正：无耐久的符文护甲也能触发破盾效果；仍只激活首槽，可右击轮换。属性加成仅在正确穿戴槽生效。",
+          "en_us": "Shield-breach upgrades now work on durability-free runic armor. Only the first slot triggers; right-click to rotate it. Attribute bonuses require the correct armor slot."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:potion_matching",
+      "research": "thaumacont_dyes:TD.RUNICARMORUPGRADES",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "升级材料适配新版：伤害II喷溅药水、力量II与延长再生按真实药水种类匹配。",
+          "en_us": "Upgrade ingredients require the actual modern potions: Splash Harming II, Strength II and extended Regeneration."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:mask_protection",
+      "research": "thaumacont_dyes:TD.MASKEVIL",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "残酷面具已修正：攻击限24格内无遮挡的持续凝视目标，遵守PvP、队伍与攻击保护。",
+          "en_us": "The Mask of Cruelty requires sustained, unobstructed sight within 24 blocks and respects PvP, teams and attack protection."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:modern_banner",
+      "research": "thaumacont_dyes:TD.CRIMSONBANNER",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "血腥旗帜适配新版：用红色原版旗帜、6金粒和5点秩序制作，不再需要已移除的旗帜研究。",
+          "en_us": "Crimson banners use a vanilla red banner, six gold nuggets and five Ordo, without the removed Banners research."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:armor_runicarmor",
+      "research": "thaumacont_dyes:TD.RUNICARMOR",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "护甲适配新版：特殊防护按实际穿戴部位与其他扩展护甲共同结算，支持混穿。",
+          "en_us": "Special armor protection combines contributions from the actual equipped slots, including mixed addon armor."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:armor_enhancedrunicarmor",
+      "research": "thaumacont_dyes:TD.ENHANCEDRUNICARMOR",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "护甲适配新版：特殊防护按实际穿戴部位与其他扩展护甲共同结算，支持混穿。",
+          "en_us": "Special armor protection combines contributions from the actual equipped slots, including mixed addon armor."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:armor_primalrunicarmor",
+      "research": "thaumacont_dyes:TD.PRIMALRUNICARMOR",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "护甲适配新版：特殊防护按实际穿戴部位与其他扩展护甲共同结算，支持混穿。",
+          "en_us": "Special armor protection combines contributions from the actual equipped slots, including mixed addon armor."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:armor_thaumiumrobe",
+      "research": "thaumacont_dyes:TD.THAUMIUMROBE",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "护甲适配新版：特殊防护按实际穿戴部位与其他扩展护甲共同结算，支持混穿。",
+          "en_us": "Special armor protection combines contributions from the actual equipped slots, including mixed addon armor."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:armor_voidrobe",
+      "research": "thaumacont_dyes:TD.VOIDROBE",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "护甲适配新版：特殊防护按实际穿戴部位与其他扩展护甲共同结算，支持混穿。",
+          "en_us": "Special armor protection combines contributions from the actual equipped slots, including mixed addon armor."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:armor_ironfortress",
+      "research": "thaumacont_dyes:TD.IRONFORTRESS",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "护甲适配新版：特殊防护按实际穿戴部位与其他扩展护甲共同结算，支持混穿。",
+          "en_us": "Special armor protection combines contributions from the actual equipped slots, including mixed addon armor."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:armor_dyedfortress",
+      "research": "thaumacont_dyes:TD.DYEDFORTRESS",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "护甲适配新版：特殊防护按实际穿戴部位与其他扩展护甲共同结算，支持混穿。",
+          "en_us": "Special armor protection combines contributions from the actual equipped slots, including mixed addon armor."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:armor_runicgoggles",
+      "research": "thaumacont_dyes:TD.RUNICGOGGLES",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "护甲适配新版：特殊防护按实际穿戴部位与其他扩展护甲共同结算，支持混穿。",
+          "en_us": "Special armor protection combines contributions from the actual equipped slots, including mixed addon armor."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:armor_runicbootstraveller",
+      "research": "thaumacont_dyes:TD.RUNICBOOTSTRAVELLER",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "护甲适配新版：特殊防护按实际穿戴部位与其他扩展护甲共同结算，支持混穿。",
+          "en_us": "Special armor protection combines contributions from the actual equipped slots, including mixed addon armor."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:dye_dyedrobe",
+      "research": "thaumacont_dyes:TD.DYEDROBE",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "染色适配新版：接受现代染料，可用装水炼药锅洗色，保留原调色规则。",
+          "en_us": "Dyeing accepts modern dyes and washing in water cauldrons, retaining the original color-mixing rules."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:dye_dyedknight",
+      "research": "thaumacont_dyes:TD.DYEDKNIGHT",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "染色适配新版：接受现代染料，可用装水炼药锅洗色，保留原调色规则。",
+          "en_us": "Dyeing accepts modern dyes and washing in water cauldrons, retaining the original color-mixing rules."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:dye_dyedpraetor",
+      "research": "thaumacont_dyes:TD.DYEDPRAETOR",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "染色适配新版：接受现代染料，可用装水炼药锅洗色，保留原调色规则。",
+          "en_us": "Dyeing accepts modern dyes and washing in water cauldrons, retaining the original color-mixing rules."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:dye_dyedranger",
+      "research": "thaumacont_dyes:TD.DYEDRANGER",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "染色适配新版：接受现代染料，可用装水炼药锅洗色，保留原调色规则。",
+          "en_us": "Dyeing accepts modern dyes and washing in water cauldrons, retaining the original color-mixing rules."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:dye_dyedarcher",
+      "research": "thaumacont_dyes:TD.DYEDARCHER",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "染色适配新版：接受现代染料，可用装水炼药锅洗色，保留原调色规则。",
+          "en_us": "Dyeing accepts modern dyes and washing in water cauldrons, retaining the original color-mixing rules."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:dye_thaumiumrobe",
+      "research": "thaumacont_dyes:TD.THAUMIUMROBE",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "染色适配新版：接受现代染料，可用装水炼药锅洗色，保留原调色规则。",
+          "en_us": "Dyeing accepts modern dyes and washing in water cauldrons, retaining the original color-mixing rules."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:dye_voidrobe",
+      "research": "thaumacont_dyes:TD.VOIDROBE",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "染色适配新版：接受现代染料，可用装水炼药锅洗色，保留原调色规则。",
+          "en_us": "Dyeing accepts modern dyes and washing in water cauldrons, retaining the original color-mixing rules."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:dye_dyedfortress",
+      "research": "thaumacont_dyes:TD.DYEDFORTRESS",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "染色适配新版：接受现代染料，可用装水炼药锅洗色，保留原调色规则。",
+          "en_us": "Dyeing accepts modern dyes and washing in water cauldrons, retaining the original color-mixing rules."
+        }
+      }
+    },
+    {
+      "id": "thaumacont_dyes:dyes_mask_recipe",
+      "research": "thaumacont_dyes:TD.MASKEVIL",
+      "kind": "continuation",
+      "provider": "thaumacont_dyes",
+      "provider_name": {
+        "localized": {
+          "zh_cn": "神秘染色",
+          "en_us": "Thaumic Dyes"
+        }
+      },
+      "text": {
+        "localized": {
+          "zh_cn": "面具配方适配新版：接受任意黑色染料。",
+          "en_us": "Mask recipes accept any modern black dye."
+        }
+      }
+    }
+  ]
+}

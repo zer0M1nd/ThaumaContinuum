@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:order_shard"
+    },
+    {
+      "item": "thaumacontinuum:order_shard"
+    },
+    {
+      "item": "thaumacontinuum:order_shard"
+    },
+    {
+      "item": "thaumacontinuum:order_shard"
+    },
+    {
+      "item": "thaumacontinuum:order_shard"
+    },
+    {
+      "item": "thaumacontinuum:order_shard"
+    }
+  ],
+  "result": {
+    "item": "thaumacontinuum:order_crystal_cluster"
+  }
+}

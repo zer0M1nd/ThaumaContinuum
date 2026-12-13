@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "key": "CHAOSMATRIX",
+      "pages": [
+        {
+          "type": "TEXT",
+          "text": {
+            "translate": "tc.research_page.CHAOSMATRIX.1"
+          },
+          "id": "thaumacontinuum:CHAOSMATRIX/page/1",
+          "page_break": true
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "recipe": {
+            "class": "modern",
+            "kind": "reference",
+            "keys": [
+              "thaumacontinuum:arcane/chaos_matrix"
+            ]
+          },
+          "recipeOutput": {
+            "item": "thaumacontinuum:chaos_matrix",
+            "count": 1,
+            "metadata": 0
+          },
+          "id": "thaumacontinuum:CHAOSMATRIX/page/2",
+          "page_break": true
+        }
+      ]
+    }
+  ]
+}

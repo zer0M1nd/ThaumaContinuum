@@ -1,0 +1,29 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "thaumacontinuum:vis_relay"
+    },
+    "W": {
+      "item": "thaumacontinuum:wand_rod_greatwood"
+    }
+  },
+  "pattern": [
+    " R ",
+    "W W",
+    "I I"
+  ],
+  "research": "VISCHARGERELAY",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:workbench_charger"
+  },
+  "vis": {
+    "aer": 16,
+    "ignis": 16,
+    "ordo": 16
+  }
+}

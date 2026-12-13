@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "thaumacontinuum:block/arcane_stone_slab"
+    },
+    "type=double": {
+      "model": "thaumacontinuum:block/arcane_stone_bricks"
+    },
+    "type=top": {
+      "model": "thaumacontinuum:block/arcane_stone_slab_top"
+    }
+  }
+}

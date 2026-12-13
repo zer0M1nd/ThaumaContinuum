@@ -1,0 +1,18 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "herba": 16,
+    "praecantatio": 16,
+    "sano": 16,
+    "vitium": 8
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:shimmerleaf"
+  },
+  "legacy_order": 29,
+  "research": "ETHEREALBLOOM",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:ethereal_bloom"
+  }
+}

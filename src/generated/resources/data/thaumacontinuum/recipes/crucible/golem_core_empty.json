@@ -1,0 +1,16 @@
+{
+  "type": "thaumacontinuum:crucible",
+  "aspects": {
+    "lucrum": 5,
+    "vacuos": 5
+  },
+  "catalyst": {
+    "item": "thaumacontinuum:golem_core_blank"
+  },
+  "legacy_order": 44,
+  "research": "COREEMPTY",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:golem_core_empty"
+  }
+}

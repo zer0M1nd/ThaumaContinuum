@@ -1,0 +1,31 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "key": {
+    "C": {
+      "item": "thaumacontinuum:air_shard"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "WW ",
+    "LCI",
+    "WW "
+  ],
+  "research": "BELLOWS",
+  "result": {
+    "count": 1,
+    "item": "thaumacontinuum:bellows"
+  },
+  "vis": {
+    "aer": 10,
+    "ordo": 5
+  }
+}

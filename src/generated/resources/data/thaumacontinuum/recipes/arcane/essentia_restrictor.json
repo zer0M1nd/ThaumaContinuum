@@ -1,0 +1,20 @@
+{
+  "type": "thaumacontinuum:arcane",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:essentia_tube"
+    },
+    {
+      "tag": "forge:stone"
+    }
+  ],
+  "mode": "shapeless",
+  "research": "TUBEFILTER",
+  "result": {
+    "item": "thaumacontinuum:essentia_restrictor"
+  },
+  "vis": {
+    "aqua": 5,
+    "terra": 16
+  }
+}

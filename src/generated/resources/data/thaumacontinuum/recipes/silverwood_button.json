@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "thaumacontinuum:silverwood_planks"
+    }
+  ],
+  "result": {
+    "item": "thaumacontinuum:silverwood_button"
+  }
+}

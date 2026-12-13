@@ -1,0 +1,165 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "aspects": [
+        {
+          "amount": 1,
+          "aspect": "arbor"
+        },
+        {
+          "amount": 1,
+          "aspect": "herba"
+        },
+        {
+          "amount": 1,
+          "aspect": "victus"
+        }
+      ],
+      "items": [
+        "minecraft:bamboo"
+      ],
+      "required_any_mods": [
+        "biomesoplenty"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 3,
+          "aspect": "metallum"
+        },
+        {
+          "amount": 1,
+          "aspect": "permutatio"
+        }
+      ],
+      "items": [
+        "minecraft:copper_ingot"
+      ],
+      "required_any_mods": [
+        "forestry",
+        "mekanism",
+        "nuclearcraft",
+        "tconstruct",
+        "thermal",
+        "thermal_foundation"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 2,
+          "aspect": "metallum"
+        },
+        {
+          "amount": 1,
+          "aspect": "permutatio"
+        },
+        {
+          "amount": 1,
+          "aspect": "terra"
+        }
+      ],
+      "items": [
+        "minecraft:copper_ore"
+      ],
+      "required_any_mods": [
+        "mekanism",
+        "nuclearcraft"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 4,
+          "aspect": "herba"
+        }
+      ],
+      "items": [
+        "minecraft:dandelion"
+      ],
+      "required_any_mods": [
+        "biomesoplenty"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 1,
+          "aspect": "metallum"
+        }
+      ],
+      "items": [
+        "minecraft:iron_nugget"
+      ],
+      "required_any_mods": [
+        "tconstruct",
+        "thermal",
+        "thermal_foundation"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 4,
+          "aspect": "herba"
+        },
+        {
+          "amount": 1,
+          "aspect": "venenum"
+        }
+      ],
+      "items": [
+        "minecraft:lily_of_the_valley"
+      ],
+      "required_any_mods": [
+        "biomesoplenty"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 1,
+          "aspect": "aqua"
+        },
+        {
+          "amount": 1,
+          "aspect": "praecantatio"
+        },
+        {
+          "amount": 3,
+          "aspect": "vitreus"
+        }
+      ],
+      "items": [
+        "minecraft:prismarine_shard"
+      ],
+      "required_any_mods": [
+        "botania"
+      ]
+    },
+    {
+      "aspects": [
+        {
+          "amount": 2,
+          "aspect": "aqua"
+        },
+        {
+          "amount": 2,
+          "aspect": "lux"
+        },
+        {
+          "amount": 2,
+          "aspect": "vitreus"
+        }
+      ],
+      "items": [
+        "minecraft:sea_lantern"
+      ],
+      "required_any_mods": [
+        "botania"
+      ]
+    }
+  ]
+}

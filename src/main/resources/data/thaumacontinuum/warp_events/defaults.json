@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "entries": [
+    {"id":"thaumacontinuum:none","behavior":"thaumacontinuum:none","range":[5,8]},
+    {"id":"thaumacontinuum:insight","behavior":"thaumacontinuum:insight","range":[1,4],"params":{"count":1},"message":"warp.text.3"},
+    {"id":"thaumacontinuum:paranoia","behavior":"thaumacontinuum:message","range":[9,12],"message":"warp.text.11"},
+    {"id":"thaumacontinuum:exhaustion","behavior":"thaumacontinuum:potion","range":[13,16],"params":{"effect":"thaumacontinuum:vis_exhaust","duration":5000,"amplifier":"scaled","ambient":true,"incurable":true},"message":"warp.text.1"},
+    {"id":"thaumacontinuum:thaumarhia","behavior":"thaumacontinuum:potion","range":[17,20],"params":{"effect":"thaumacontinuum:thaumarhia","duration":{"per_strength":10,"divisor":1,"max":32000},"amplifier":0,"ambient":true,"incurable":true},"message":"warp.text.15"},
+    {"id":"thaumacontinuum:hunger","behavior":"thaumacontinuum:potion","range":[21,24],"params":{"effect":"thaumacontinuum:unnatural_hunger","duration":5000,"amplifier":"scaled","ambient":true,"incurable":true,"hunger":true},"message":"warp.text.2"},
+    {"id":"thaumacontinuum:whispers","behavior":"thaumacontinuum:message","range":[25,28],"message":"warp.text.12"},
+    {"id":"thaumacontinuum:mist","behavior":"thaumacontinuum:mist","range":[29,32],"params":{"count":1},"message":"warp.text.6"},
+    {"id":"thaumacontinuum:blurred","behavior":"thaumacontinuum:potion","range":[33,36],"params":{"effect":"thaumacontinuum:blurred_vision","duration":{"per_strength":10,"divisor":1,"max":32000},"amplifier":0,"ambient":true,"incurable":false}},
+    {"id":"thaumacontinuum:sun","behavior":"thaumacontinuum:potion","range":[37,40],"params":{"effect":"thaumacontinuum:sun_scorned","duration":5000,"amplifier":"scaled","ambient":true,"incurable":true},"message":"warp.text.5"},
+    {"id":"thaumacontinuum:fatigue","behavior":"thaumacontinuum:potion","range":[41,44],"params":{"effect":"minecraft:mining_fatigue","duration":1200,"amplifier":"scaled","ambient":true,"incurable":false},"message":"warp.text.9"},
+    {"id":"thaumacontinuum:infectious","behavior":"thaumacontinuum:potion","range":[45,48],"params":{"effect":"thaumacontinuum:infectious_vis_exhaust","duration":6000,"amplifier":"scaled","ambient":false,"incurable":true},"message":"warp.text.1"},
+    {"id":"thaumacontinuum:night_vision","behavior":"thaumacontinuum:potion","range":[49,52],"params":{"effect":"minecraft:night_vision","duration":{"per_strength":40,"divisor":1,"max":6000},"amplifier":0,"ambient":true,"incurable":false},"message":"warp.text.10"},
+    {"id":"thaumacontinuum:gaze","behavior":"thaumacontinuum:potion","range":[53,56],"params":{"effect":"thaumacontinuum:death_gaze","duration":6000,"amplifier":"scaled","ambient":true,"incurable":true},"message":"warp.text.4"},
+    {"id":"thaumacontinuum:spiders","behavior":"thaumacontinuum:spawn_spiders","range":[57,60],"params":{"count":{"per_strength":1,"divisor":1,"max":50},"real":false},"message":"warp.text.7"},
+    {"id":"thaumacontinuum:dread","behavior":"thaumacontinuum:message","range":[61,64],"message":"warp.text.13"},
+    {"id":"thaumacontinuum:many_guardians","behavior":"thaumacontinuum:spawn_guardians","range":[65,68],"params":{"count":{"per_strength":1,"divisor":30,"max":8}},"message":"warp.text.6"},
+    {"id":"thaumacontinuum:blindness","behavior":"thaumacontinuum:potion","range":[69,72],"params":{"effect":"minecraft:blindness","duration":{"per_strength":5,"divisor":1,"max":32000},"amplifier":0,"ambient":true,"incurable":false}},
+    {"id":"thaumacontinuum:relief","behavior":"thaumacontinuum:relief","range":[76,76],"message":"warp.text.14"},
+    {"id":"thaumacontinuum:long_hunger","behavior":"thaumacontinuum:potion","range":[73,80],"params":{"effect":"thaumacontinuum:unnatural_hunger","duration":6000,"amplifier":"scaled","ambient":true,"incurable":true,"hunger":true},"message":"warp.text.2"},
+    {"id":"thaumacontinuum:great_insight","behavior":"thaumacontinuum:insight","range":[81,84],"params":{"count":{"per_strength":1,"divisor":10,"max":100}},"message":"warp.text.3"},
+    {"id":"thaumacontinuum:real_spiders","behavior":"thaumacontinuum:spawn_spiders","range":[89,92],"params":{"count":{"per_strength":1,"divisor":1,"max":50},"real":true},"message":"warp.text.7"},
+    {"id":"thaumacontinuum:most_guardians","behavior":"thaumacontinuum:spawn_guardians","range":[93,2147483647],"params":{"count":{"per_strength":1,"divisor":15,"max":8}},"message":"warp.text.6"}
+  ]
+}
